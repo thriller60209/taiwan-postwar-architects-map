@@ -240,7 +240,7 @@
       </Placemark>
       <Placemark>
         <name>鳳山座1912</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7517fQbax7c_yEWsrgdqja25SOUYP5X_n7xMfJpdTn-RryVucg5m5PYO9yn4maFRJr5JBIk64FJuuaGcEWIcC15SuY3tLrwe8DbidE1Kz6xtdAuiFztxAnlHtFLdz7fsLu6rMy95QiPkKjkai1LRvNUP5u9M3XPcs0QNtKgxoN9Q6Z27rPwiP8EM2cwSVJ7nEeIuSQrsNySUCMHFVXdD0rpHFCeq4uo6wZpld-bAgZQF1shM8Nv-9GoPI51bGHGiYD3HhDSSxpwg7IkUeEDUz-2yfBrRpWCW5jGTup5yPYEvbkNfrId44ITzRC_wkK5YYcYbGTOvHAECBUzuUyO7TWkGEVB5vSqXigeyowsNwD3pJRIU_P_GR-W1-i7LLMQ8nvlxS2cuTZ9q5NJoyB13NYeiCcrTRiWbu4iHSgrFvOV4rh5g09kQ" height="200" width="auto" /><br><br>說明: 營運日期（起）：1912-?-?<br>營運日期（迄）：?<br><br><br>地點: 所在地：高雄州，清末所存協臺衙改造充用（1931）<br>簡介: 於鳳山新城設立的高雄第二間戲院]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4NbMpNxu4ZOWLDpN4yFrXxUecFvySZ4pgNE-3VQp3cE_SM6Urb_nJwfuIeyYFM65I8EF6lu-Z0D1DrHFuSENywKSJdPjGZ0rbNmBEKJsTWOSYPkNbFG0RGm2ekye6ddF67Lq263XZfdvjz8M2U3WOn6bMoZdlLQV26U6A6-qKVv5mpYoVaVfnTRf2A2-D5xhzSsws1Or53qC3iO4sGOm3bbmGrFKBOTojVQxG4J8HEq3kehir29KfQCBAhrxdWYPTJcZKfX8oJ42fl4PCndM7dXybG9p2tesb1qrAWFTfSILQ7YJErZ3aOkRaUQbr-1evYbMmJ9MXHYUzCEONpW7xDe0VjaaD2pgiWu1D7gFqA6c6mDBbv2PTkKwBPK-NzsJCJPPIvv1x0jdAczA_WQBrFV5CqBWBBC9AHbii8l1gUknUfTbTanw" height="200" width="auto" /><br><br>說明: 營運日期（起）：1912-?-?<br>營運日期（迄）：?<br><br><br>地點: 所在地：高雄州，清末所存協臺衙改造充用（1931）<br>簡介: 於鳳山新城設立的高雄第二間戲院]]></description>
         <styleUrl>#icon-1899-757575-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -256,7 +256,7 @@
             <value>於鳳山新城設立的高雄第二間戲院</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7517fQbax7c_yEWsrgdqja25SOUYP5X_n7xMfJpdTn-RryVucg5m5PYO9yn4maFRJr5JBIk64FJuuaGcEWIcC15SuY3tLrwe8DbidE1Kz6xtdAuiFztxAnlHtFLdz7fsLu6rMy95QiPkKjkai1LRvNUP5u9M3XPcs0QNtKgxoN9Q6Z27rPwiP8EM2cwSVJ7nEeIuSQrsNySUCMHFVXdD0rpHFCeq4uo6wZpld-bAgZQF1shM8Nv-9GoPI51bGHGiYD3HhDSSxpwg7IkUeEDUz-2yfBrRpWCW5jGTup5yPYEvbkNfrId44ITzRC_wkK5YYcYbGTOvHAECBUzuUyO7TWkGEVB5vSqXigeyowsNwD3pJRIU_P_GR-W1-i7LLMQ8nvlxS2cuTZ9q5NJoyB13NYeiCcrTRiWbu4iHSgrFvOV4rh5g09kQ</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4NbMpNxu4ZOWLDpN4yFrXxUecFvySZ4pgNE-3VQp3cE_SM6Urb_nJwfuIeyYFM65I8EF6lu-Z0D1DrHFuSENywKSJdPjGZ0rbNmBEKJsTWOSYPkNbFG0RGm2ekye6ddF67Lq263XZfdvjz8M2U3WOn6bMoZdlLQV26U6A6-qKVv5mpYoVaVfnTRf2A2-D5xhzSsws1Or53qC3iO4sGOm3bbmGrFKBOTojVQxG4J8HEq3kehir29KfQCBAhrxdWYPTJcZKfX8oJ42fl4PCndM7dXybG9p2tesb1qrAWFTfSILQ7YJErZ3aOkRaUQbr-1evYbMmJ9MXHYUzCEONpW7xDe0VjaaD2pgiWu1D7gFqA6c6mDBbv2PTkKwBPK-NzsJCJPPIvv1x0jdAczA_WQBrFV5CqBWBBC9AHbii8l1gUknUfTbTanw</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -292,7 +292,7 @@
       <name>1921～1930</name>
       <Placemark>
         <name>高雄館1921</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v63sm_0WP7-QKewz0JihEWCr3-JbgTWUZD73JiiYsqHfS5jIQWsFEpGMsCman1beIWq46HNAhIpMRuTJT8JUxjzoukYjP_7lXX2-1U6S9h0pZYOXqCDcUtxgBfxVpxarmTRznqbkQisgKQ4SW7kAPKKxlGWN0h2BTptNMbuXehJovFPTY-_xyL0XTobJYGi2yygr1ZP2ZC99KBstY2J7B96AiIcjvEJxDrcEn6YlzZiB4s2UBExiFO95vLdJr4jjktp5RbN0kKfYkzf3iOQ1Oma_VdXKO14fVNaeCPlV11Fx_2jflBapQwQv8sZwuAuPPI-pwiseezEImhvNyGnZOZ51UOIJwJDP4LvE5S0epv52e86D6NJhNyEVizVQmASHQ0EbBTieu9uWb8B4SifgYatevBAAGCsN3viK1jDPIBGjNq4ShZI5A" height="200" width="auto" /><br><br>說明: ＊之後的亞洲戲院<br>大坪與一，發起人（1921）<br>荒木萬三郎，所有者（1944）<br>中村秀，經營者（1944）<br>清水覺一，會社擔當者（1944）<br>中村秀，統制會社契約書（1944)<br><br>地點: 所在地：高雄州，高雄市堀江町（1921）<br>　　　　高雄州，高雄市堀江町三丁目二番地（1931）<br>簡介: 大坪與一在1920年代，集合了老一代的「在地日商」荒木萬三郎、真砂由次郎、館林恒吉、名川鑒、小川與市、真砂由次郎，以及新一代的多木龍二、杉原佐一、高木拾郎、大坪佐苦樂、陳啟峰等人，分別在1921年（大正10年）設立「高雄劇場株式會社」、1925年（大正14年）創設「高雄製冰」及1928年（昭和3年）的「高雄共榮自動車株式會社」，分別進軍電影、製冰、公共運輸三項新興事業，在其1932年（昭和7年）過世後，高木拾郎繼續領導該集團運作，陸續投資土地、觀光、製帽等事業，成為日治時期最重要的商業集團。[26]其中陳中和家族以陳啟峰投資「高雄製冰」及「高雄共榮自動車」，以及高木拾郎於1929年成立的「壽山遊覽自動車」。<br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v40wlzXIIf7Fxnb3L6L_PLZFwq29PbKPBeuZ1Qx5yGJLau69IC24xSir4oZwH8eTercfFW8Zz_BIVMai_6NivZ1Npap5tJCBwYHUHOoSSNhr_67HViVXhEkRrgVOqZFea9ilXDPtBfGwcbppF0N5kD4U5tsEHUMSJpZRk0PyeorcWSVBHdweR_myYqBOuOlykM0lp_6XsGxXHo4cnvge8JxqaRexu5DzTwBBgXpMylDA79fC8SXqq6vVE611J-FPB3ULeQKjgeApSJplz9dnw4VM8mScoEipey-taI6K1Fr2p4cV_RkyShm05vqQsrzl0CLM_4Be9J6fSBFjYIlpL809-0G2WUdr-5mETnCiNGaHY8u12JEPdKBHKReAAvXRGRdM_Z98HkIODdv-L8fqKWnMRghKcjZG_V1SUWlPlAKlK0EkiTc" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v5VOBvw1-Smn-0w1bUjCTy3dEPTzbZQaybRSJt6eLCaKQSPzG18xw-yudD-Ytl7OEmqbKg09vcZU08FskLSOtP-gceq3f1ix3gYTTvzxJF9pCy6bLCCfq0C54fBWJko96wi7GYMir5J63W9h6u3SBKaNW5P6D7i8qc86j-WSNBQVnkuK4l8VEu3cUsr3qdNo6CdjRye-fVDky_0vtEJpRo0dAgjnPNg0KJElCTL0LGCEFKjHchnUUqeV_2MOTnvcC4Qrw7ds_hSRJtxG6r5Bcd4PjMgoZ38qKMH150U7H1MJ8Nbkj-WJN5Jkw_pyowwrBH1TyyL5_3WStqjPDGjcT-MOu5zPHGNkQftezz4BNKdivZs5uhTzMiqrFcuGVTn7nSa9t--mXFhZ9MZXhGRLJIz77bUeUvptTkQX1qUhUdX9cYW9A" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v7D6PaS0QnpfXR59elXRCwew2uayDuRbm102BHyM3OoubcXqM2kengTvDn-1bOw8mbPrdTiynT2XAXm1vPsGIrXKMMEc3ctjChI7xgBDBwq4Hf6CAW5XaNLwht24tT5F9RLJj3YHprL9MuA4OlEnCV9hq87jTyXo9d8kPaOY4Rp7p69zGpxRNeU4sCShg6Q5pnSEpuaXrjU8DCfA2aY9HTjqJz4NCUscVZSZeQABiZkjOJr2KgHTswWm61Ysjurr6IYrVs4ns0RYaenpiTb3Z2hNKJ8srzkj56JMlEuqWbOmSDfYgeqtcnLjfdQg6QHBpqr04D30kqZcYVWOLwkNz0mJKvHAHpaTvBihFHNTrCuNdW5mkMNiHyQmbs0K5D9KpwijzjRafYbrAHLogF5PPqkMmINV-xKnn8ng0R8BTBepbnLWY7w0w" height="200" width="auto" />]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Hce0zxIf63XTPcQLdTBwMYphWEkBzICjcyzTF12mOKrlDBhMXkc7pRpfpNIYJkAeOvNO55ckaRTqK8NEj0jKTXTirFQMUyCKtTGXLX4_CWdQveVJm74WFJPA9_y4CjV5ixdATSaRsQZQHZ9bWfXsLmwUBzbjScDLFilx4OAgJLdfzCjc5-OS8u_42fv5Q6fOCn0wW6YWtIhKNa5I0Dynz2-p3q3UZagBJcQJAzCZ3ndg-stegoWkEfGw3WI1Hw3yzqiQnUwaXRMtVPAR98LLC0LxpcPrRp_hSlSe399ayKXPgYUAIJxok1sq-VmvkTvN73Y7Cj3O_-QS2-j3vhejQoRZOi22xoxtI10-vD9B04mKoc2MPJ_Q9X7bD5H-glPxyXEp9pq7pVIgHPpU5bwXjpR-_vlSSNhlqZRntvKTWCxpjOB-cWw" height="200" width="auto" /><br><br>說明: ＊之後的亞洲戲院<br>大坪與一，發起人（1921）<br>荒木萬三郎，所有者（1944）<br>中村秀，經營者（1944）<br>清水覺一，會社擔當者（1944）<br>中村秀，統制會社契約書（1944)<br><br>地點: 所在地：高雄州，高雄市堀江町（1921）<br>　　　　高雄州，高雄市堀江町三丁目二番地（1931）<br>簡介: 大坪與一在1920年代，集合了老一代的「在地日商」荒木萬三郎、真砂由次郎、館林恒吉、名川鑒、小川與市、真砂由次郎，以及新一代的多木龍二、杉原佐一、高木拾郎、大坪佐苦樂、陳啟峰等人，分別在1921年（大正10年）設立「高雄劇場株式會社」、1925年（大正14年）創設「高雄製冰」及1928年（昭和3年）的「高雄共榮自動車株式會社」，分別進軍電影、製冰、公共運輸三項新興事業，在其1932年（昭和7年）過世後，高木拾郎繼續領導該集團運作，陸續投資土地、觀光、製帽等事業，成為日治時期最重要的商業集團。[26]其中陳中和家族以陳啟峰投資「高雄製冰」及「高雄共榮自動車」，以及高木拾郎於1929年成立的「壽山遊覽自動車」。<br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v7EbchhTCThF-mEfa4Rlj1Ph8u8wprwFCapAgXfzbGSNO8Utsoln1fT4Aq8WLAXwx-SUXz0BFJGNg8pVQHl7OT5LFeuQeBCPmKa-7klll3-m2RA6GpYaytAvsvZI0FR_XpS-Hx3FiQXc479BXGHyQL0dLS7u6Q8G1RzdroIJUKbZ2UbiZnxe0gDqbVONBYah64lQzzeydVGBvYLTbtBnxPR_hEULNs8zQ9LtWi2822AX63EYZG1Jyfj_46apFJvPc8rpFA2DWjaJ2jcHRCUEmNd-cgn8U8iFAHKHLx5s8q6U8IypqCJQRnbB6678wXL_LhgLc4eUjZmkMFuKAGlmBLbNGHJlxd7hz7ciFDKwklVCtH12sXBGUYqU_oQdpgNAE1vHKU1LqMOw2z6cdfdlQOhc7opCGmu67OpCaukV41orrhxVNmj" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v7LDjPAvAmFPoyRndkFXutsuKWwHj4RYz33mi5UkkBeFrtvJHYAUYShhYE0hOF16NH7neGWrA2aWxWvSLnn8nJk20ue0A6jwP-Ndc_VY9N3XvWYy9wfh64KxobpJmwexg1fT9yGIWCtNj3rb1OyTWcZEMff_scGhiTBTGlhCOQk7Ut4RVU9Mqqjynh37OiO5dreWrIz0AOMRMPuheez3HLnr-y5SmObT7zFm1I8KQjUvzMJNywtiZV9noTNieDVRHa-4zXNRup05nEod3S9Qw3dW3Vcif5GBCH1xKIPxghrLUrt_NYOivI4N2fIJiSx6Y6pJ-3Ivphf-zXpdvFeQi1zGZfi4aCtlu51XbjWjPLLOrG2K5Y-BU6akjGCAEa6WFM5jJd-I2vJAalkL55ykhNsi6LH4pPZcHiZRAyJMOfle8ObVw" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v7mhMyl7lVy5PEAQckRbrjfp8t4doHo4sXwBHZi5JOnALPKCFVZfVZKgP93JYcvPKTZM4km5Tlxfq5MLtDxlvAK_Aa1E3abCdZVhBcaZOcYY7cYRSLqxVCtviS5F-srE43iE_zbAGu5yK0EyDNLFdJTBSQJDO305naVHGNoIao5JdQnR4CNI-k3KGL_wX2V--oUBDWzuq-hw8mOjD3ruJDEhOmBkx1w-xLEtuXZmbeFbNN0ssZcGdV9ys58fHdrLzABGiiuHAapk2HQQo4PoyS0NixyMr-HTZYvMSqUMZBC30CYymhqyAY2F9adGEmTuWWC29QTjsUyRFjwNCg52QF8WNZdYOm0CVBwT_mFO15lXmI7Xk2Wis1RbXP3u1tz2gqGoeZtcQQUlcZMwEU3_f1kiinQfg90g5F1auwmxz8u94BJt5sIGg" height="200" width="auto" />]]></description>
         <styleUrl>#icon-1899-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -312,7 +312,7 @@
             <value>大坪與一在1920年代，集合了老一代的「在地日商」荒木萬三郎、真砂由次郎、館林恒吉、名川鑒、小川與市、真砂由次郎，以及新一代的多木龍二、杉原佐一、高木拾郎、大坪佐苦樂、陳啟峰等人，分別在1921年（大正10年）設立「高雄劇場株式會社」、1925年（大正14年）創設「高雄製冰」及1928年（昭和3年）的「高雄共榮自動車株式會社」，分別進軍電影、製冰、公共運輸三項新興事業，在其1932年（昭和7年）過世後，高木拾郎繼續領導該集團運作，陸續投資土地、觀光、製帽等事業，成為日治時期最重要的商業集團。[26]其中陳中和家族以陳啟峰投資「高雄製冰」及「高雄共榮自動車」，以及高木拾郎於1929年成立的「壽山遊覽自動車」。</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v63sm_0WP7-QKewz0JihEWCr3-JbgTWUZD73JiiYsqHfS5jIQWsFEpGMsCman1beIWq46HNAhIpMRuTJT8JUxjzoukYjP_7lXX2-1U6S9h0pZYOXqCDcUtxgBfxVpxarmTRznqbkQisgKQ4SW7kAPKKxlGWN0h2BTptNMbuXehJovFPTY-_xyL0XTobJYGi2yygr1ZP2ZC99KBstY2J7B96AiIcjvEJxDrcEn6YlzZiB4s2UBExiFO95vLdJr4jjktp5RbN0kKfYkzf3iOQ1Oma_VdXKO14fVNaeCPlV11Fx_2jflBapQwQv8sZwuAuPPI-pwiseezEImhvNyGnZOZ51UOIJwJDP4LvE5S0epv52e86D6NJhNyEVizVQmASHQ0EbBTieu9uWb8B4SifgYatevBAAGCsN3viK1jDPIBGjNq4ShZI5A https://lh3.googleusercontent.com/umsh/AN6v0v40wlzXIIf7Fxnb3L6L_PLZFwq29PbKPBeuZ1Qx5yGJLau69IC24xSir4oZwH8eTercfFW8Zz_BIVMai_6NivZ1Npap5tJCBwYHUHOoSSNhr_67HViVXhEkRrgVOqZFea9ilXDPtBfGwcbppF0N5kD4U5tsEHUMSJpZRk0PyeorcWSVBHdweR_myYqBOuOlykM0lp_6XsGxXHo4cnvge8JxqaRexu5DzTwBBgXpMylDA79fC8SXqq6vVE611J-FPB3ULeQKjgeApSJplz9dnw4VM8mScoEipey-taI6K1Fr2p4cV_RkyShm05vqQsrzl0CLM_4Be9J6fSBFjYIlpL809-0G2WUdr-5mETnCiNGaHY8u12JEPdKBHKReAAvXRGRdM_Z98HkIODdv-L8fqKWnMRghKcjZG_V1SUWlPlAKlK0EkiTc https://lh3.googleusercontent.com/umsh/AN6v0v5VOBvw1-Smn-0w1bUjCTy3dEPTzbZQaybRSJt6eLCaKQSPzG18xw-yudD-Ytl7OEmqbKg09vcZU08FskLSOtP-gceq3f1ix3gYTTvzxJF9pCy6bLCCfq0C54fBWJko96wi7GYMir5J63W9h6u3SBKaNW5P6D7i8qc86j-WSNBQVnkuK4l8VEu3cUsr3qdNo6CdjRye-fVDky_0vtEJpRo0dAgjnPNg0KJElCTL0LGCEFKjHchnUUqeV_2MOTnvcC4Qrw7ds_hSRJtxG6r5Bcd4PjMgoZ38qKMH150U7H1MJ8Nbkj-WJN5Jkw_pyowwrBH1TyyL5_3WStqjPDGjcT-MOu5zPHGNkQftezz4BNKdivZs5uhTzMiqrFcuGVTn7nSa9t--mXFhZ9MZXhGRLJIz77bUeUvptTkQX1qUhUdX9cYW9A https://lh3.googleusercontent.com/umsh/AN6v0v7D6PaS0QnpfXR59elXRCwew2uayDuRbm102BHyM3OoubcXqM2kengTvDn-1bOw8mbPrdTiynT2XAXm1vPsGIrXKMMEc3ctjChI7xgBDBwq4Hf6CAW5XaNLwht24tT5F9RLJj3YHprL9MuA4OlEnCV9hq87jTyXo9d8kPaOY4Rp7p69zGpxRNeU4sCShg6Q5pnSEpuaXrjU8DCfA2aY9HTjqJz4NCUscVZSZeQABiZkjOJr2KgHTswWm61Ysjurr6IYrVs4ns0RYaenpiTb3Z2hNKJ8srzkj56JMlEuqWbOmSDfYgeqtcnLjfdQg6QHBpqr04D30kqZcYVWOLwkNz0mJKvHAHpaTvBihFHNTrCuNdW5mkMNiHyQmbs0K5D9KpwijzjRafYbrAHLogF5PPqkMmINV-xKnn8ng0R8BTBepbnLWY7w0w</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Hce0zxIf63XTPcQLdTBwMYphWEkBzICjcyzTF12mOKrlDBhMXkc7pRpfpNIYJkAeOvNO55ckaRTqK8NEj0jKTXTirFQMUyCKtTGXLX4_CWdQveVJm74WFJPA9_y4CjV5ixdATSaRsQZQHZ9bWfXsLmwUBzbjScDLFilx4OAgJLdfzCjc5-OS8u_42fv5Q6fOCn0wW6YWtIhKNa5I0Dynz2-p3q3UZagBJcQJAzCZ3ndg-stegoWkEfGw3WI1Hw3yzqiQnUwaXRMtVPAR98LLC0LxpcPrRp_hSlSe399ayKXPgYUAIJxok1sq-VmvkTvN73Y7Cj3O_-QS2-j3vhejQoRZOi22xoxtI10-vD9B04mKoc2MPJ_Q9X7bD5H-glPxyXEp9pq7pVIgHPpU5bwXjpR-_vlSSNhlqZRntvKTWCxpjOB-cWw https://lh3.googleusercontent.com/umsh/AN6v0v7EbchhTCThF-mEfa4Rlj1Ph8u8wprwFCapAgXfzbGSNO8Utsoln1fT4Aq8WLAXwx-SUXz0BFJGNg8pVQHl7OT5LFeuQeBCPmKa-7klll3-m2RA6GpYaytAvsvZI0FR_XpS-Hx3FiQXc479BXGHyQL0dLS7u6Q8G1RzdroIJUKbZ2UbiZnxe0gDqbVONBYah64lQzzeydVGBvYLTbtBnxPR_hEULNs8zQ9LtWi2822AX63EYZG1Jyfj_46apFJvPc8rpFA2DWjaJ2jcHRCUEmNd-cgn8U8iFAHKHLx5s8q6U8IypqCJQRnbB6678wXL_LhgLc4eUjZmkMFuKAGlmBLbNGHJlxd7hz7ciFDKwklVCtH12sXBGUYqU_oQdpgNAE1vHKU1LqMOw2z6cdfdlQOhc7opCGmu67OpCaukV41orrhxVNmj https://lh3.googleusercontent.com/umsh/AN6v0v7LDjPAvAmFPoyRndkFXutsuKWwHj4RYz33mi5UkkBeFrtvJHYAUYShhYE0hOF16NH7neGWrA2aWxWvSLnn8nJk20ue0A6jwP-Ndc_VY9N3XvWYy9wfh64KxobpJmwexg1fT9yGIWCtNj3rb1OyTWcZEMff_scGhiTBTGlhCOQk7Ut4RVU9Mqqjynh37OiO5dreWrIz0AOMRMPuheez3HLnr-y5SmObT7zFm1I8KQjUvzMJNywtiZV9noTNieDVRHa-4zXNRup05nEod3S9Qw3dW3Vcif5GBCH1xKIPxghrLUrt_NYOivI4N2fIJiSx6Y6pJ-3Ivphf-zXpdvFeQi1zGZfi4aCtlu51XbjWjPLLOrG2K5Y-BU6akjGCAEa6WFM5jJd-I2vJAalkL55ykhNsi6LH4pPZcHiZRAyJMOfle8ObVw https://lh3.googleusercontent.com/umsh/AN6v0v7mhMyl7lVy5PEAQckRbrjfp8t4doHo4sXwBHZi5JOnALPKCFVZfVZKgP93JYcvPKTZM4km5Tlxfq5MLtDxlvAK_Aa1E3abCdZVhBcaZOcYY7cYRSLqxVCtviS5F-srE43iE_zbAGu5yK0EyDNLFdJTBSQJDO305naVHGNoIao5JdQnR4CNI-k3KGL_wX2V--oUBDWzuq-hw8mOjD3ruJDEhOmBkx1w-xLEtuXZmbeFbNN0ssZcGdV9ys58fHdrLzABGiiuHAapk2HQQo4PoyS0NixyMr-HTZYvMSqUMZBC30CYymhqyAY2F9adGEmTuWWC29QTjsUyRFjwNCg52QF8WNZdYOm0CVBwT_mFO15lXmI7Xk2Wis1RbXP3u1tz2gqGoeZtcQQUlcZMwEU3_f1kiinQfg90g5F1auwmxz8u94BJt5sIGg</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -391,7 +391,7 @@
       </Placemark>
       <Placemark>
         <name>旗山座 約1927～1979</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v59zj6uBlY0-kNCKoi3YGhu_zBLdf0cIi6aqwSJbWeKbTqmoH5e4Akm1kCcnUzpaSyHzorhdlT-mgvM3afkIwheAMRM2f8rekGwARRKjOfACQ70k_R-0Gq3Uxb2goFlGiSAbFvf0devpXSkfsFbRUosN2K4G2ZhbwEwNPOw-gyc6GPwbcG7NVv1xZIEZPbklBVY8yruJj8Ai0Xl3-r6B6FttboGQpqdv9zkIRJ2xcekW795JPYUbpAwCN07tZMF2hU5DJgcqw3qVODYnLMv_6BsuP-bFG9WxdWjK9FBZJbPG_W8Q9R4-YB5wk9VKEO9sHsv0RnMCpxm3FI67X5XXzjQqv90Va8TsRZkKHRJStksglaCizLknFsdy3drlan5xIPVMJzOMQk18RabRTPUu3yI1s5R3NYeH1N8lp_KJYY7tBAjMx7XfA" height="200" width="auto" /><br><br>說明: 旗山第一戲院<br>地點: 所在地：高雄州，旗山郡旗山街（1944）<br>簡介: 戰後改稱「旗山戲院」<br>1965/1/17陳仁和改建<br>三文興業株式會社，所有者（1944）<br>三文興業株式會社，經營者（1944）<br>林田良平，會社擔當者（1944）<br>高山文一，統制會社契約書（1944）]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7w7s_D9WNX5A2GZbyP85GNtfdJb8na_qrSvvctTRz3gQ5swZtJKb_bR2L1BG38maDN2UGw8NNRTkitazHxs0fieEAlP08QUVXs2J7LtJLaud3MxooGZUbS2G6DjAaY2DwzxQHdJLYOPFRTQ7G4eYQ6ko2dc7Hst-QZGS9FlfO5_3iqS8iDR_cP_vcvUnKvednHjeBW5js_52cw3GsHVCpGNF9E7pSDItxU4niqzurPlA12_s_OUdGxZFKyLxFka8cGCjGDKFZrAZ225QqIO2jYuIxxZq4pNYvOu6Hhyl2Z5sr7buUJuoV_dXTtuzaoz4ekvJIz3ESDSj9SoxphTH7SAa06HLhaAd8kro9iwoH79Zh2Ghmxnn_13YzFxF4cTR4ywc7wYc88Neoox6nsYLxvKC_scaXIFOEYvOz7Mbr9-rPQ4EqMCQ" height="200" width="auto" /><br><br>說明: 旗山第一戲院<br>地點: 所在地：高雄州，旗山郡旗山街（1944）<br>簡介: 戰後改稱「旗山戲院」<br>1965/1/17陳仁和改建<br>三文興業株式會社，所有者（1944）<br>三文興業株式會社，經營者（1944）<br>林田良平，會社擔當者（1944）<br>高山文一，統制會社契約書（1944）]]></description>
         <styleUrl>#icon-1899-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -409,7 +409,7 @@
 高山文一，統制會社契約書（1944）</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v59zj6uBlY0-kNCKoi3YGhu_zBLdf0cIi6aqwSJbWeKbTqmoH5e4Akm1kCcnUzpaSyHzorhdlT-mgvM3afkIwheAMRM2f8rekGwARRKjOfACQ70k_R-0Gq3Uxb2goFlGiSAbFvf0devpXSkfsFbRUosN2K4G2ZhbwEwNPOw-gyc6GPwbcG7NVv1xZIEZPbklBVY8yruJj8Ai0Xl3-r6B6FttboGQpqdv9zkIRJ2xcekW795JPYUbpAwCN07tZMF2hU5DJgcqw3qVODYnLMv_6BsuP-bFG9WxdWjK9FBZJbPG_W8Q9R4-YB5wk9VKEO9sHsv0RnMCpxm3FI67X5XXzjQqv90Va8TsRZkKHRJStksglaCizLknFsdy3drlan5xIPVMJzOMQk18RabRTPUu3yI1s5R3NYeH1N8lp_KJYY7tBAjMx7XfA</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7w7s_D9WNX5A2GZbyP85GNtfdJb8na_qrSvvctTRz3gQ5swZtJKb_bR2L1BG38maDN2UGw8NNRTkitazHxs0fieEAlP08QUVXs2J7LtJLaud3MxooGZUbS2G6DjAaY2DwzxQHdJLYOPFRTQ7G4eYQ6ko2dc7Hst-QZGS9FlfO5_3iqS8iDR_cP_vcvUnKvednHjeBW5js_52cw3GsHVCpGNF9E7pSDItxU4niqzurPlA12_s_OUdGxZFKyLxFka8cGCjGDKFZrAZ225QqIO2jYuIxxZq4pNYvOu6Hhyl2Z5sr7buUJuoV_dXTtuzaoz4ekvJIz3ESDSj9SoxphTH7SAa06HLhaAd8kro9iwoH79Zh2Ghmxnn_13YzFxF4cTR4ywc7wYc88Neoox6nsYLxvKC_scaXIFOEYvOz7Mbr9-rPQ4EqMCQ</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -420,7 +420,7 @@
       </Placemark>
       <Placemark>
         <name>岡山座1928</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4AUsyMa1AkisPM6MmbDEmtrBNqZMgnZ6yq5fY6S0n9EHR-ih1762IVHJzstGvI1-hfIc5pVJ4YkznpLhgXNMo_is56ACtoUocWP4fS5Uxf-48bk94WZZt7ydxj_0MfQXIcD01BLh89DfR42UXZxjdE8FtZJIeZCSgPucARfy7rP-AO19121BD_nDwYAOueLS5TSt0epEV5ipaJY9s8ElNPJvpnw8dyB2v27b0wE4pTEP8BAMcaApphhTBx5DghpcWBUs-mG1crTOERuh1VFVhMvAI4tjsfcatHvbqLZjnsX279IVLmT62WiOC4AjJuNOiuILzwxU2pmVOKK042sfgOewFLobouLaqgXCXB0V3hCW5pMAFDzJNHIFiKfNcCxhAFhBVHYSQclV7UgbuPJhfmjVxHrUSI57nkfJLvJ3g5t1GZoL0RnA" height="200" width="auto" /><br><br>說明: 1928成立<br>地點: 所在地：高雄州，岡山街（1944）<br>簡介: ．總建地八十坪、建築費六千圓，在紅磚建成的鄉村地區是少見的宏偉建築。（《臺灣日日新報》1926-03-09）<br><br>吳瑞泰，發起人（1928）<br>何鉗，發起人（1928）<br>株式會社岡山共樂館，所有者（1944）<br>株式會社岡山共樂館，經營者（1944）<br>東滿，會社擔當者（1944）<br>齋藤善次郎，統制會社契約書（1944）]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7D0TB2zEWRol0h_n58RYjlw-Nhce7zVnCobEIN3krUh7IuJKcjp9Jg_UhCERkE7Pmd7c9PDYteX-XKe3OAb1l4z-zMxD_jRiC_1uxPIDBkl57zuFj4ekuC9vATZ8o66n3HNEM29hsHEx0Xvl3rKAUiL_Rv42J43AfjGjASsUVhP-CFfTebIIQGtvokKHket_mIZirOuq1k0Y_wrrRusinF1R5fqbnvpI7P18CuU7ssPS3iCRXWDA76bUMCHdUw_6Ng7q_zb-Qtguumnv71BKp8ybVCmurh3eFVKul_owI_hDLFlFFinia7ZEKujz5-B5Jh28BGUh3S0vpWX4fZRYjFB-sQ5K0UdMcJ8VEssNzOdgLZyfqjMD5OJ3sC3WCwz_24RxUzGLhPmjFz1XjdGNtbaL2UTKP7UqzD7fwD3J42_Qm8H3f7Ow" height="200" width="auto" /><br><br>說明: 1928成立<br>地點: 所在地：高雄州，岡山街（1944）<br>簡介: ．總建地八十坪、建築費六千圓，在紅磚建成的鄉村地區是少見的宏偉建築。（《臺灣日日新報》1926-03-09）<br><br>吳瑞泰，發起人（1928）<br>何鉗，發起人（1928）<br>株式會社岡山共樂館，所有者（1944）<br>株式會社岡山共樂館，經營者（1944）<br>東滿，會社擔當者（1944）<br>齋藤善次郎，統制會社契約書（1944）]]></description>
         <styleUrl>#icon-1899-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -440,7 +440,7 @@
 齋藤善次郎，統制會社契約書（1944）</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4AUsyMa1AkisPM6MmbDEmtrBNqZMgnZ6yq5fY6S0n9EHR-ih1762IVHJzstGvI1-hfIc5pVJ4YkznpLhgXNMo_is56ACtoUocWP4fS5Uxf-48bk94WZZt7ydxj_0MfQXIcD01BLh89DfR42UXZxjdE8FtZJIeZCSgPucARfy7rP-AO19121BD_nDwYAOueLS5TSt0epEV5ipaJY9s8ElNPJvpnw8dyB2v27b0wE4pTEP8BAMcaApphhTBx5DghpcWBUs-mG1crTOERuh1VFVhMvAI4tjsfcatHvbqLZjnsX279IVLmT62WiOC4AjJuNOiuILzwxU2pmVOKK042sfgOewFLobouLaqgXCXB0V3hCW5pMAFDzJNHIFiKfNcCxhAFhBVHYSQclV7UgbuPJhfmjVxHrUSI57nkfJLvJ3g5t1GZoL0RnA</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7D0TB2zEWRol0h_n58RYjlw-Nhce7zVnCobEIN3krUh7IuJKcjp9Jg_UhCERkE7Pmd7c9PDYteX-XKe3OAb1l4z-zMxD_jRiC_1uxPIDBkl57zuFj4ekuC9vATZ8o66n3HNEM29hsHEx0Xvl3rKAUiL_Rv42J43AfjGjASsUVhP-CFfTebIIQGtvokKHket_mIZirOuq1k0Y_wrrRusinF1R5fqbnvpI7P18CuU7ssPS3iCRXWDA76bUMCHdUw_6Ng7q_zb-Qtguumnv71BKp8ybVCmurh3eFVKul_owI_hDLFlFFinia7ZEKujz5-B5Jh28BGUh3S0vpWX4fZRYjFB-sQ5K0UdMcJ8VEssNzOdgLZyfqjMD5OJ3sC3WCwz_24RxUzGLhPmjFz1XjdGNtbaL2UTKP7UqzD7fwD3J42_Qm8H3f7Ow</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -451,7 +451,7 @@
       </Placemark>
       <Placemark>
         <name>澎湖會館1929(金城戲院)1952/10/3～1991</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6UrQV7x0kc4TWeUasBhBQy9KI0NbVIPQzeczVAqU_HoEsvYVZ22pmvvMq0VMsQy7cg0AqKqgHeeWLEOwvo-hmECmg4GApci2P8LWy-UHP9rhk9CsouGbYSm_QqwCByRfTGE_dNyNSrBE9rPXmgKhJdRwvSFb5DYxegxjok09ckZ0fCjgnG8gw4x5aRQhcjGardlGW3ZsiiuXj6DVnrDNA5JBtE5zxT-9izc7D7WRUIoCH6n9FAY6YsnIYnZCeu0-CHGQ9eegyKL5gbb-FiTZJ-IIfhkQ0VMOioe0I1kz9x2A_qn3Wn_Mp7C0d8BqDD5fIch64VvpUlsB6bw0_VREQyPtEoWH91IEaMbu5bF4EA-8kFImg2Nn9sn-X_IRmA29mCkIyMkwfp-Iqqn1hIh0RLihjJ9R9QxDq0JZCciuPtWjYgfgc00Q" height="200" width="auto" /><br><br>說明: 鹽國段(0038)337地號<br>地點: 803高雄市鹽埕區瀨南街161號<br>簡介: 澎湖廳民會1927於高雄成立，澎湖會館又名金城會館1929落成啟用，位於鹽埕區瀨南街。光復後1952改建為金城戲院，民會更名為高雄市澎湖同鄉會繼續於戲院辦公，見證澎湖幫當年在高雄的影響力。戲院1995拆除現在是停車場，算是澎湖先民移居高雄蓽路襤褸舊影。<br>戰後許火金經營<br>]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7WydRUZ7pVVkveeMF2azNcKqxd9xOrXx0Dn7j8HriPKsNA50cZqSv2RsCzlKxqD_UFDZpZ3dy_O_6sKULIeajhnsRcmeEtU2PqJ1aqmCSz-QS60lxSbTpBA8ypOhOl9Nhj7IiARfzfh1unScWauouNVR4RpYOB7IHKODiGXZVsy_iZ_SzKRVcN9sKN-MeKKMpKczkGVZ0ZwB7O2Sdkk2K3ynocGnERrDfsOu2iakB7f_Ii8BngF9Vq6WBu_aTOhd8sE7U9UVkZqI7cfeMv2zf0SFQ_cE2YPlsBiEJ2XLZOHcy8TSZNeS53VMm5Allxf2SWYq_KWG32i8Bhk32-aXsugisORmbYVQ1umOOWU3yHd7bd_jmbzHlYUwSRkqyRW7hGWM5Q07t0CKkl3vBSHMUyE3Yc2MU2DvfHa4FDCAjn3rGVxy5FNw" height="200" width="auto" /><br><br>說明: 鹽國段(0038)337地號<br>地點: 803高雄市鹽埕區瀨南街161號<br>簡介: 澎湖廳民會1927於高雄成立，澎湖會館又名金城會館1929落成啟用，位於鹽埕區瀨南街。光復後1952改建為金城戲院，民會更名為高雄市澎湖同鄉會繼續於戲院辦公，見證澎湖幫當年在高雄的影響力。戲院1995拆除現在是停車場，算是澎湖先民移居高雄蓽路襤褸舊影。<br>戰後許火金經營<br>]]></description>
         <styleUrl>#icon-1899-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -466,7 +466,7 @@
 </value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6UrQV7x0kc4TWeUasBhBQy9KI0NbVIPQzeczVAqU_HoEsvYVZ22pmvvMq0VMsQy7cg0AqKqgHeeWLEOwvo-hmECmg4GApci2P8LWy-UHP9rhk9CsouGbYSm_QqwCByRfTGE_dNyNSrBE9rPXmgKhJdRwvSFb5DYxegxjok09ckZ0fCjgnG8gw4x5aRQhcjGardlGW3ZsiiuXj6DVnrDNA5JBtE5zxT-9izc7D7WRUIoCH6n9FAY6YsnIYnZCeu0-CHGQ9eegyKL5gbb-FiTZJ-IIfhkQ0VMOioe0I1kz9x2A_qn3Wn_Mp7C0d8BqDD5fIch64VvpUlsB6bw0_VREQyPtEoWH91IEaMbu5bF4EA-8kFImg2Nn9sn-X_IRmA29mCkIyMkwfp-Iqqn1hIh0RLihjJ9R9QxDq0JZCciuPtWjYgfgc00Q</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7WydRUZ7pVVkveeMF2azNcKqxd9xOrXx0Dn7j8HriPKsNA50cZqSv2RsCzlKxqD_UFDZpZ3dy_O_6sKULIeajhnsRcmeEtU2PqJ1aqmCSz-QS60lxSbTpBA8ypOhOl9Nhj7IiARfzfh1unScWauouNVR4RpYOB7IHKODiGXZVsy_iZ_SzKRVcN9sKN-MeKKMpKczkGVZ0ZwB7O2Sdkk2K3ynocGnERrDfsOu2iakB7f_Ii8BngF9Vq6WBu_aTOhd8sE7U9UVkZqI7cfeMv2zf0SFQ_cE2YPlsBiEJ2XLZOHcy8TSZNeS53VMm5Allxf2SWYq_KWG32i8Bhk32-aXsugisORmbYVQ1umOOWU3yHd7bd_jmbzHlYUwSRkqyRW7hGWM5Q07t0CKkl3vBSHMUyE3Yc2MU2DvfHa4FDCAjn3rGVxy5FNw</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -477,7 +477,7 @@
       </Placemark>
       <Placemark>
         <name>興隆座1929</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7ANmcVf1faNKFWIfR2AK5eMXttXCJLiT3odSln-WNNYd9HYmutPupPxcPfotx9SDVd8BwBWf65trPSr-UUiW8KUh2WDPUe-0tngEuZMKmXdJuipYN5jVpbQmDBZrf2W4k4A_mTiyV16Jh0NZSyPye_JjoUE4r6J_WcTjAIDFi98xi-yv1B3mB4eEwDiTidFC3DF3-OHpvlJCXPuejnJ9SJ6a0_2wqCazE8AXUOFJGk257awQeJ1sUWNWVakOmrUnNct7m8MbPOIgYfphQJR67t6dMxDqEh6u7FERDvIqFTvq8CxoqG3RQ3RK2FaVsC99CgU-AeYR0vGv9KuXJENojgYz6RnXxf_Q8fGcNsNFDYyaFMfPlaISHtKhCKaIGMe_4LUtjG_cCb6rbEzPM9Ym3q36Atu4obkzXFiaQY238j259s9fJS" height="200" width="auto" /><br><br>說明: 1929成立<br>左營段 273-1 <br><br>地點: 所在地：高雄州，高雄市左營（1944）<br>簡介: 磚造2樓166坪<br>樓上234位樓下560位<br><br>黃查某，所有者（1944）<br>王稱奇，經營者（1944）<br>王稱奇，會社擔當者（1944）<br>王稱奇，統制會社契約書（1944）]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5dB_45w2vi8gE9zZmYl-JqJ_PnYxXMLKjWusNyehGROicgETWv13lE7Ek4tjz24o4fNwhtTLptFMsY6qQFYAVtbABCsbfihT-HYJ31QTw9oLbRkCYgpEJpW2IJa3QpeXD8DWnbV-SAe8mT-q3dIRMr72KDudVeiTuUWGRe3iDeZ-wygK_UighCkeoMBMz4hFo1JECj1Ae2pswWnilMHA-Y4N-s8OhJlw5ZnV2bvKyrPtPv0ZJPIQNF5qAEy5ZplHweUXEGzzImVIdTRkhRudQ5bIvp_yLeYSKxzAzv4WSnSeli56b1gJsodWRlEDK7ZyRR13AMov0_qo5TlQPDGAbB63pk2_MZmzKITC4J0gg0QjsEfzHHqaEgBLQtY3Zy1NOHUAWVCk-0OUH6csc0VJuA3tOsbrJgyYzyHNLaryjy-ljTk5IN" height="200" width="auto" /><br><br>說明: 1929成立<br>左營段 273-1 <br><br>地點: 所在地：高雄州，高雄市左營（1944）<br>簡介: 磚造2樓166坪<br>樓上234位樓下560位<br><br>黃查某，所有者（1944）<br>王稱奇，經營者（1944）<br>王稱奇，會社擔當者（1944）<br>王稱奇，統制會社契約書（1944）]]></description>
         <styleUrl>#icon-1899-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -498,7 +498,7 @@
 王稱奇，統制會社契約書（1944）</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7ANmcVf1faNKFWIfR2AK5eMXttXCJLiT3odSln-WNNYd9HYmutPupPxcPfotx9SDVd8BwBWf65trPSr-UUiW8KUh2WDPUe-0tngEuZMKmXdJuipYN5jVpbQmDBZrf2W4k4A_mTiyV16Jh0NZSyPye_JjoUE4r6J_WcTjAIDFi98xi-yv1B3mB4eEwDiTidFC3DF3-OHpvlJCXPuejnJ9SJ6a0_2wqCazE8AXUOFJGk257awQeJ1sUWNWVakOmrUnNct7m8MbPOIgYfphQJR67t6dMxDqEh6u7FERDvIqFTvq8CxoqG3RQ3RK2FaVsC99CgU-AeYR0vGv9KuXJENojgYz6RnXxf_Q8fGcNsNFDYyaFMfPlaISHtKhCKaIGMe_4LUtjG_cCb6rbEzPM9Ym3q36Atu4obkzXFiaQY238j259s9fJS</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5dB_45w2vi8gE9zZmYl-JqJ_PnYxXMLKjWusNyehGROicgETWv13lE7Ek4tjz24o4fNwhtTLptFMsY6qQFYAVtbABCsbfihT-HYJ31QTw9oLbRkCYgpEJpW2IJa3QpeXD8DWnbV-SAe8mT-q3dIRMr72KDudVeiTuUWGRe3iDeZ-wygK_UighCkeoMBMz4hFo1JECj1Ae2pswWnilMHA-Y4N-s8OhJlw5ZnV2bvKyrPtPv0ZJPIQNF5qAEy5ZplHweUXEGzzImVIdTRkhRudQ5bIvp_yLeYSKxzAzv4WSnSeli56b1gJsodWRlEDK7ZyRR13AMov0_qo5TlQPDGAbB63pk2_MZmzKITC4J0gg0QjsEfzHHqaEgBLQtY3Zy1NOHUAWVCk-0OUH6csc0VJuA3tOsbrJgyYzyHNLaryjy-ljTk5IN</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -509,7 +509,7 @@
       </Placemark>
       <Placemark>
         <name>金鵄館1929</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4dIOb5PRgciDeVi-i1iJwCX8oiTsxC1ephn8Vk0Z5fOc4fNJNOtcrp_6YwVmds_y9LT42xaHXyK7r49Bop7MO8y2jJeurSKrfcmYLleavKIkYpIjOGU-fnyxfObDlG7csX7D5jlMrgjxQ_aONxBS8duxr5yfN29Gauult8Nd15hx6GGkWOH06RNzYGnC07skMgxYAMVsC_VHLrxTJl6uqFXVLGh7zz0M46mYqGFA0tgjLy7FT-wsue1PJC0D0UTX_jwt4R1AE6rUopCUobhemi9HXT87BTUwcTU-R1XR1IQ8K-a0kYZz0EuRvSWIW6yxvPXVQq-HKHPgfQo7fxLsOjAzcwGZhXVSBwvKbhtkZMr_89WO353C_8e6YFUaIt7i_fs-c-daXQhmHXCsqeTpyrU-s8W-kcXBhYBs2skFQVCoSaoQ645g" height="200" width="auto" /><br><br>說明: 專映外國片<br><br>地點: 所在地：高雄州，高雄市鹽埕町原嫩ケラウンド一角（1929）<br>　　　　高雄州，高雄市榮町（1944）<br>簡介: ＊戰後光復大戲院<br>1945年台灣光復後改名為光復戲院，屬於台灣電影事業股份有限公司所有。當年光復戲院是高雄地區數一數二的戲院，均放映首輪國片，其中最令人記憶深刻且上演時日最長的，是1963年轟動一時的黃梅調電影《梁山伯與祝英台》。1968年，光復戲院改由中央電影公司直營。1982年10月，金馬獎外片觀摩首次南下高雄映演的場所就是光復戲院。<br>光復戲院在1983年8月24日宣佈停止營業。後來，中影公司花了近七千萬元重建光復戲院，改建成三樓新廈，闢成兩間放映廳，每廳約有400個座位，並於1987年6/19重新開幕，交由「鴻錦樓」（位於大勇路與大仁路口）的老闆經營，而影片的放映也從以往的首輪電影變為二輪電影。<br><br>2002年10月進行拆除，現為鹽埕埔站出口2<br><br>泉寬平，所有者（1929）<br>船橋武雄，所有者（1944）<br>船橋武雄，經營者（1944）<br>鈴木景三，會社擔當者（1944）<br>船橋武雄，統制會社契約書（1944）<br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v4h5-UExcH6vaR8ZMz4Iyzsya5UDAqGw0zA42kaL350Fy0um77O1JBBj7ReGUjANHtkQXonKyaX-dGXdFNyy9kapvhfO2VV_m2WWN15_X5AyXGJCNJiFEUcXP5M49jh539-b4twUMmPgn6VXia_Yd7QOnDvQYPkXmpAtBXpDldVATTeTNlA034NQgEPUIWDU4yJT_LhdyVrzdUVUW6Wbq1Md-_nMjF0MMLzcrbC1iFxwxoaMB3hVopMfd86z18r65HhL9vZoQXyl642sxhl-ycZ2kaUlwbwQ1ai2LWokNiKnGdMRxbayuHMhdE9BE49lP__10xXlkzc7-zdkiqRynWrBK_6Xj7Ma6VS-OSVrKEkxsTbBIHoC4trEYk9oMhJyUqrwfPptBeVr7ZS8ilZzq9VJrrYtgwYhloICj2iLZQA26QXpmSReg" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v7qepzjzYGmBFelrVuO9yzAob_FkVx4S9dML29wQGSJPlcTTVdid5_QTb1RF7of3gijH1iq9PZ6ChHqwr51nwMVLcrEKbSSD7TUsEqpJCpdfEr9plSL4eaRKcafgq1YPhQNGzz-p3qpPrqOOcagh1FcYgyvC37cEtuWc3EHLtgXqFVrScYH0F_2KovSbxRgexxdvlaOIYC0kRokZEg5WUoupVywnZYRHFDdiG-ODAUdwtmDaOg9uvcjJEJ3dKUU93z26bm8NJl3-HXzazhok3M4hn6ev1yQeYRClHOxNuFdRvC2VmSz3uZ-CYhY7bQSAiB1RuHlUnxeVFjh4mfEoO-7ft6cgsU0lA8LZ9GwJQjLSaE0p4HaR6pM6GJIw6lTeJnZ4Aodj9syvp1ulCb9E10iMdC2z_3Hq2HXmegddnMIZbSKWtGXzS8" height="200" width="auto" />]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6SvXkxoUr3wqgucC9XEf0V0ZL5-Becage3RmqPBCVsDg6y7luRgVwCOP5rxDlK7TIEFIzFMx-H33T5fsiZ2GcRJonJzdflLoQvIFwmbbRGmoJ7w8QlLJfcEFUrZX5ZQHU-8u7tj1fhRTmKSkq9_694ycXGA1SJ2nEipcbWJwEDRo_jBZSbrfTgkSP9bLGJDyzK0adSl2s93qU9gK9w_jtNMVd6MsOLBhcQEW7_QdMT9G932s3tT0kaKjwpl2q2AzSm2AR7Q52ldecS_annYZlYvd2JSKaJVrMKMglO_DVjSLm56uonbcSxMf22b-SWwxAAZOtTrG2jsl6XykdyuBwhJRL16yX05EpBBpNZd8-kqvJAZHKMqS8FIf7hkO4thI2i-2R6vNwL34mSfs6D1PaJV5iC8XjJtU_yFRULPRxPSZPzy0Oxxg" height="200" width="auto" /><br><br>說明: 專映外國片<br><br>地點: 所在地：高雄州，高雄市鹽埕町原嫩ケラウンド一角（1929）<br>　　　　高雄州，高雄市榮町（1944）<br>簡介: ＊戰後光復大戲院<br>1945年台灣光復後改名為光復戲院，屬於台灣電影事業股份有限公司所有。當年光復戲院是高雄地區數一數二的戲院，均放映首輪國片，其中最令人記憶深刻且上演時日最長的，是1963年轟動一時的黃梅調電影《梁山伯與祝英台》。1968年，光復戲院改由中央電影公司直營。1982年10月，金馬獎外片觀摩首次南下高雄映演的場所就是光復戲院。<br>光復戲院在1983年8月24日宣佈停止營業。後來，中影公司花了近七千萬元重建光復戲院，改建成三樓新廈，闢成兩間放映廳，每廳約有400個座位，並於1987年6/19重新開幕，交由「鴻錦樓」（位於大勇路與大仁路口）的老闆經營，而影片的放映也從以往的首輪電影變為二輪電影。<br><br>2002年10月進行拆除，現為鹽埕埔站出口2<br><br>泉寬平，所有者（1929）<br>船橋武雄，所有者（1944）<br>船橋武雄，經營者（1944）<br>鈴木景三，會社擔當者（1944）<br>船橋武雄，統制會社契約書（1944）<br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Gh6OQS5PKjEgKD5yFMRcQzjMhKlhipT2QpaXVQWSG7EypfuGaA_lh5DJPmCzklISkkqiZhhaPuXYiJ6KJ1qmP4cHH8wl-VTYTjMccDdLKgmaS5ElmWProenScBrv2wq13x2QEujSvzz3rTbPJ9ZrH7mx9s_8z3DkjKGX0oq7Ej7PMkvX1ZFpfg6eIOY7lhThYUTz2QHa_Dj1wfGb0uw1M_s_d6WM5U1j7W5MC0Ph2LCTCRYRV9PYgqw9E8bX-0-ADrMn_4biv-nmJ4lZ1JUgdf8JxPZzEFrv2PwZp1xqov0Yl84RXKyrcuZdMGKX69b7igc4qUxEwLNBbrhS-Ly5WJ5aQni1wdFbxZ6Dq1DgcoOarrs1krLVk_1jreLZEN18buzaAurKOT0IdQt3NkCECb1g3bpDgQEpq-g6OJPm2c1iB6vvAzg" height="200" width="auto" /><br><br><img src="https://lh3.googleusercontent.com/umsh/AN6v0v5DzqXdV9XHnvmYrFhplyTsLVEd5VW2ExjYGQASRcfBMP_HqdFMCOF_11VBxmFzreL2P9UrXfyDMG_QVyUavJj9HcSEv2HeKxdCsBZtFpFspSK1H0nPWDG-BxFyoFhhpIVUok2neEwX0gxSXjcmx6BG6IQfrHB6QJFEnmywP9obsHO48IxBE7GqTrnNmc0ZyK-DS8shOjNk1o0xsX6lQTfNZcvwoMOprg_ofVOFFRiORnDcpl58haMfoPVx5KXrxE08-fN5TsVZCJExbQUF9d0tM3l8wtLfC3SzeKNobrqymzBG0I3YRMy0W6AxDsgURpBXJEm3qSf20N-m0B_meOdNFGEbfYpZNHF9O109nrXlcG7-Vmw0q2jRalNXLXTGUgIFncMxRzLU24K4O2Kcp8SzL3Z2PY8ljcaWKqk-rFZ_6ps5Jz6aQDA" height="200" width="auto" />]]></description>
         <styleUrl>#icon-1899-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -534,7 +534,7 @@
 船橋武雄，統制會社契約書（1944）</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4dIOb5PRgciDeVi-i1iJwCX8oiTsxC1ephn8Vk0Z5fOc4fNJNOtcrp_6YwVmds_y9LT42xaHXyK7r49Bop7MO8y2jJeurSKrfcmYLleavKIkYpIjOGU-fnyxfObDlG7csX7D5jlMrgjxQ_aONxBS8duxr5yfN29Gauult8Nd15hx6GGkWOH06RNzYGnC07skMgxYAMVsC_VHLrxTJl6uqFXVLGh7zz0M46mYqGFA0tgjLy7FT-wsue1PJC0D0UTX_jwt4R1AE6rUopCUobhemi9HXT87BTUwcTU-R1XR1IQ8K-a0kYZz0EuRvSWIW6yxvPXVQq-HKHPgfQo7fxLsOjAzcwGZhXVSBwvKbhtkZMr_89WO353C_8e6YFUaIt7i_fs-c-daXQhmHXCsqeTpyrU-s8W-kcXBhYBs2skFQVCoSaoQ645g https://lh3.googleusercontent.com/umsh/AN6v0v4h5-UExcH6vaR8ZMz4Iyzsya5UDAqGw0zA42kaL350Fy0um77O1JBBj7ReGUjANHtkQXonKyaX-dGXdFNyy9kapvhfO2VV_m2WWN15_X5AyXGJCNJiFEUcXP5M49jh539-b4twUMmPgn6VXia_Yd7QOnDvQYPkXmpAtBXpDldVATTeTNlA034NQgEPUIWDU4yJT_LhdyVrzdUVUW6Wbq1Md-_nMjF0MMLzcrbC1iFxwxoaMB3hVopMfd86z18r65HhL9vZoQXyl642sxhl-ycZ2kaUlwbwQ1ai2LWokNiKnGdMRxbayuHMhdE9BE49lP__10xXlkzc7-zdkiqRynWrBK_6Xj7Ma6VS-OSVrKEkxsTbBIHoC4trEYk9oMhJyUqrwfPptBeVr7ZS8ilZzq9VJrrYtgwYhloICj2iLZQA26QXpmSReg https://lh3.googleusercontent.com/umsh/AN6v0v7qepzjzYGmBFelrVuO9yzAob_FkVx4S9dML29wQGSJPlcTTVdid5_QTb1RF7of3gijH1iq9PZ6ChHqwr51nwMVLcrEKbSSD7TUsEqpJCpdfEr9plSL4eaRKcafgq1YPhQNGzz-p3qpPrqOOcagh1FcYgyvC37cEtuWc3EHLtgXqFVrScYH0F_2KovSbxRgexxdvlaOIYC0kRokZEg5WUoupVywnZYRHFDdiG-ODAUdwtmDaOg9uvcjJEJ3dKUU93z26bm8NJl3-HXzazhok3M4hn6ev1yQeYRClHOxNuFdRvC2VmSz3uZ-CYhY7bQSAiB1RuHlUnxeVFjh4mfEoO-7ft6cgsU0lA8LZ9GwJQjLSaE0p4HaR6pM6GJIw6lTeJnZ4Aodj9syvp1ulCb9E10iMdC2z_3Hq2HXmegddnMIZbSKWtGXzS8</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6SvXkxoUr3wqgucC9XEf0V0ZL5-Becage3RmqPBCVsDg6y7luRgVwCOP5rxDlK7TIEFIzFMx-H33T5fsiZ2GcRJonJzdflLoQvIFwmbbRGmoJ7w8QlLJfcEFUrZX5ZQHU-8u7tj1fhRTmKSkq9_694ycXGA1SJ2nEipcbWJwEDRo_jBZSbrfTgkSP9bLGJDyzK0adSl2s93qU9gK9w_jtNMVd6MsOLBhcQEW7_QdMT9G932s3tT0kaKjwpl2q2AzSm2AR7Q52ldecS_annYZlYvd2JSKaJVrMKMglO_DVjSLm56uonbcSxMf22b-SWwxAAZOtTrG2jsl6XykdyuBwhJRL16yX05EpBBpNZd8-kqvJAZHKMqS8FIf7hkO4thI2i-2R6vNwL34mSfs6D1PaJV5iC8XjJtU_yFRULPRxPSZPzy0Oxxg https://lh3.googleusercontent.com/umsh/AN6v0v4Gh6OQS5PKjEgKD5yFMRcQzjMhKlhipT2QpaXVQWSG7EypfuGaA_lh5DJPmCzklISkkqiZhhaPuXYiJ6KJ1qmP4cHH8wl-VTYTjMccDdLKgmaS5ElmWProenScBrv2wq13x2QEujSvzz3rTbPJ9ZrH7mx9s_8z3DkjKGX0oq7Ej7PMkvX1ZFpfg6eIOY7lhThYUTz2QHa_Dj1wfGb0uw1M_s_d6WM5U1j7W5MC0Ph2LCTCRYRV9PYgqw9E8bX-0-ADrMn_4biv-nmJ4lZ1JUgdf8JxPZzEFrv2PwZp1xqov0Yl84RXKyrcuZdMGKX69b7igc4qUxEwLNBbrhS-Ly5WJ5aQni1wdFbxZ6Dq1DgcoOarrs1krLVk_1jreLZEN18buzaAurKOT0IdQt3NkCECb1g3bpDgQEpq-g6OJPm2c1iB6vvAzg https://lh3.googleusercontent.com/umsh/AN6v0v5DzqXdV9XHnvmYrFhplyTsLVEd5VW2ExjYGQASRcfBMP_HqdFMCOF_11VBxmFzreL2P9UrXfyDMG_QVyUavJj9HcSEv2HeKxdCsBZtFpFspSK1H0nPWDG-BxFyoFhhpIVUok2neEwX0gxSXjcmx6BG6IQfrHB6QJFEnmywP9obsHO48IxBE7GqTrnNmc0ZyK-DS8shOjNk1o0xsX6lQTfNZcvwoMOprg_ofVOFFRiORnDcpl58haMfoPVx5KXrxE08-fN5TsVZCJExbQUF9d0tM3l8wtLfC3SzeKNobrqymzBG0I3YRMy0W6AxDsgURpBXJEm3qSf20N-m0B_meOdNFGEbfYpZNHF9O109nrXlcG7-Vmw0q2jRalNXLXTGUgIFncMxRzLU24K4O2Kcp8SzL3Z2PY8ljcaWKqk-rFZ_6ps5Jz6aQDA</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -548,7 +548,7 @@
       <name>1931～1945</name>
       <Placemark>
         <name>壽星座1930</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v519_Nfans4eSspI-HGfKxVbLQeFcQi2XUBDCJ793lSN2_az0CQNqNZSemppW9NXBN5zynS-TCRLdgrei3oMtHtG9Ola1BQeSGwX-mpOVEm0xLs66dJkOpLmyV5a_7ehLRmJ_kCFRMff1H7pkkiYWvVOW9E7I2jEu3anVT7ZR8VFQfRqFUcCVrWQvRJY2v_kHsBJtMBXsUsv_D587j0gDSBQhKB3FYBO9nUAyghQVNAPgzRYxpAiyWQF1yv1Sjt0Y26flx50mz9AJfvBl-_s2pVuzOUXhoGwW0qYCh65dqe2h63cw3ZhuatE16c1yFXR75kQJWIIUqoPWRMTMo8C0cmS8TOhNz_yqutR3G8OWhqhXB-bfUWTMZqDnkyhqzqxNrVE88t4VBIvCAoi8s6rqenddxEmAdXcC6wug3hSI_gKzkaEvnZ" height="200" width="auto" /><br><br>說明: 1930-4-23 第一臺人戲院鹽埕座成立<br>地點: 所在地：高雄州，高雄市北野町（1929）<br>簡介: 戰後壽星戲院1995年關閉<br><br>多木龍二，株式會社鹽埕座取締役社長（1930）<br>宮本幸次郎，株式會社鹽埕座取締役（1930）<br>福井四磨，株式會社鹽埕座取締役（1930）<br>西田傳吉，株式會社鹽埕座取締役（1930）<br>陳啟峰，株式會社鹽埕座取締役（1930）<br>中村秀，株式會社鹽埕座監察役（1930）<br>林迦，株式會社鹽埕座監察役（1930）<br>陳鏡湖，座主（1931）<br>豐永易介，監事（1931-1941）<br>黃量，董事（1932-1941）<br>小野農夫，董事（1932-1935）<br>高鉾豐三郎，董事（1932-1941）<br>周李芳，監事（1935-）<br>李炳森，監事（1938-1941）<br>尾上信雄，董事（1941-）<br>高鉾豐三郎，所有者（1944）<br>高鉾豐三郎，經營者（1944）<br>高鉾豐三郎，統制會社契約書（1944）<br>今井淺次郎，會社擔當者（1944）]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7eroXCKnjTxcobOKP4qwZmoqwhjsLTfJMJhe5GU-RocyBmTcI-Yaby0U4KBO1xIr41zOPS8AvKIm4o_EveIzED1CzPrwXq3MqwS7SYzt9WJ1Fsv-dSNV4vXEktJS7IJACjiGW_iRC7N4Oa4M-ogoEXoV2ULFnt4cuda_1eQzL6CcSSpPrrhA70HTlIIh1dQeu0az0beExruiwGDgNqA8_flbzSKlYBdwDPIJdo-wd-ITRFc9p6a5fZ85eGrF7lBquevd-9iaSOgLf2ddc9rj1ovDt_ScjF_X3M6kPFocw03EsVKWewNLa9UDt8HKA4VIO4oSwh-kxxbQkjENzMbzSqH4x8t4ukSPuxF3YhSP4l1HgXyOF3XW_BDvWdgIRnIME5YflIIvenDweVpZZEBuc7XBYc_qqKBOOp0szLC2efvY1Iwy75" height="200" width="auto" /><br><br>說明: 1930-4-23 第一臺人戲院鹽埕座成立<br>地點: 所在地：高雄州，高雄市北野町（1929）<br>簡介: 戰後壽星戲院1995年關閉<br><br>多木龍二，株式會社鹽埕座取締役社長（1930）<br>宮本幸次郎，株式會社鹽埕座取締役（1930）<br>福井四磨，株式會社鹽埕座取締役（1930）<br>西田傳吉，株式會社鹽埕座取締役（1930）<br>陳啟峰，株式會社鹽埕座取締役（1930）<br>中村秀，株式會社鹽埕座監察役（1930）<br>林迦，株式會社鹽埕座監察役（1930）<br>陳鏡湖，座主（1931）<br>豐永易介，監事（1931-1941）<br>黃量，董事（1932-1941）<br>小野農夫，董事（1932-1935）<br>高鉾豐三郎，董事（1932-1941）<br>周李芳，監事（1935-）<br>李炳森，監事（1938-1941）<br>尾上信雄，董事（1941-）<br>高鉾豐三郎，所有者（1944）<br>高鉾豐三郎，經營者（1944）<br>高鉾豐三郎，統制會社契約書（1944）<br>今井淺次郎，會社擔當者（1944）]]></description>
         <styleUrl>#icon-1899-795548-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -581,7 +581,7 @@
 今井淺次郎，會社擔當者（1944）</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v519_Nfans4eSspI-HGfKxVbLQeFcQi2XUBDCJ793lSN2_az0CQNqNZSemppW9NXBN5zynS-TCRLdgrei3oMtHtG9Ola1BQeSGwX-mpOVEm0xLs66dJkOpLmyV5a_7ehLRmJ_kCFRMff1H7pkkiYWvVOW9E7I2jEu3anVT7ZR8VFQfRqFUcCVrWQvRJY2v_kHsBJtMBXsUsv_D587j0gDSBQhKB3FYBO9nUAyghQVNAPgzRYxpAiyWQF1yv1Sjt0Y26flx50mz9AJfvBl-_s2pVuzOUXhoGwW0qYCh65dqe2h63cw3ZhuatE16c1yFXR75kQJWIIUqoPWRMTMo8C0cmS8TOhNz_yqutR3G8OWhqhXB-bfUWTMZqDnkyhqzqxNrVE88t4VBIvCAoi8s6rqenddxEmAdXcC6wug3hSI_gKzkaEvnZ</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7eroXCKnjTxcobOKP4qwZmoqwhjsLTfJMJhe5GU-RocyBmTcI-Yaby0U4KBO1xIr41zOPS8AvKIm4o_EveIzED1CzPrwXq3MqwS7SYzt9WJ1Fsv-dSNV4vXEktJS7IJACjiGW_iRC7N4Oa4M-ogoEXoV2ULFnt4cuda_1eQzL6CcSSpPrrhA70HTlIIh1dQeu0az0beExruiwGDgNqA8_flbzSKlYBdwDPIJdo-wd-ITRFc9p6a5fZ85eGrF7lBquevd-9iaSOgLf2ddc9rj1ovDt_ScjF_X3M6kPFocw03EsVKWewNLa9UDt8HKA4VIO4oSwh-kxxbQkjENzMbzSqH4x8t4ukSPuxF3YhSP4l1HgXyOF3XW_BDvWdgIRnIME5YflIIvenDweVpZZEBuc7XBYc_qqKBOOp0szLC2efvY1Iwy75</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -592,7 +592,7 @@
       </Placemark>
       <Placemark>
         <name>青年會館1930～1985</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5QCutnMDSIOr4qscHTy2y5eJvNBRXXhms7j2unBAsL3CLLmxLioin1coVlz54UdmzQYDcTqW8G17YwJocmI6CQgRLdHmFNdL970MQHnhbOrxZZO1DHiGIHXUeXgkMqclKTn97KoaUWuZ34owzygWT_myG8_1OK6lDHgx2L2Yd_ZZobc_ZmhaNKO_TaOLYO50gkuTHqhMqTevZKsuL8PXw46PNj3mTV4iYDBwTDoU7CPZ4R10zlOfMCuMjGlMuArN01JzD9sJUo5CyQpXkhmXQCcTt2Un7avghDMgzuyCebOVqaExnY7IXNvJNNDKR_Ufk6e9cIhKdqPjrGIVLG_X_8lGuvtquZLSmaqpgCBKhjNgaidx1Zoc1U7ce2hLP5oVV5q0kBA3YkL-J7iVUq9slsvnLBIJ8hVqq5iZpZzpdH2shG4g" height="200" width="auto" /><br><br>說明: 高雄戲院負責人王復成(混合)<br>地點: 台灣高雄市前金區大同二路131號<br>簡介: 1930年（昭和5年），日本政府於高雄川旁的高雄州廳後方興建「青年會館」，為全台首座青年會館。其主要用途為高雄州各地青年團舉辦演講、集會、映畫欣賞等活動的場所，另外亦發行青年雜誌。<br><br>戰後，青年會館由國民黨的「三民主義青年團」進行劫收，改為「青年戲院」專映電影。在經歷1947年二二八大屠殺與1950年代的白色恐怖之後，青年戲院於1953年改名為「勝利戲院」，當時的觀眾仍以學生為主。<br><br>1957年，勝利戲院經營權易主，改名為「高雄戲院」。照片中為1961年高雄戲院整修後的樣子，改建後的大門已不復以往壯觀優美。高雄戲院最後於1985年10月停業。原為高雄州廳的高雄地方法院於1987年遭拆除改建，在此矗立近一甲子的青年會館也隨之灰飛煙滅。]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6rm14vGZHnQyY_Iogy_bWfZ_XR4You9P3ZWWHTT5Yb-J3KjVDglztmwnWIRyrBQRPsjmZo_412lYDmefrSDKnDXBQyfjRTaGDQU971e_eo_a6FAqVljwKt3HsKH6F47yhlVGL_5iZlonwxSs3fv_ptTLeVIvEbnL80saMITwTNRhZOKQOjRbQlztbTLgNGSomZtWujO3qrtQAuoEkFwTn-Q6xJhf0Ci0W_f5YsVfwPb9tWJtqdxbUULYmIStTCGOBdnVtdDmfRTyZ8NneUehflaUx_iZ2HP7oSQzcEmlGSolepdnhfQObL3emvdo7zIu3psG10hc_vlM7sym6pD5GLf3TrmUCOU0FJG_pLIxuzQyGQpJ259x60kBpysLXcetq_zFK29IsZhhw9ra3tf4oEO2pwmV8aQh8JKdD1qrHGEq_mCg" height="200" width="auto" /><br><br>說明: 高雄戲院負責人王復成(混合)<br>地點: 台灣高雄市前金區大同二路131號<br>簡介: 1930年（昭和5年），日本政府於高雄川旁的高雄州廳後方興建「青年會館」，為全台首座青年會館。其主要用途為高雄州各地青年團舉辦演講、集會、映畫欣賞等活動的場所，另外亦發行青年雜誌。<br><br>戰後，青年會館由國民黨的「三民主義青年團」進行劫收，改為「青年戲院」專映電影。在經歷1947年二二八大屠殺與1950年代的白色恐怖之後，青年戲院於1953年改名為「勝利戲院」，當時的觀眾仍以學生為主。<br><br>1957年，勝利戲院經營權易主，改名為「高雄戲院」。照片中為1961年高雄戲院整修後的樣子，改建後的大門已不復以往壯觀優美。高雄戲院最後於1985年10月停業。原為高雄州廳的高雄地方法院於1987年遭拆除改建，在此矗立近一甲子的青年會館也隨之灰飛煙滅。]]></description>
         <styleUrl>#icon-1899-795548-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -609,7 +609,7 @@
 1957年，勝利戲院經營權易主，改名為「高雄戲院」。照片中為1961年高雄戲院整修後的樣子，改建後的大門已不復以往壯觀優美。高雄戲院最後於1985年10月停業。原為高雄州廳的高雄地方法院於1987年遭拆除改建，在此矗立近一甲子的青年會館也隨之灰飛煙滅。</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5QCutnMDSIOr4qscHTy2y5eJvNBRXXhms7j2unBAsL3CLLmxLioin1coVlz54UdmzQYDcTqW8G17YwJocmI6CQgRLdHmFNdL970MQHnhbOrxZZO1DHiGIHXUeXgkMqclKTn97KoaUWuZ34owzygWT_myG8_1OK6lDHgx2L2Yd_ZZobc_ZmhaNKO_TaOLYO50gkuTHqhMqTevZKsuL8PXw46PNj3mTV4iYDBwTDoU7CPZ4R10zlOfMCuMjGlMuArN01JzD9sJUo5CyQpXkhmXQCcTt2Un7avghDMgzuyCebOVqaExnY7IXNvJNNDKR_Ufk6e9cIhKdqPjrGIVLG_X_8lGuvtquZLSmaqpgCBKhjNgaidx1Zoc1U7ce2hLP5oVV5q0kBA3YkL-J7iVUq9slsvnLBIJ8hVqq5iZpZzpdH2shG4g</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6rm14vGZHnQyY_Iogy_bWfZ_XR4You9P3ZWWHTT5Yb-J3KjVDglztmwnWIRyrBQRPsjmZo_412lYDmefrSDKnDXBQyfjRTaGDQU971e_eo_a6FAqVljwKt3HsKH6F47yhlVGL_5iZlonwxSs3fv_ptTLeVIvEbnL80saMITwTNRhZOKQOjRbQlztbTLgNGSomZtWujO3qrtQAuoEkFwTn-Q6xJhf0Ci0W_f5YsVfwPb9tWJtqdxbUULYmIStTCGOBdnVtdDmfRTyZ8NneUehflaUx_iZ2HP7oSQzcEmlGSolepdnhfQObL3emvdo7zIu3psG10hc_vlM7sym6pD5GLf3TrmUCOU0FJG_pLIxuzQyGQpJ259x60kBpysLXcetq_zFK29IsZhhw9ra3tf4oEO2pwmV8aQh8JKdD1qrHGEq_mCg</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -620,7 +620,7 @@
       </Placemark>
       <Placemark>
         <name>新鳳山座1932</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v522nMehQgK6V-D-HQpaAO9OYISTph7xAu6OurbfgDvotdGn036TBakTHcUFcm_uf2mAc5GL9S6GhblBmc47AR6qeSxfxlpR8ElPTeCgTnpZGKL4CLXPPlld_VKfSB0aot8dAfI-O8fRS64BKHwlvQyCD28eDNJ71vUPLPAJTJlXy91hZGvG_5U7aEcf2CkBQp66PqNqTt8le53oJ6DiEntz0OgqhWUrLZb1QINqdjw2rL-gyBVaiku2ewpll0OhuLiuezdn0PZ7Pnpzk0tji5EdJ9ep8XCRtCiYJIXVIuw94qcKZVmr_FxC2i-igbkJ6ImjkEF6FGjJCfp8Zk0i9nqTmBiVWFwH0F8F-fbCfGJfu_pGZTffolQofyJI_rklww1nBcd1GnItVecpwTLcQOoHPQzhgOzTIY_1RgONetUde1_" height="200" width="auto" /><br><br>說明: 戲院名稱：（新）鳳山座<br>定位精度：精確<br>營運日期（起）：1932-?-?<br>營運日期（迄）：?<br>可考之營運年代：1930-1939，1940-1945<br><br>工程費用三萬圓，現代摩登式建物，可容納一千名。（《臺灣日日新報》1932-05-11）<br><br>地點: 所在地：高雄州，舊鳳山座附近（1931）<br>　　　　高雄州，鳳山郡鳳山街（1944）<br>簡介: 何在首，座主（1932）<br>大觀商事株式會社，所有者（1944）<br>大觀商事株式會社，經營者（1944）<br>林水連，會社擔當者（1944）<br>平山敬三，統制會社契約書（1944）]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v41bqtQVr_V7I-KSh9Ym6epfzOWTHzyY0zrIUeZS4CMtnlniNXvjnzBQbmwdNu4Rkws9AYEi4pBNDRHEGAixfTbW9niTpUCXrPz2LPST8mD5rAdyKhKAvlKUdNWf4lRDmOQhIq5FS7jxFxKZXoqpB5OCKwk64y6GuGcNrYkrw1sKe0AnSfZBMrh8-figM8smVP0KTrD79Fi9uuL6jHVYdKKxbwfeqClCM5xuXYzwzryrW9Ag62QdqgquwvqvaGeQbKScVXz4J4vmqbBxkqQDMGJHdgqd2m2V4avXo1bDMx9ZIF6dIbwIeoQbKbcYo-i42caWifO6Zwxsht2Oxaq2B1ktpfBvDQTVphyirqqIwZ7jhQ4tk1Dh6X_46ZLNI43I6k4DtVVQ4skzbMmg6_6hX4wBIS59Sq4wiYsoMd73AlMO5su" height="200" width="auto" /><br><br>說明: 戲院名稱：（新）鳳山座<br>定位精度：精確<br>營運日期（起）：1932-?-?<br>營運日期（迄）：?<br>可考之營運年代：1930-1939，1940-1945<br><br>工程費用三萬圓，現代摩登式建物，可容納一千名。（《臺灣日日新報》1932-05-11）<br><br>地點: 所在地：高雄州，舊鳳山座附近（1931）<br>　　　　高雄州，鳳山郡鳳山街（1944）<br>簡介: 何在首，座主（1932）<br>大觀商事株式會社，所有者（1944）<br>大觀商事株式會社，經營者（1944）<br>林水連，會社擔當者（1944）<br>平山敬三，統制會社契約書（1944）]]></description>
         <styleUrl>#icon-1899-795548-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -645,7 +645,7 @@
 平山敬三，統制會社契約書（1944）</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v522nMehQgK6V-D-HQpaAO9OYISTph7xAu6OurbfgDvotdGn036TBakTHcUFcm_uf2mAc5GL9S6GhblBmc47AR6qeSxfxlpR8ElPTeCgTnpZGKL4CLXPPlld_VKfSB0aot8dAfI-O8fRS64BKHwlvQyCD28eDNJ71vUPLPAJTJlXy91hZGvG_5U7aEcf2CkBQp66PqNqTt8le53oJ6DiEntz0OgqhWUrLZb1QINqdjw2rL-gyBVaiku2ewpll0OhuLiuezdn0PZ7Pnpzk0tji5EdJ9ep8XCRtCiYJIXVIuw94qcKZVmr_FxC2i-igbkJ6ImjkEF6FGjJCfp8Zk0i9nqTmBiVWFwH0F8F-fbCfGJfu_pGZTffolQofyJI_rklww1nBcd1GnItVecpwTLcQOoHPQzhgOzTIY_1RgONetUde1_</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v41bqtQVr_V7I-KSh9Ym6epfzOWTHzyY0zrIUeZS4CMtnlniNXvjnzBQbmwdNu4Rkws9AYEi4pBNDRHEGAixfTbW9niTpUCXrPz2LPST8mD5rAdyKhKAvlKUdNWf4lRDmOQhIq5FS7jxFxKZXoqpB5OCKwk64y6GuGcNrYkrw1sKe0AnSfZBMrh8-figM8smVP0KTrD79Fi9uuL6jHVYdKKxbwfeqClCM5xuXYzwzryrW9Ag62QdqgquwvqvaGeQbKScVXz4J4vmqbBxkqQDMGJHdgqd2m2V4avXo1bDMx9ZIF6dIbwIeoQbKbcYo-i42caWifO6Zwxsht2Oxaq2B1ktpfBvDQTVphyirqqIwZ7jhQ4tk1Dh6X_46ZLNI43I6k4DtVVQ4skzbMmg6_6hX4wBIS59Sq4wiYsoMd73AlMO5su</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -708,7 +708,7 @@ https://www.peopo.org/news/382333?fbclid=IwAR0FNsjvqRhWAHSRv5qXg8NSYQNT9pZ6NZBpG
       </Placemark>
       <Placemark>
         <name>★共樂館1943</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7lAIzq0GyVGgv57IK2wk76PMftBkK-3aI_cil5cuIpCL32EC_JyuUcf27XfTfsmJhUktuhXkYXoAQbNOph9rvtpfkjmM9awa6eMiBst_bJkN6KTAEQsITub1jML-Kxkp_cKgDgJDGHt2OTZmXHsH9_vWK0RteohMzse4FmqVZqyNlovaMowB1fX3LDa86yoDfvjoZjNjIkwu0lqyFsQu2oo11lxIrrDlraH4GLxjPxAy_ttZkKRIJmEdYQANor6n42XirSllTMHJE8rX3j3Rfw_4t2B4b_uG9eHfxVzP22n76KperVVqR2rgo3JHsLZUAsx3Nlh-dXJHCWP6vDVfeVY4FsLQuvzdBM7QLSc2GaL6n78kEbzJQfXfK1YF0yMTqyH1vDuoGzObdzjCVI7mv_rNuOUB_obY9mjIwR6ux14SB5kln6uw" height="200" width="auto" /><br><br>說明: 1943-11-10成立<br>地點: 所在地：高雄州，岡山郡岡山街（1944）<br>簡介: 存在，戰後改稱「岡山戲院」，現為成衣賣場。<br><br>http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800<br><br>株式會社岡山共樂館，所有者（1944）<br>株式會社岡山共樂館，經營者（1944）<br>東滿，會社擔當者（1944）<br>齋藤善次郎，統制會社契約書（1944）<br>]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v46l-fOUrtitbH-8_Q_ZSKBfr45Y-CS9c7LdeQ5xEtNLzIkT2Pr_UIoXTp7PLqQyI6HQ2I6swf-uMxCJvv0kKLrO-SDJ97t_bhqu8WXwySUHBZhLVLam2_oovBiHnDlxRET2dxG-nzL3DS7H_ncD_A1YvmL3puxXg0GxYBcSaaZMP-8iVcozLsN3PpYpLYVmQw1WnHQYkvCWUdvGDdmhXXvZ3bScXgUqblJZO4zvMtZno5ZO9qWOnSoHXHsfVNKtz7KNAvXZ-cTZnKwRFt8ZgrInIfx0D6TzVS6dwYYTaT8axLW__qTt8zgSVMTUthVVu9CBFJ9rsZuXjQwMNyZ9glbfl-ywtCI0yCCflH1NKtxR6aX6aXuRju2_akvCyf3xnHxUS43QmqbhbCHRrENk_GayulQjpYrIrTo116kQmsz7MOEGqRs7g" height="200" width="auto" /><br><br>說明: 1943-11-10成立<br>地點: 所在地：高雄州，岡山郡岡山街（1944）<br>簡介: 存在，戰後改稱「岡山戲院」，現為成衣賣場。<br><br>http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800<br><br>株式會社岡山共樂館，所有者（1944）<br>株式會社岡山共樂館，經營者（1944）<br>東滿，會社擔當者（1944）<br>齋藤善次郎，統制會社契約書（1944）<br>]]></description>
         <styleUrl>#icon-1899-F57C00-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -729,7 +729,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
 ]]></value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7lAIzq0GyVGgv57IK2wk76PMftBkK-3aI_cil5cuIpCL32EC_JyuUcf27XfTfsmJhUktuhXkYXoAQbNOph9rvtpfkjmM9awa6eMiBst_bJkN6KTAEQsITub1jML-Kxkp_cKgDgJDGHt2OTZmXHsH9_vWK0RteohMzse4FmqVZqyNlovaMowB1fX3LDa86yoDfvjoZjNjIkwu0lqyFsQu2oo11lxIrrDlraH4GLxjPxAy_ttZkKRIJmEdYQANor6n42XirSllTMHJE8rX3j3Rfw_4t2B4b_uG9eHfxVzP22n76KperVVqR2rgo3JHsLZUAsx3Nlh-dXJHCWP6vDVfeVY4FsLQuvzdBM7QLSc2GaL6n78kEbzJQfXfK1YF0yMTqyH1vDuoGzObdzjCVI7mv_rNuOUB_obY9mjIwR6ux14SB5kln6uw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v46l-fOUrtitbH-8_Q_ZSKBfr45Y-CS9c7LdeQ5xEtNLzIkT2Pr_UIoXTp7PLqQyI6HQ2I6swf-uMxCJvv0kKLrO-SDJ97t_bhqu8WXwySUHBZhLVLam2_oovBiHnDlxRET2dxG-nzL3DS7H_ncD_A1YvmL3puxXg0GxYBcSaaZMP-8iVcozLsN3PpYpLYVmQw1WnHQYkvCWUdvGDdmhXXvZ3bScXgUqblJZO4zvMtZno5ZO9qWOnSoHXHsfVNKtz7KNAvXZ-cTZnKwRFt8ZgrInIfx0D6TzVS6dwYYTaT8axLW__qTt8zgSVMTUthVVu9CBFJ9rsZuXjQwMNyZ9glbfl-ywtCI0yCCflH1NKtxR6aX6aXuRju2_akvCyf3xnHxUS43QmqbhbCHRrENk_GayulQjpYrIrTo116kQmsz7MOEGqRs7g</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1206,7 +1206,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
       </Placemark>
       <Placemark>
         <name>新高戲院1950～1991</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjXlTmc_IKcP1KO2ZHBDhpSyTDYCdJsSVWaInl5G1amm6p14-JxZfXZ7iKk5h6Zf8rCbPvMhJTNFZ_lRPS7rfpmghOdAIJNYNhBamJh7XKpL8CNxomLE9dAGRofvRzqCEtyGdU8WBvPdpmpSMI8wdwAeNKjsfERomhF8mmhDCX4cDIT2DKYy5Szqssppg95B3X2ICLUT0114g?fife=s16383" height="200" width="auto" /><br><br>說明: 1979林月姮經營<br>地點: 高雄市鹽埕區藍橋里新興街305號<br>簡介: 開幕叫建國戲院，1952改名新高，1979林月姮承租改映首輪片，後改播色情<br>1983被抓，改吳忠信承租繼續色情映演<br>1991拆除蓋大樓<br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgp293E6C4aRBaInB10xu8LhMUw-VW9empxSGNiu-2BXAHr5L84JCkxDgUP761ij2-ZlYRxU7So8b9r2gx9hpnsHvfRolfJ4U6bdFb6Gf0a0LVd4vWNA6Qw3rQazoICF_INMnMwAcMpuqpVrIkrHDgwjYvBLQ3KGllEz632dj9fFTwaIgGOjZBGGrxCCuHYYoJsPZC_dxiIwg?fife=s16383" height="200" width="auto" /><br><br>說明: 1979林月姮經營<br>地點: 高雄市鹽埕區藍橋里新興街305號<br>簡介: 開幕叫建國戲院，1952改名新高，1979林月姮承租改映首輪片，後改播色情<br>1983被抓，改吳忠信承租繼續色情映演<br>1991拆除蓋大樓<br>]]></description>
         <styleUrl>#icon-1709-424242-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -1222,7 +1222,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
 </value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjXlTmc_IKcP1KO2ZHBDhpSyTDYCdJsSVWaInl5G1amm6p14-JxZfXZ7iKk5h6Zf8rCbPvMhJTNFZ_lRPS7rfpmghOdAIJNYNhBamJh7XKpL8CNxomLE9dAGRofvRzqCEtyGdU8WBvPdpmpSMI8wdwAeNKjsfERomhF8mmhDCX4cDIT2DKYy5Szqssppg95B3X2ICLUT0114g?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgp293E6C4aRBaInB10xu8LhMUw-VW9empxSGNiu-2BXAHr5L84JCkxDgUP761ij2-ZlYRxU7So8b9r2gx9hpnsHvfRolfJ4U6bdFb6Gf0a0LVd4vWNA6Qw3rQazoICF_INMnMwAcMpuqpVrIkrHDgwjYvBLQ3KGllEz632dj9fFTwaIgGOjZBGGrxCCuHYYoJsPZC_dxiIwg?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1500,7 +1500,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
       </Placemark>
       <Placemark>
         <name>港都戲院1952/10/15～1978</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v6SKEV79qBml3HqDpSEgwrHuW7eAWRn04Yqc3CbeNIxz111s0fFKhfNlLxY-PNmJhzLQO9PfvhWhTBAVJfY2Vj7xHhLSBTxQDc_OFMpJCQiejLKZBN9f8aS3BaeIbim3w9XkEFGv_YLu_UFstJSDA6GVtU71TX1GCgNbLMgK7Y4CGbsnJaz19YhrebUuSP0xQdtaiYhieCsNv0U_JIJLW7-BBWwDHUP7kG1sxKvsetKkAewO0Xh-EnMYvx_SS7iBN5WRfp9ZZxViHM" height="200" width="auto" /><br><br>說明: 鹽府段(0040)196地號<br><br><br>地點: 高雄市鹽埕區興華街19號<br><br>簡介: 混和<br>張庸言、戴買等創立，混和戲院<br>1963葉炎山獨資接手，後轉脫衣舞<br>為市區首家色情<br>旁邊為舊果菜市場<br>]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7h7X06GyR9hzwX3DRFraHq2ZJT36iHKhjqTISzv2F0DZy1jozI5WX4MnX7Zq7yVqcXUkdr7xMJXQRgEKixistZDKCPc8PNieJjlbOPlkXl8BH0Idj7RMSrVDdbj-tbmVc1Ys7jFn8sKiiUmCTJTN9icM8OJSwK6sz2IImjtxE-1DjGcifWVNooVou_T4UyCvWlveqwMdZ2xpUPEXu0Ny1dVShr05fCOS5cVkhIlPJEr4qBD6-tNqfYCGDt36-GyT673ucGyEVecbo" height="200" width="auto" /><br><br>說明: 鹽府段(0040)196地號<br><br><br>地點: 高雄市鹽埕區興華街19號<br><br>簡介: 混和<br>張庸言、戴買等創立，混和戲院<br>1963葉炎山獨資接手，後轉脫衣舞<br>為市區首家色情<br>旁邊為舊果菜市場<br>]]></description>
         <styleUrl>#icon-1709-424242-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -1521,7 +1521,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
 </value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v6SKEV79qBml3HqDpSEgwrHuW7eAWRn04Yqc3CbeNIxz111s0fFKhfNlLxY-PNmJhzLQO9PfvhWhTBAVJfY2Vj7xHhLSBTxQDc_OFMpJCQiejLKZBN9f8aS3BaeIbim3w9XkEFGv_YLu_UFstJSDA6GVtU71TX1GCgNbLMgK7Y4CGbsnJaz19YhrebUuSP0xQdtaiYhieCsNv0U_JIJLW7-BBWwDHUP7kG1sxKvsetKkAewO0Xh-EnMYvx_SS7iBN5WRfp9ZZxViHM</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7h7X06GyR9hzwX3DRFraHq2ZJT36iHKhjqTISzv2F0DZy1jozI5WX4MnX7Zq7yVqcXUkdr7xMJXQRgEKixistZDKCPc8PNieJjlbOPlkXl8BH0Idj7RMSrVDdbj-tbmVc1Ys7jFn8sKiiUmCTJTN9icM8OJSwK6sz2IImjtxE-1DjGcifWVNooVou_T4UyCvWlveqwMdZ2xpUPEXu0Ny1dVShr05fCOS5cVkhIlPJEr4qBD6-tNqfYCGDt36-GyT673ucGyEVecbo</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1532,7 +1532,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
       </Placemark>
       <Placemark>
         <name>小港戲院1953</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v7GrAJI-KB9RGKc9pP4i3XPtlBY4xFIKUbIQ9hgDXbJh5AttV37Jm21dO75PWsiH2A1zBW2zdJr1wSVu3_xjb8dG8qgfahrRG9JXOfmqqU4IIAU7Gjnb8a5U_yTdyiyy1yren1ZSu3gJvvyUUlSxfe10StNT4BkiVyspeSYlgGOobSHtbJWvmEo55pedsvP3JVeVPr2Tc1n_SWoWpmsHY8CjUrN_6pFAgXuywftW27lxTqnA5arahPeZIgusAV2IUMLhJzCaL2p1k4" height="200" width="auto" /><br><br>說明: <br>地點: <br>簡介: ]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v75hwpdlf_tfpA-wpzFNVybwvNJ1CZ9J4_yntwnZGvgtHMl6KOrDFGBS7zZKKZlQRGes6roaGUvg9OXmkoNGPN_6Y8UjQzFgnbcRbehIcBrTqM0-3po6I65JLJmTwMvCLUPymFtDF2MtaQsRWk5zgt4XrtJrmxSB-Ix3om4OB1Wq3d76oh60CafrDDaXoM0CXQhRfLB-8EtUpSUejMqzu9Cm5JK45QhIIz--s5zcTp5OYCeS9HiLH-tKt2Jyy7NcbFAMuYnTOwoiLk" height="200" width="auto" /><br><br>說明: <br>地點: <br>簡介: ]]></description>
         <styleUrl>#icon-1709-424242-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -1545,7 +1545,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
             <value/>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v7GrAJI-KB9RGKc9pP4i3XPtlBY4xFIKUbIQ9hgDXbJh5AttV37Jm21dO75PWsiH2A1zBW2zdJr1wSVu3_xjb8dG8qgfahrRG9JXOfmqqU4IIAU7Gjnb8a5U_yTdyiyy1yren1ZSu3gJvvyUUlSxfe10StNT4BkiVyspeSYlgGOobSHtbJWvmEo55pedsvP3JVeVPr2Tc1n_SWoWpmsHY8CjUrN_6pFAgXuywftW27lxTqnA5arahPeZIgusAV2IUMLhJzCaL2p1k4</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v75hwpdlf_tfpA-wpzFNVybwvNJ1CZ9J4_yntwnZGvgtHMl6KOrDFGBS7zZKKZlQRGes6roaGUvg9OXmkoNGPN_6Y8UjQzFgnbcRbehIcBrTqM0-3po6I65JLJmTwMvCLUPymFtDF2MtaQsRWk5zgt4XrtJrmxSB-Ix3om4OB1Wq3d76oh60CafrDDaXoM0CXQhRfLB-8EtUpSUejMqzu9Cm5JK45QhIIz--s5zcTp5OYCeS9HiLH-tKt2Jyy7NcbFAMuYnTOwoiLk</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1653,7 +1653,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
       </Placemark>
       <Placemark>
         <name>美都戲院1954～1993</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgFkhkRsa4OLFm85AJ2-4UvUtpUqJ_g87Z9ppQUdxKGJDuZcK2WKclzPLCY0k52_x9JA6-qOfJnJPxPqILHitTVhLOMpLrRYOyd_MOJrdqtm7T0XwlxX_7aBFK_Bzp8rMBHPUFezCKKzi2kNvr9BCXTQwdTSVZoETG0k4ghJWncRgZXFpq_W0M1RrmvNPoux4udY8CE2WQ9df0?fife=s16383" height="200" width="auto" /><br><br>說明: 張嘉倫<br>地點: 高雄市美濃區合和里中正路一段８５巷１７號<br>簡介: 空地]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhN-UuLDdbYH7Y31MEVha_KqhS7IrFvKRkyYtWPGeXRJbOtbCPFGewInSsp1bfZqu7F2AOTxQSIg8SSc-WJvgv22Jg2iTy1bZ02kZcZ6Tq-CAbWo9gShiyuordO6QJXrgqSEAMaCfkTYl41rbKYGKi5-dX8QISjgAMa1JeYxp2C6625zTU8zlOBsCNCMznkdlyGgdJNHAdrQQI?fife=s16383" height="200" width="auto" /><br><br>說明: 張嘉倫<br>地點: 高雄市美濃區合和里中正路一段８５巷１７號<br>簡介: 空地]]></description>
         <styleUrl>#icon-1709-424242-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -1666,7 +1666,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
             <value>空地</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgFkhkRsa4OLFm85AJ2-4UvUtpUqJ_g87Z9ppQUdxKGJDuZcK2WKclzPLCY0k52_x9JA6-qOfJnJPxPqILHitTVhLOMpLrRYOyd_MOJrdqtm7T0XwlxX_7aBFK_Bzp8rMBHPUFezCKKzi2kNvr9BCXTQwdTSVZoETG0k4ghJWncRgZXFpq_W0M1RrmvNPoux4udY8CE2WQ9df0?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhN-UuLDdbYH7Y31MEVha_KqhS7IrFvKRkyYtWPGeXRJbOtbCPFGewInSsp1bfZqu7F2AOTxQSIg8SSc-WJvgv22Jg2iTy1bZ02kZcZ6Tq-CAbWo9gShiyuordO6QJXrgqSEAMaCfkTYl41rbKYGKi5-dX8QISjgAMa1JeYxp2C6625zTU8zlOBsCNCMznkdlyGgdJNHAdrQQI?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3395,7 +3395,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
       </Placemark>
       <Placemark>
         <name>宏總百貨-金星戲院1992/8/8～2000/11/16</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgb8p2EXGtdvOHxbHbFosn7bQxRg3IXUV0b16sBlQ8hMoV9cCtY5bUjdjW_iTXqtNrzzzHijZI2Yx5FRGHBWm5I8J4ulikomSSCsEPVMbclT_I6A_FZv821EYAq9sKQiVVTKI8A5bN2tZQEL12F2Z8ckEak18CAO1j8Ub7_tDJ7RfbvOHnTB9p3VKF741VMVrPHv_kVbj-MqQ?fife=s16383" height="200" width="auto" /><br><br>說明: 意誠段(0906)200地號<br> (79)高市工建築使字第00955號<br>  (76)高市工建築字第G04005號<br>商五<br><br>地點: 苓雅區三多四路63號<br>簡介: 林宏宗，高雄第一家全機能消費商圈戲院]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjUwkKxqXfFMA8bpt31SB_j40o7BhzuiDydVUfpDorYDsImvflcrzaq7MWJrJ0-INqt6PNQnnktoQm1VAbn3XQaikluSa1WYlwwucdVdVGoF1sVTg1_0ZKvspBswV262SgFx19EzxvTSEbWrikdQV1QryIzF44AGbl9Vd_Z40_WybRS0ys2GFX-2X2mUMJzW43ZSj0aX_TocQ?fife=s16383" height="200" width="auto" /><br><br>說明: 意誠段(0906)200地號<br> (79)高市工建築使字第00955號<br>  (76)高市工建築字第G04005號<br>商五<br><br>地點: 苓雅區三多四路63號<br>簡介: 林宏宗，高雄第一家全機能消費商圈戲院]]></description>
         <styleUrl>#icon-1547-0F9D58-labelson</styleUrl>
         <ExtendedData>
           <Data name="說明">
@@ -3412,7 +3412,7 @@ http://www.gangshan.tw/forum.php?mod=viewthread&tid=1800
             <value>林宏宗，高雄第一家全機能消費商圈戲院</value>
           </Data>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgb8p2EXGtdvOHxbHbFosn7bQxRg3IXUV0b16sBlQ8hMoV9cCtY5bUjdjW_iTXqtNrzzzHijZI2Yx5FRGHBWm5I8J4ulikomSSCsEPVMbclT_I6A_FZv821EYAq9sKQiVVTKI8A5bN2tZQEL12F2Z8ckEak18CAO1j8Ub7_tDJ7RfbvOHnTB9p3VKF741VMVrPHv_kVbj-MqQ?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjUwkKxqXfFMA8bpt31SB_j40o7BhzuiDydVUfpDorYDsImvflcrzaq7MWJrJ0-INqt6PNQnnktoQm1VAbn3XQaikluSa1WYlwwucdVdVGoF1sVTg1_0ZKvspBswV262SgFx19EzxvTSEbWrikdQV1QryIzF44AGbl9Vd_Z40_WybRS0ys2GFX-2X2mUMJzW43ZSj0aX_TocQ?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
