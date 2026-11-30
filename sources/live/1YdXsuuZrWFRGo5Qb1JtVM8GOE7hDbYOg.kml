@@ -19155,7 +19155,7 @@
       <Placemark>
         <name>歸國學人宿舍1972
 </name>
-        <description>王大閎</description>
+        <description><![CDATA[王大閎<br>金建昌/大昌祥<br>61使字第1289號]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -19185,7 +19185,7 @@
       </Placemark>
       <Placemark>
         <name>鴻霖大廈1970</name>
-        <description>王大閎</description>
+        <description><![CDATA[王大閎<br>顧誠美/天壇<br>60使字第1143號]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -19195,7 +19195,7 @@
       </Placemark>
       <Placemark>
         <name>萬興大樓1970</name>
-        <description>王大閎</description>
+        <description><![CDATA[王大閎<br>60使字第0320號<br>顧誠美/天壇]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -21222,7 +21222,7 @@
       </Placemark>
       <Placemark>
         <name>味全霧峰廠1977</name>
-        <description>謝光男/陳榮固</description>
+        <description><![CDATA[謝光男/陳榮固<br>福住建設]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -22862,7 +22862,7 @@
       </Placemark>
       <Placemark>
         <name>台大農藝系考種館1970</name>
-        <description>王大閎</description>
+        <description><![CDATA[王大閎<br>豐益營造廠<br>59使字第0634號]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -22882,7 +22882,7 @@
       </Placemark>
       <Placemark>
         <name>台大嚴慶齡工業研究中心1977</name>
-        <description>王大閎</description>
+        <description><![CDATA[王大閎<br>薛懷素/謙信企業<br>66使字第0565號]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -24512,7 +24512,7 @@
       </Placemark>
       <Placemark>
         <name>台大新生南路一段103巷19號宿舍1971</name>
-        <description><![CDATA[王大閎<br>卓坪堅/元順營造廠]]></description>
+        <description><![CDATA[王大閎<br>卓坪堅/元順營造廠<br>61使字第0011號]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -25864,11 +25864,11 @@
       </Placemark>
       <Placemark>
         <name>海員之家1960</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi66gb_9_JOAQJiLGFSSArzfsANbl26Gt8XJ06n23qwIt7GNVzgabJzq5a8YYNMm9CChc5K2PLZVWVmf7dh-1Yo2OOeAhrIziX7CVzbbwfMMxaIk2ncXRE7y6_C7G8CsCXs8k1C62-j3XJcgEr6ZUSh97GXOb2ndmzSc3g4gxZJczvwKt8Yow2bnt2dYXI9-Q8So1Wrefdy_g?fife=s16383" height="200" width="auto" /><br><br>港務局設計課]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiYRxIM32KHo-AoEL4UF1yA84bq4EiD_-HYqGYh1qEChqPrgHeSS-8_kilOOu-N1Ok9w0CjGyyDbproqhc2jPpF360B0uMSdhtVO6oc8HO1_JQDHxtCDh7lDqt9KRW682e2ISoHY3g9wXwhK3rNDrNr379NsFJwGB9rYXugmQcozf79OoSvEaN1mHgqWXllZWYfUKtGu3b78g?fife=s16383" height="200" width="auto" /><br><br>港務局設計課]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi66gb_9_JOAQJiLGFSSArzfsANbl26Gt8XJ06n23qwIt7GNVzgabJzq5a8YYNMm9CChc5K2PLZVWVmf7dh-1Yo2OOeAhrIziX7CVzbbwfMMxaIk2ncXRE7y6_C7G8CsCXs8k1C62-j3XJcgEr6ZUSh97GXOb2ndmzSc3g4gxZJczvwKt8Yow2bnt2dYXI9-Q8So1Wrefdy_g?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiYRxIM32KHo-AoEL4UF1yA84bq4EiD_-HYqGYh1qEChqPrgHeSS-8_kilOOu-N1Ok9w0CjGyyDbproqhc2jPpF360B0uMSdhtVO6oc8HO1_JQDHxtCDh7lDqt9KRW682e2ISoHY3g9wXwhK3rNDrNr379NsFJwGB9rYXugmQcozf79OoSvEaN1mHgqWXllZWYfUKtGu3b78g?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -26187,11 +26187,11 @@
       </Placemark>
       <Placemark>
         <name>共和大廈1963</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjBHAHWH9i3iBnKEeNRMAq5egf5yL_aOdri4lbLRJbuN8Bnk1Kj2dZkgx_VQjlC3rbarbjXkypCjuj_zg2knFj92qrLYje0RVAJ9DMTbuFkodTzMoSPdocCLiRtfWVEbXXFLT12DtpzkvNE0YwdQ-QgV3HX2AGeYXmZ9SX2SZ8lDAPqKiQPBqp2S8OH5xwHIeEhGoY46gIg6gI?fife=s16383" height="200" width="auto" /><br><br>徐哲琳掛牌<br>李徵道機師設計(台北第一棟住宅大廈？)<br>https://www.facebook.com/photo/?fbid=10157478535828618&set=a.10151834790708618]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjzFpI8sFaHbivJSH5KxxBKxdzonBz4kIrtfVWTXfcNQoeUjbuGTjv4oSi23c-NAIcaxj5wvdd9F_GcpXZbAevCeXs2orxmN4fbp0XqI5U-c5tT6QtrDtk7lzo1m3vXJAlvwO9xfE2sePME-cCSHKHHAMyxVfUh8T_pTUuhXMDdAaJQliirnF6S98QkAaCnYWuAfxW4g-9Up3Q?fife=s16383" height="200" width="auto" /><br><br>徐哲琳掛牌<br>李徵道機師設計(台北第一棟住宅大廈？)<br>https://www.facebook.com/photo/?fbid=10157478535828618&set=a.10151834790708618]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjBHAHWH9i3iBnKEeNRMAq5egf5yL_aOdri4lbLRJbuN8Bnk1Kj2dZkgx_VQjlC3rbarbjXkypCjuj_zg2knFj92qrLYje0RVAJ9DMTbuFkodTzMoSPdocCLiRtfWVEbXXFLT12DtpzkvNE0YwdQ-QgV3HX2AGeYXmZ9SX2SZ8lDAPqKiQPBqp2S8OH5xwHIeEhGoY46gIg6gI?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjzFpI8sFaHbivJSH5KxxBKxdzonBz4kIrtfVWTXfcNQoeUjbuGTjv4oSi23c-NAIcaxj5wvdd9F_GcpXZbAevCeXs2orxmN4fbp0XqI5U-c5tT6QtrDtk7lzo1m3vXJAlvwO9xfE2sePME-cCSHKHHAMyxVfUh8T_pTUuhXMDdAaJQliirnF6S98QkAaCnYWuAfxW4g-9Up3Q?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -32659,7 +32659,7 @@
       </Placemark>
       <Placemark>
         <name>臺大電話總機房1971</name>
-        <description>王大閎</description>
+        <description><![CDATA[王大閎<br>賴福清/福清營造<br>61使字第0706號]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -32959,7 +32959,7 @@
       </Placemark>
       <Placemark>
         <name>滙豐財經大樓1990</name>
-        <description><![CDATA[劉祥宏<br>後現代玻璃帷幕]]></description>
+        <description><![CDATA[劉祥宏<br>後現代玻璃帷幕<br>福住建設]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -34416,7 +34416,7 @@
       </Placemark>
       <Placemark>
         <name>林業試驗所研究室1970(已拆除)</name>
-        <description>莊火旺/義信營造</description>
+        <description><![CDATA[王大閎<br>莊火旺/義信營造]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -36199,7 +36199,7 @@
       </Placemark>
       <Placemark>
         <name>天田股份有限公司1987</name>
-        <description>吳明修</description>
+        <description><![CDATA[吳明修<br>福住建設]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -36219,7 +36219,7 @@
       </Placemark>
       <Placemark>
         <name>台灣日本電裝股份有限公司1987</name>
-        <description>吳明修</description>
+        <description><![CDATA[吳明修<br>福住建設]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -37439,6 +37439,137 @@
         <Point>
           <coordinates>
             121.4287134,25.1800684,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>臺灣大學化學研究中心1968(已拆除)
+</name>
+        <description><![CDATA[王大閎<br>57使字0190號]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            121.537350601671,25.0192565641488,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>松山機場1971</name>
+        <description><![CDATA[王大閎+沈祖海+陳其寬<br>陶錦藩/台灣馥記營造<br>60使字第1162號]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            121.5516253,25.0638624,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台灣大學生物資源暨農學院附設人工氣候室1971</name>
+        <description><![CDATA[王大閎<br>林銘輝/光輝工程<br>60使字第1319號]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            121.541036,25.0161259,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>新田路黃許住宅1979</name>
+        <description>陳仁和</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.3028967,22.6221118,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>五甲空橋公寓1979</name>
+        <description>陳仁和</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.330918,22.594544,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台灣省青果運銷合作社高雄分社集貨場1980</name>
+        <description>陳仁和</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.494688579637,22.919348029807,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鳳山圓拱立面公寓1986</name>
+        <description>陳仁和</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.356205,22.620177,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>茄萣區衛生所1989</name>
+        <description>陳仁和</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.185221,22.887911,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>高雄市第三信用合作社三民分社1967</name>
+        <description><![CDATA[呂石鑄<br>蔡欲修營造廠]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.2942544,22.6370482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>高雄市碼頭運送業職業工會宿舍1967</name>
+        <description><![CDATA[林福全/新生<br>蔡欲修營造廠]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.333452,22.625141,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>財團法人台灣省私立香園紀念教養院1988</name>
+        <description><![CDATA[許崇堯<br>福住建設]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            121.0534879,24.8842825,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>通泰商業大樓2001</name>
+        <description><![CDATA[吳明修<br> 福住建設]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            121.5462048,25.0539384,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>元大囍園2007</name>
+        <description><![CDATA[姚仁喜<br> 福住建設]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            121.5268935,25.0397678,0
           </coordinates>
         </Point>
       </Placemark>
@@ -41724,8 +41855,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>大園電通館</name>
-        <description>https://artouch.com/art-views/content-2286.html</description>
+        <name>大園電通館1994</name>
+        <description><![CDATA[張國禎<br>brutalism<br>https://artouch.com/art-views/content-2286.html]]></description>
         <styleUrl>#icon-1796-9C27B0-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -43860,11 +43991,11 @@
       </Placemark>
       <Placemark>
         <name>可愛鐵工大門</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhITc9YrHj9H6bZ8lboLmpuEsTnjjEECvR8ngyrX2nFhx_wgm-yiqnGocDQ-Mhwy4h_G1zC7ppiEiDmxCursKCggrKj6ap33a0U4V1M8HtLR-0Aj3XffiSvsg7de7O8mKfhpObc7FQq8x0-NmtCOq5rbFGv2hzEG1ANDyN2K5atBKfOYMNpsPgSfgw80TMY2w3jpKcoXginb2Xa6BCqxiH6-VKw4Ppqk4bsQfAPXGqMRMNlVrC-lOzqY-5mCg?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjB771heszYn9pmPCmmbZARlVGiEz9g55vZyw1Gr-hp2CP0Bju-j9QKRm-iTm89CFtbeFmsOvkmod17z7ZXWV2R4TcsEYQBQOXOgixNj6YvOlXDJ0VAFgUcgbDZx6evhYro9--01WS1bZyiPavkuRBWOkBCby3r3W16Scs6hmYjGZTSeZ5a41UAuek1-I-y0MdGOu8XyB_m2W4rQ8jfegV9NbR7nBh0dxA6Ume59QkXvGM1EEbSNOTISGPdjw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1796-9C27B0-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhITc9YrHj9H6bZ8lboLmpuEsTnjjEECvR8ngyrX2nFhx_wgm-yiqnGocDQ-Mhwy4h_G1zC7ppiEiDmxCursKCggrKj6ap33a0U4V1M8HtLR-0Aj3XffiSvsg7de7O8mKfhpObc7FQq8x0-NmtCOq5rbFGv2hzEG1ANDyN2K5atBKfOYMNpsPgSfgw80TMY2w3jpKcoXginb2Xa6BCqxiH6-VKw4Ppqk4bsQfAPXGqMRMNlVrC-lOzqY-5mCg?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjB771heszYn9pmPCmmbZARlVGiEz9g55vZyw1Gr-hp2CP0Bju-j9QKRm-iTm89CFtbeFmsOvkmod17z7ZXWV2R4TcsEYQBQOXOgixNj6YvOlXDJ0VAFgUcgbDZx6evhYro9--01WS1bZyiPavkuRBWOkBCby3r3W16Scs6hmYjGZTSeZ5a41UAuek1-I-y0MdGOu8XyB_m2W4rQ8jfegV9NbR7nBh0dxA6Ume59QkXvGM1EEbSNOTISGPdjw?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -50830,11 +50961,11 @@
       </Placemark>
       <Placemark>
         <name>中壢浸信會1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgsm7oKnCegClaRwHYbXMTnr1r3hrvTbuGDVf0kWMe5UIhXc60xUov0JqrM6EU2pbF4HZy81PED8TBgy1QZ8UhG46DOElLeSmPW1ijILdgbz7VuVUG1VbCz8-JP07zB--LmFK4F0TqskygryEyhtW54coGB6VTW8qr_zKfnOCWzIMwt8vDk4sJrh9JcvwsGa8nieZ7yDEWyoUQ?fife=s16383" height="200" width="auto" /><br><br>黃有良/大宇<br>落水口<br>建築特刊68]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHhCLOfpwM1xFSFpsMWCccX-eYqN2UGYh7LbKk0n1_pdhrxrNFgAx6lnT7Xxqw4EAnTBTuXAcR-EaTjyr-b8kgt132KBW9Uy0Wi7ML7EraqEKyPWfUDfveLK5L6vvkHOZNmbvBi-RAWtezFEKvFgsObrGaODx9oUT5IosHQ23g2oSTV5EZSevgDnj8cNz1Mj8fyda-gKdJ7d8?fife=s16383" height="200" width="auto" /><br><br>黃有良/大宇<br>落水口<br>建築特刊68]]></description>
         <styleUrl>#icon-1671-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgsm7oKnCegClaRwHYbXMTnr1r3hrvTbuGDVf0kWMe5UIhXc60xUov0JqrM6EU2pbF4HZy81PED8TBgy1QZ8UhG46DOElLeSmPW1ijILdgbz7VuVUG1VbCz8-JP07zB--LmFK4F0TqskygryEyhtW54coGB6VTW8qr_zKfnOCWzIMwt8vDk4sJrh9JcvwsGa8nieZ7yDEWyoUQ?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHhCLOfpwM1xFSFpsMWCccX-eYqN2UGYh7LbKk0n1_pdhrxrNFgAx6lnT7Xxqw4EAnTBTuXAcR-EaTjyr-b8kgt132KBW9Uy0Wi7ML7EraqEKyPWfUDfveLK5L6vvkHOZNmbvBi-RAWtezFEKvFgsObrGaODx9oUT5IosHQ23g2oSTV5EZSevgDnj8cNz1Mj8fyda-gKdJ7d8?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -53649,7 +53780,7 @@
       </Placemark>
       <Placemark>
         <name>台灣聖公會高雄聖保羅堂1965</name>
-        <description><![CDATA[陳其寬、沈祖海、鳳後三<br>建築雙月刊第16期]]></description>
+        <description><![CDATA[陳其寬、沈祖海、鳳後三<br>蔡欲修營造廠<br>建築雙月刊第16期]]></description>
         <styleUrl>#icon-1671-BDBDBD-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -53752,6 +53883,16 @@
         <Point>
           <coordinates>
             121.1385554,22.755817,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>正一道院1979</name>
+        <description>陳仁和</description>
+        <styleUrl>#icon-1671-BDBDBD-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.3492336,22.7284617,0
           </coordinates>
         </Point>
       </Placemark>
@@ -55755,8 +55896,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>阿蓮戲院</name>
-        <description>全聯</description>
+        <name>阿蓮戲院1966</name>
+        <description><![CDATA[全聯<br>陳仁和]]></description>
         <styleUrl>#icon-1709-0097A7-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -56215,11 +56356,11 @@
       </Placemark>
       <Placemark>
         <name>成都戲院</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5TNY8J4qJ7QGW0XWysTiJPGDfUtsVfC7J13Bjloou-NdYRT1leYE8EnNnd9lMAYeUWjDOyTKuhEF2_jVklEQQ5-YVV5RmcNLZu3hT5PDiaHH3DHFHJ6mT5RuN3phlCc9xfq2dUJD46RiADC52qb4GJU6Me_ggsXMZPTnp8FOiD_53pUPFyQU4uioxShlGFCtm-YWk7_Q_C-m4PpSMDsNaTMN1Zfrlv-SjzVAmURuo8hLg6BsTFT4o4jnNGNcEUJUWtggnwfxtOQj4_s1bgcAhAGi3JnOky6eJJvyrXixLnwmYBol4972UE1XyxD_N_sL5JumQ53Vv6wvQH4aU3rPHeYceGp4Wol2hTlRwu6ndqrxfGI2vHcdl0_72DX0ucrYuIQfgpTVuNSLhfPJc9HRaLbry0Wf5HuFxvanh0k7hnStOz-8jdO4B4Ws5wMiDKevz6lIdBQtd8VKjEmrPnbtgao9naHlc6Ky8_TsOhbXwl8BIqPjfBmvMCO4YMHucCPnPFBWUkLkBOpBcGlZmKR9mfZrIc6hjX6AlJ9e-a9FS-WYMP6YddsfMeSDq5Brwm-B8egeHPzH2NfCd-OeRiIkU8g1kXGvDWnJEGex_E3GfTu6RhYTx8qWgtAOlEN74HqU47AnARcucc9g" height="200" width="auto" /><br><br>統冠超市]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4mg80wnsOpkwkr7ebwYqgCjBzvioRKCria-nLrEK-b4ZM0D4SoUMqdRUNodBtAIczaOoEFUVFU1OdusJB9rulBijDXa0Rpd1TQOyCiVeTX1ShBR3te6MQL2VFHM4MpYNmDQmsAmNSyrpYZXLzenlW_L-i6mCDJiX5YhrgJWb0lRpwQF4KEAXERnQCYb3zd1Ftn4M6eRZTS_q99ch16kjuvnrPDEw6ZGvrB0IVztJTE6zaE3sE2VHP7D-IcJHJVcfJ4EXKjiDZthwnm5pcmEihD8rMrpCSnO2Gi6w7yYPmKc5uht1UI8T71BkxRwXVSZ2VuUs_r91K-AHi3unoYLByRFbV2vCPJi2z6DfU5_Uo9S14ZLaSzyqRXkfjE0h7UI7RAW5gF9j8aP0q8yodIgRMt9jMoK4adUrDjZYZ8K1zvMZ4iopfhwKva6pGHgKofVa8Inj70sMERj0wwqS4h4nis3kOcd1-oKeWQ6EwDZycrjCDEMtBStc8Vv7FQus06xZlUM-mpOBxP61xS8FSumzo5C4LcWdqju_N710dQA9JDS5qUMn4OngxTUoJzel_nMWKtOb2S6Fe5NPpzLvFxi7PtC90er41b53dto-e-ZzgpA8m024pM86zzMSkC0Y79VI0sj63Px7_FiA" height="200" width="auto" /><br><br>統冠超市]]></description>
         <styleUrl>#icon-1709-0097A7-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5TNY8J4qJ7QGW0XWysTiJPGDfUtsVfC7J13Bjloou-NdYRT1leYE8EnNnd9lMAYeUWjDOyTKuhEF2_jVklEQQ5-YVV5RmcNLZu3hT5PDiaHH3DHFHJ6mT5RuN3phlCc9xfq2dUJD46RiADC52qb4GJU6Me_ggsXMZPTnp8FOiD_53pUPFyQU4uioxShlGFCtm-YWk7_Q_C-m4PpSMDsNaTMN1Zfrlv-SjzVAmURuo8hLg6BsTFT4o4jnNGNcEUJUWtggnwfxtOQj4_s1bgcAhAGi3JnOky6eJJvyrXixLnwmYBol4972UE1XyxD_N_sL5JumQ53Vv6wvQH4aU3rPHeYceGp4Wol2hTlRwu6ndqrxfGI2vHcdl0_72DX0ucrYuIQfgpTVuNSLhfPJc9HRaLbry0Wf5HuFxvanh0k7hnStOz-8jdO4B4Ws5wMiDKevz6lIdBQtd8VKjEmrPnbtgao9naHlc6Ky8_TsOhbXwl8BIqPjfBmvMCO4YMHucCPnPFBWUkLkBOpBcGlZmKR9mfZrIc6hjX6AlJ9e-a9FS-WYMP6YddsfMeSDq5Brwm-B8egeHPzH2NfCd-OeRiIkU8g1kXGvDWnJEGex_E3GfTu6RhYTx8qWgtAOlEN74HqU47AnARcucc9g</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4mg80wnsOpkwkr7ebwYqgCjBzvioRKCria-nLrEK-b4ZM0D4SoUMqdRUNodBtAIczaOoEFUVFU1OdusJB9rulBijDXa0Rpd1TQOyCiVeTX1ShBR3te6MQL2VFHM4MpYNmDQmsAmNSyrpYZXLzenlW_L-i6mCDJiX5YhrgJWb0lRpwQF4KEAXERnQCYb3zd1Ftn4M6eRZTS_q99ch16kjuvnrPDEw6ZGvrB0IVztJTE6zaE3sE2VHP7D-IcJHJVcfJ4EXKjiDZthwnm5pcmEihD8rMrpCSnO2Gi6w7yYPmKc5uht1UI8T71BkxRwXVSZ2VuUs_r91K-AHi3unoYLByRFbV2vCPJi2z6DfU5_Uo9S14ZLaSzyqRXkfjE0h7UI7RAW5gF9j8aP0q8yodIgRMt9jMoK4adUrDjZYZ8K1zvMZ4iopfhwKva6pGHgKofVa8Inj70sMERj0wwqS4h4nis3kOcd1-oKeWQ6EwDZycrjCDEMtBStc8Vv7FQus06xZlUM-mpOBxP61xS8FSumzo5C4LcWdqju_N710dQA9JDS5qUMn4OngxTUoJzel_nMWKtOb2S6Fe5NPpzLvFxi7PtC90er41b53dto-e-ZzgpA8m024pM86zzMSkC0Y79VI0sj63Px7_FiA</value>
           </Data>
         </ExtendedData>
         <Point>
