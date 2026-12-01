@@ -155,9 +155,12 @@ def assign(p):
         return A
     if fkey(p['name']) in FOREIGN:
         A.add('異邦人')
-    if s == BASE['title'] and p['folder'] not in BASE['folders']:
-        return A
     t = text(p)
+    if s == BASE['title'] and p['folder'] not in BASE['folders']:
+        for k, a in CFG.get('any_folder_keywords', {}).items():
+            if k != '_' and k in t:
+                A.add(a)
+        return A
     for a in ARCH:
         if any(k in t for k in keys(a)):
             A.add(a)
