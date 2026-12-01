@@ -19836,17 +19836,9 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>中央商場1978</name>
-        <styleUrl>#icon-1546-1A237E-labelson-nodesc</styleUrl>
-        <Point>
-          <coordinates>
-            120.541745,23.709095,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>彰化銀行 斗六分行</name>
-        <styleUrl>#icon-1546-1A237E-labelson-nodesc</styleUrl>
+        <name>彰化銀行 斗六分行1952</name>
+        <description>建築師待查</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
             120.541198,23.709019,0
@@ -19873,8 +19865,9 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>桂賓大旅社</name>
-        <styleUrl>#icon-1546-1A237E-labelson-nodesc</styleUrl>
+        <name>桂賓大旅社1970</name>
+        <description>建築師待查</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
             120.543208,23.711427,0
@@ -19898,15 +19891,6 @@
         <Point>
           <coordinates>
             121.576666,25.04038,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>格柵切割塊狀地球村美語</name>
-        <styleUrl>#icon-1546-1A237E-labelson-nodesc</styleUrl>
-        <Point>
-          <coordinates>
-            120.543525,23.711159,0
           </coordinates>
         </Point>
       </Placemark>
@@ -21603,8 +21587,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>疑似水河宅1968</name>
-        <description>康東龍</description>
+        <name>東泰造紙陳宅1968</name>
+        <description><![CDATA[簽證：康東龍<br>設計：王水河]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -22218,8 +22202,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>一樂大飯店</name>
-        <description>王水河</description>
+        <name>一樂大飯店1964</name>
+        <description><![CDATA[王水河<br>建築擴建、招牌設計]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -22258,8 +22242,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>台灣大飯店</name>
-        <description>王水河</description>
+        <name>台灣大飯店1968</name>
+        <description><![CDATA[陳景基/裕騰<br>建築外觀：王水河]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -22274,16 +22258,6 @@
         <Point>
           <coordinates>
             120.2900133,22.6310333,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>森山冰菓室</name>
-        <description>王水河？</description>
-        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
-        <Point>
-          <coordinates>
-            120.283827,22.626993,0
           </coordinates>
         </Point>
       </Placemark>
@@ -22498,7 +22472,7 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>臺中市地政大樓1993</name>
+        <name>臺中市中興地政事務所1993</name>
         <description>王文芳+王水河</description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
@@ -25864,11 +25838,11 @@
       </Placemark>
       <Placemark>
         <name>海員之家1960</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiubzABrh_pw9ja1l8u3XZ_Ogy4r1xW2wXyft5uHEWMta4DEHsyzz7Zxt8dLlFT9npks-gITYi0riGYOIpe2FazuLpYclWPsa8rTqcQNyXWngCpPuQ8V9Obyy1vRGXUIIFBZ8A0fiQCbRrQeE-3rHWcBz4iunRsPoLo-QoIkqdFWk54osTAQfJ7uBUqvpyAY_NhoIHBiqAxjw?fife=s16383" height="200" width="auto" /><br><br>港務局設計課]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi6ZzLhJnHCOf64M2jy96YC6frWD0wu-P9McOOYqFul3WpwpSDrIAufnHlTeqk16ZKVluI5j0SOqqpmR4-fRBhPsaG80pwZ-Qx8gOEtQuhVxmWb7WO5L2hcrP-vvVsIiankI8G9kCgc7FFnUYMDSpXDTPzBZIdj_NfNeu3CPiI7xx4irlMe2ib5X92L1UIpvMkloJHH8Z8VpQ?fife=s16383" height="200" width="auto" /><br><br>港務局設計課]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiubzABrh_pw9ja1l8u3XZ_Ogy4r1xW2wXyft5uHEWMta4DEHsyzz7Zxt8dLlFT9npks-gITYi0riGYOIpe2FazuLpYclWPsa8rTqcQNyXWngCpPuQ8V9Obyy1vRGXUIIFBZ8A0fiQCbRrQeE-3rHWcBz4iunRsPoLo-QoIkqdFWk54osTAQfJ7uBUqvpyAY_NhoIHBiqAxjw?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi6ZzLhJnHCOf64M2jy96YC6frWD0wu-P9McOOYqFul3WpwpSDrIAufnHlTeqk16ZKVluI5j0SOqqpmR4-fRBhPsaG80pwZ-Qx8gOEtQuhVxmWb7WO5L2hcrP-vvVsIiankI8G9kCgc7FFnUYMDSpXDTPzBZIdj_NfNeu3CPiI7xx4irlMe2ib5X92L1UIpvMkloJHH8Z8VpQ?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -26187,11 +26161,11 @@
       </Placemark>
       <Placemark>
         <name>共和大廈1963</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhFIaIb2ICDmcCanQeBghCfTFAcl1mdzyoxtSX8IMSpKBMTGPDhQTmUY7a2IGSmVsB_2ihEoBV3jt1AYkNo-r6toDntJ2m0YtqrizDU3NSVNvB2KdYEXzJsm15c7l2th7MVDKziisIZIt6D9auUrUS4txZdtN-M1Sd7SvJNIQNqs5J0KM14sCBp-8wRhDiJl_tcfjbTIikfixM?fife=s16383" height="200" width="auto" /><br><br>徐哲琳掛牌<br>李徵道機師設計(台北第一棟住宅大廈？)<br>https://www.facebook.com/photo/?fbid=10157478535828618&set=a.10151834790708618]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjOOzsQJMQjdr2H0oSxwfEo5r_9gWPoeeyqlW674VCn7T63anqC2LCf9OpfEmhw7RztyX9_6hyBjdg3EtjcDZIfrivDYPYlU7YjpfjkLm_bdbNErI5_mKU4fJB2A0D3eYQclfvZqEJgSM_l_kD4I5NG-ORRg2mkmxEBxm06byx81LhzTMzjwtf3MQ85jej9THyjcgWVn7NrCr4?fife=s16383" height="200" width="auto" /><br><br>徐哲琳掛牌<br>李徵道機師設計(台北第一棟住宅大廈？)<br>https://www.facebook.com/photo/?fbid=10157478535828618&set=a.10151834790708618]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhFIaIb2ICDmcCanQeBghCfTFAcl1mdzyoxtSX8IMSpKBMTGPDhQTmUY7a2IGSmVsB_2ihEoBV3jt1AYkNo-r6toDntJ2m0YtqrizDU3NSVNvB2KdYEXzJsm15c7l2th7MVDKziisIZIt6D9auUrUS4txZdtN-M1Sd7SvJNIQNqs5J0KM14sCBp-8wRhDiJl_tcfjbTIikfixM?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjOOzsQJMQjdr2H0oSxwfEo5r_9gWPoeeyqlW674VCn7T63anqC2LCf9OpfEmhw7RztyX9_6hyBjdg3EtjcDZIfrivDYPYlU7YjpfjkLm_bdbNErI5_mKU4fJB2A0D3eYQclfvZqEJgSM_l_kD4I5NG-ORRg2mkmxEBxm06byx81LhzTMzjwtf3MQ85jej9THyjcgWVn7NrCr4?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -26851,7 +26825,7 @@
       </Placemark>
       <Placemark>
         <name>國立編譯館1967</name>
-        <description>張昌華/華泰</description>
+        <description><![CDATA[張昌華/華泰<br>https://www.naer.edu.tw/PageDoc/Detail?fid=38&id=12]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -35908,8 +35882,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>水河企業大樓1980</name>
-        <description><![CDATA[王文芳+王水河<br>起造人：水河企業有限公司王水河]]></description>
+        <name>水河企業大樓(華士飯店)1980</name>
+        <description><![CDATA[王文芳+王水河<br>起造人：水河企業有限公司王水河<br>https://www.facebook.com/share/p/1CjfEhCQEH/]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -35959,7 +35933,7 @@
       </Placemark>
       <Placemark>
         <name>水河畫房/王文芳建築師事務所2009</name>
-        <description>王文芳+王水河</description>
+        <description><![CDATA[王文芳+王水河<br>王文芳1969年開業水河建築師事務所]]></description>
         <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -37741,6 +37715,76 @@
         <Point>
           <coordinates>
             120.3893527,24.0638047,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>台灣大飯店水河體招牌1967</name>
+        <description>王水河</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.5382102,24.0806893,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鐵砧山鄭成功像1964</name>
+        <description>王水河</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.645842955749,24.3572581569764,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>金國大飯店1968</name>
+        <description><![CDATA[建築設計：王文芳<br>美術：王水河<br>裝潢：顏雲連<br>簽證：簡茂雄/嵩儀]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.6821026,24.1372503,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>華士大飯店1979</name>
+        <description>王水河+王文芳</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.544649,23.709473,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>小夜曲大舞廳裝潢1962</name>
+        <description><![CDATA[王水河<br>https://www.facebook.com/groups/185427322881021/posts/741830067240741/]]></description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.6824544,24.1413509,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>忠孝國小活動中心+司令台1988</name>
+        <description>王水河+王文芳</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.673254084248,24.1372579763597,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>東記印刷廠大門1969</name>
+        <description>王水河</description>
+        <styleUrl>#icon-1546-1A237E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            120.545769,24.185267,0
           </coordinates>
         </Point>
       </Placemark>
@@ -44162,11 +44206,11 @@
       </Placemark>
       <Placemark>
         <name>可愛鐵工大門</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiKDy4hPiQ9bp2TFq2U2JAhtiL87gnjIfjKxkBCXoxaF3xfueXfz41Q9pROahi-xZQUijgf6LpAm5OJGHdGhh0Bz00bxudUGoGUnmXZJAXcEdE4vFT_ifY3rQ6fsBpIM8XECwbGnI_gVjJF3RbhJTXJZ4SQCwGWqn13YynwXz_xiB70VWvlGUt6d23yGSXk9ohKpx_6fufxMkeVDDRdMprDM_nIq3yGhtgQyud52dbfG-i7piIVMEmADw7gOg?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg_ctiZ7xBoN2jHWfYabE6_4-O5jzDpjq5V48GOSC1KK6k2ZkxjVm9WKYZsPdrs0UMSPASKWF0efa66y4gzTTE0j3TCHlhZr_imiMjCch4rK_JrZB_YTFwzuKaBY8Flt514VN-PF4T7L5ef01SFamuHkZgRud2KhxPyC-k_vmXng8LXjqsTHUkOI3sOPDBueoHAknT51pGjK0bsyJ68KtDXAZ80zRDov5TuuBtmFfXTybQPZFdAS1nFzei3vQ?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1796-9C27B0-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiKDy4hPiQ9bp2TFq2U2JAhtiL87gnjIfjKxkBCXoxaF3xfueXfz41Q9pROahi-xZQUijgf6LpAm5OJGHdGhh0Bz00bxudUGoGUnmXZJAXcEdE4vFT_ifY3rQ6fsBpIM8XECwbGnI_gVjJF3RbhJTXJZ4SQCwGWqn13YynwXz_xiB70VWvlGUt6d23yGSXk9ohKpx_6fufxMkeVDDRdMprDM_nIq3yGhtgQyud52dbfG-i7piIVMEmADw7gOg?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg_ctiZ7xBoN2jHWfYabE6_4-O5jzDpjq5V48GOSC1KK6k2ZkxjVm9WKYZsPdrs0UMSPASKWF0efa66y4gzTTE0j3TCHlhZr_imiMjCch4rK_JrZB_YTFwzuKaBY8Flt514VN-PF4T7L5ef01SFamuHkZgRud2KhxPyC-k_vmXng8LXjqsTHUkOI3sOPDBueoHAknT51pGjK0bsyJ68KtDXAZ80zRDov5TuuBtmFfXTybQPZFdAS1nFzei3vQ?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -51132,11 +51176,11 @@
       </Placemark>
       <Placemark>
         <name>中壢浸信會1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgzEDjFw918aDM_SlQHv2aG9DcZ2bHuTrLZp-ebemEyVDR7ktntiYgLavSW32ozxCO_gdmtl4sdlxhyxIWe6lGdxTSSSMknVF3YmYYHQP6FKfUzwwOeURljbiM7_IRnOnmIOB9eb4z9MtLFBCJa885r-urgZoCABDz4r9TQT58SBOgIDErgYX9BMQUwdUxkWuvdn3gaRAFYn_A?fife=s16383" height="200" width="auto" /><br><br>黃有良/大宇<br>落水口<br>建築特刊68]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjPKKif4vWsqU6FqHQigyOsnyIm9Wkd8qDyUQyoaBWvAH2Qd_jnLVLOzVXXdSsDXp2fKn-MM0cyaxkmsCeAe-3nKh7t516DoIgXZqTnQdt7su_V_i7ITlDf7jXiWYF2B39s79w1_4kY5PiF1jC7TPX6jtYfISBvTVbPfkNcu0Ho0MFCwMpI81bbBCU9LvfgnRRjXV1JhB0RnyE?fife=s16383" height="200" width="auto" /><br><br>黃有良/大宇<br>落水口<br>建築特刊68]]></description>
         <styleUrl>#icon-1671-BDBDBD-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgzEDjFw918aDM_SlQHv2aG9DcZ2bHuTrLZp-ebemEyVDR7ktntiYgLavSW32ozxCO_gdmtl4sdlxhyxIWe6lGdxTSSSMknVF3YmYYHQP6FKfUzwwOeURljbiM7_IRnOnmIOB9eb4z9MtLFBCJa885r-urgZoCABDz4r9TQT58SBOgIDErgYX9BMQUwdUxkWuvdn3gaRAFYn_A?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjPKKif4vWsqU6FqHQigyOsnyIm9Wkd8qDyUQyoaBWvAH2Qd_jnLVLOzVXXdSsDXp2fKn-MM0cyaxkmsCeAe-3nKh7t516DoIgXZqTnQdt7su_V_i7ITlDf7jXiWYF2B39s79w1_4kY5PiF1jC7TPX6jtYfISBvTVbPfkNcu0Ho0MFCwMpI81bbBCU9LvfgnRRjXV1JhB0RnyE?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -56237,7 +56281,7 @@
       </Placemark>
       <Placemark>
         <name>豐中戲院1952～2004</name>
-        <description><![CDATA[1944創立<br>張溫鷹市長家族所有]]></description>
+        <description><![CDATA[1944創立<br>張溫鷹市長家族所有<br>室內外裝潢、電影看板：王水河]]></description>
         <styleUrl>#icon-1709-0097A7-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -56377,7 +56421,7 @@
       </Placemark>
       <Placemark>
         <name>東平診所(原戲院)1956</name>
-        <description><![CDATA[於1956年(民國45年)由蕭冬平醫生買下人力輕便車車站改建而成。蕭冬平醫生出生於今彰化縣社頭鄉，自幼家中貧困但努力求學，為當時少數考上台北醫專(今台大醫學院前身)台人子弟。1939年畢業後陸續在中興醫院、台中醫院與靜和醫院等地研習行醫。後在今冬平診所對面開業行醫，纂下一筆錢後便買下當時的人力輕便車站與鐵軌將之改建成戲院，平日撥放西洋、日本等地影片，後因電視普及便收起戲院再度改為診所營業之用。<br><br>王水河有做設計]]></description>
+        <description><![CDATA[於1956年(民國45年)由蕭冬平醫生買下人力輕便車車站改建而成。蕭冬平醫生出生於今彰化縣社頭鄉，自幼家中貧困但努力求學，為當時少數考上台北醫專(今台大醫學院前身)台人子弟。1939年畢業後陸續在中興醫院、台中醫院與靜和醫院等地研習行醫。後在今冬平診所對面開業行醫，纂下一筆錢後便買下當時的人力輕便車站與鐵軌將之改建成戲院，平日撥放西洋、日本等地影片，後因電視普及便收起戲院再度改為診所營業之用。<br><br>室內外裝潢：王水河]]></description>
         <styleUrl>#icon-1709-0097A7-labelson</styleUrl>
         <Point>
           <coordinates>
@@ -56527,11 +56571,11 @@
       </Placemark>
       <Placemark>
         <name>成都戲院</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v5-Thxj8a5AHXGmgiwijLRzvi7TtNnGW6IyeOKSLunfYcOc7-Y5zewCzXG6sttz6wqv7IvQPdoTiNv06NCoKxmeKS57tsnISg_okCW58gsM7wwkWE0JoC3EwOkthKIT2TIRdVMmRgjvLRqRgqFJNRLXW57Eyfpt2LPyq9y-9RCBPuHGLFH9Uz_wZEASXQEVAH9SDKCLQu1q5d1l2l46j1Imj6V45cSdOgWNSRYnpALQLs4NyOQtZlpWwfHFFsz4BHi1mO2zvox1_2pLMZLpZq8BQ62C5KLobFzqfWTLHYTdpbkqf_sQRsfvVDQhw5fd2dLxo0li281RMQ3O0ycSICEn3lJvMCZoW6Nmleg3hvgbxmdZXZ6JZLfWsA17nrR0uuZnW9K5F1-Rhups4X9ojbyboLTqeDDMiFv1pLquHRfQAvmYdC6CAq9lIII0qrKeynOs_xDJ-vgNmiT7xrszZPZ-FqzWOjOfNnNPHD-AAohXgUT_IHpjhPxcyE5ESpBQsLzxpLIjVV7_XBUW-k_zp1u1hxkQlhh9-19tAjznWSmv_3BcgkcN4Ihps0EGhe-X8zgOFTHtb6oLBAnyRApoe1VBiCJdAlBNEGZq2NS3FWJksT0eZP7-3FOz4_2COS2GyUxTQwz6BDPUTw" height="200" width="auto" /><br><br>統冠超市]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4Qdva0zqkxdaDnUjuxoc5ppKE4QQX-DuiFzu08r05epya0QCihP-mNxR7x450ZtyndAjmNgzbZ0LlvJwTcV53oVPttb_sOMAc3s9RHIeYMj1FSwPiW5ibn1T08qtVucj50syqn1PJGElAalK8yX0c1MlVZOauwZeqBLJ1JJg_f3FyfcH5VX7Bf2mJ374ftNi0_i-Y-U58tBxaefdn2IiXV0t5TZ1RvNVWkF_dPEp0J8kQV6fcuYAeWjsPOBfx9ybnwagseNrheIefcVhLgTs_0fXtYpBNSV9DNEpM0k6M4wsTBYMcClxrxHvRgBUrook6QeGmDx-xS-qPoxng7LFkEQlpYOICTVpqsdr3UkGaxneav-Z2UisgEbszUr9xpAPFU7EEL-H2XmO8kEyveZkwatidNcW8jYFhHM-1moOGU5_nNx_zeTgL9HzASmlprhvtppYixPXMU1ydZuU4L3XbJwElwZ7NspOu4qmxh7rPU66u3NlLRRWIEiXufEUqmz0z9dZKCw64SK5ronDhFw4r0dmRU15I_ktDdSrr5IxCaRJq7VBMJrhnmleDIvw5H2iCSw-Xn91Q1I3FeCEsJm8KlhMdtQL7Rhizc2Q9UiuZd0Mc3fwVmk7wD21BiNIGeWmuImPVkl6Q3QQ" height="200" width="auto" /><br><br>統冠超市]]></description>
         <styleUrl>#icon-1709-0097A7-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v5-Thxj8a5AHXGmgiwijLRzvi7TtNnGW6IyeOKSLunfYcOc7-Y5zewCzXG6sttz6wqv7IvQPdoTiNv06NCoKxmeKS57tsnISg_okCW58gsM7wwkWE0JoC3EwOkthKIT2TIRdVMmRgjvLRqRgqFJNRLXW57Eyfpt2LPyq9y-9RCBPuHGLFH9Uz_wZEASXQEVAH9SDKCLQu1q5d1l2l46j1Imj6V45cSdOgWNSRYnpALQLs4NyOQtZlpWwfHFFsz4BHi1mO2zvox1_2pLMZLpZq8BQ62C5KLobFzqfWTLHYTdpbkqf_sQRsfvVDQhw5fd2dLxo0li281RMQ3O0ycSICEn3lJvMCZoW6Nmleg3hvgbxmdZXZ6JZLfWsA17nrR0uuZnW9K5F1-Rhups4X9ojbyboLTqeDDMiFv1pLquHRfQAvmYdC6CAq9lIII0qrKeynOs_xDJ-vgNmiT7xrszZPZ-FqzWOjOfNnNPHD-AAohXgUT_IHpjhPxcyE5ESpBQsLzxpLIjVV7_XBUW-k_zp1u1hxkQlhh9-19tAjznWSmv_3BcgkcN4Ihps0EGhe-X8zgOFTHtb6oLBAnyRApoe1VBiCJdAlBNEGZq2NS3FWJksT0eZP7-3FOz4_2COS2GyUxTQwz6BDPUTw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4Qdva0zqkxdaDnUjuxoc5ppKE4QQX-DuiFzu08r05epya0QCihP-mNxR7x450ZtyndAjmNgzbZ0LlvJwTcV53oVPttb_sOMAc3s9RHIeYMj1FSwPiW5ibn1T08qtVucj50syqn1PJGElAalK8yX0c1MlVZOauwZeqBLJ1JJg_f3FyfcH5VX7Bf2mJ374ftNi0_i-Y-U58tBxaefdn2IiXV0t5TZ1RvNVWkF_dPEp0J8kQV6fcuYAeWjsPOBfx9ybnwagseNrheIefcVhLgTs_0fXtYpBNSV9DNEpM0k6M4wsTBYMcClxrxHvRgBUrook6QeGmDx-xS-qPoxng7LFkEQlpYOICTVpqsdr3UkGaxneav-Z2UisgEbszUr9xpAPFU7EEL-H2XmO8kEyveZkwatidNcW8jYFhHM-1moOGU5_nNx_zeTgL9HzASmlprhvtppYixPXMU1ydZuU4L3XbJwElwZ7NspOu4qmxh7rPU66u3NlLRRWIEiXufEUqmz0z9dZKCw64SK5ronDhFw4r0dmRU15I_ktDdSrr5IxCaRJq7VBMJrhnmleDIvw5H2iCSw-Xn91Q1I3FeCEsJm8KlhMdtQL7Rhizc2Q9UiuZd0Mc3fwVmk7wD21BiNIGeWmuImPVkl6Q3QQ</value>
           </Data>
         </ExtendedData>
         <Point>
