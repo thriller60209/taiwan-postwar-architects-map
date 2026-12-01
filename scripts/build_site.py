@@ -264,7 +264,36 @@ TAI_PLACE = re.compile(r'(?<![陽舞令電文塔平講櫃月窗站戲看])台(?=
 
 
 def tai(text):
-    return TAI_PLACE.sub('臺', text)
+    """Display text: every 台 becomes 臺 and full-width brackets become ASCII ()."""
+    return text.replace('台', '臺').replace('（', '(').replace('）', ')')
+
+
+PRIMARY_SRC = '蓬萊異聞錄'   # when a work appears in several maps, its name comes from here
+
+
+def apply_same_place(items):
+    """CFG['same_place']: groups of [map, point name] that are one building under different names.
+    Their items are folded into one; the 蓬萊異聞錄 point (if any) leads."""
+    for group in CFG.get('same_place', []):
+        if isinstance(group, str):
+            continue
+        want = {(s, n) for s, n in group}
+        hit = [k for k, (prim, secs, A) in enumerate(items)
+               if any((q['src'], q['name']) in want for q in [prim] + secs)]
+        if len(hit) < 2:
+            print('same_place: not found', group, file=sys.stderr)
+            continue
+        pts_, A_ = [], set()
+        for k in hit:
+            prim, secs, A = items[k]
+            pts_ += [prim] + secs
+            A_ |= A
+        lead = next((q for q in pts_ if q['src'] == PRIMARY_SRC), pts_[0])
+        merged = (lead, [q for q in pts_ if q is not lead], A_)
+        items[hit[0]] = merged
+        for k in sorted(hit[1:], reverse=True):
+            del items[k]
+    return items
 
 
 def resolve_merges(pts):
@@ -336,6 +365,7 @@ def build():
             taken.add(len(items) - 1)
             st[1] += 1
     build.stats = stats
+    apply_same_place(items)
 
     aidx = {a: i for i, a in enumerate(ARCH)}
     B = []
@@ -357,7 +387,6 @@ def build():
             extra = [x for x in extra if plain(x) not in pq]
             extra.append(q['desc'])
         d = clean('<br><br>'.join(parts + extra))
-        d = re.sub(r'(<[^>]*>)|([^<]+)', lambda m: m.group(1) or tai(m.group(2)), d)   # text only, never inside tags/URLs
         # 王秀蓮's My Map sorts her works into building types (one folder each): show it first
         types = []
         for q in [prim] + secs:
@@ -368,16 +397,18 @@ def build():
             d = '異邦人：' + fa[0] + ('<br><br>' + d if d else '')
         if types:
             d = '類型：' + '、'.join(types) + ('<br><br>' + d if d else '')
-        name = prim['name'].strip().replace('\n', ' ')
+        d = re.sub(r'(<[^>]*>)|([^<]+)', lambda m: m.group(1) or tai(m.group(2)), d)   # text only, never inside tags/URLs
+        named = next((q for q in [prim] + secs if q['src'] == PRIMARY_SRC), prim)
+        name = named['name'].strip().replace('\n', ' ')
         if year(name) is None:   # same place: keep the name that carries a year
-            for q in secs:
+            for q in [prim] + secs:
                 if year(q['name']) is not None:
                     name = q['name'].strip().replace('\n', ' ')
                     break
         name = tai(name)
         alln = ' '.join([name] + [q['name'] for q in secs])
         t = (alln + ' ' + plain(html.unescape(re.sub('<[^>]+>', ' ', '<br>'.join([prim['desc']] + [q['desc'] for q in secs]))))).lower()
-        B.append(dict(n=name, y=year(name), a=a, lat=round(lat, 6), lng=round(lng, 6), d=d, s=src, t=t))
+        B.append(dict(n=name, y=year(name), a=a, lat=round(lat, 6), lng=round(lng, 6), d=d, s=[tai(x) for x in src], t=t))
     return {'arch': ARCH, 'b': B}
 
 

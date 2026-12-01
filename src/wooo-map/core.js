@@ -259,7 +259,7 @@ export async function mountWoooMap(container, opts = {}) {
   const archList = $("archList");
   const rows = ARCH.map((name, k) => {
     const el = document.createElement("div"); el.className = "wooo-map__arch"; el.style.setProperty("--c", COLORS[k]);
-    el.innerHTML = `<div class="wooo-map__row" role="button" tabindex="0" aria-pressed="false"><span class="wooo-map__chk"></span><span class="wooo-map__name">${esc(name)}<small>（${byArch[k].length}）</small></span><span class="wooo-map__badge" hidden></span><button type="button" class="wooo-map__tog" aria-expanded="false" aria-label="展開 ${esc(name)} 作品列表"></button></div><ul class="wooo-map__list wooo-map__works"></ul>`;
+    el.innerHTML = `<div class="wooo-map__row" role="button" tabindex="0" aria-pressed="false"><span class="wooo-map__chk"></span><span class="wooo-map__name">${esc(name)}<small>(${byArch[k].length})</small></span><span class="wooo-map__badge" hidden></span><button type="button" class="wooo-map__tog" aria-expanded="false" aria-label="展開 ${esc(name)} 作品列表"></button></div><ul class="wooo-map__list wooo-map__works"></ul>`;
     const row = el.firstChild, tog = el.querySelector(".wooo-map__tog");
     row.addEventListener("click", (e) => { if (e.target.closest(".wooo-map__tog")) return; toggle(k); });
     row.addEventListener("keydown", (e) => { if (e.target === row && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(k); } });

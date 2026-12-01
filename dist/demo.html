@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>demo: /archive/map host / wooo-map 1cd9c8f3a9</title>
-<link rel="stylesheet" href="wooo-map/wooo-map.css?v=1cd9c8f3a9">
+<title>demo: /archive/map host / wooo-map 6cfd14cc2e</title>
+<link rel="stylesheet" href="wooo-map/wooo-map.css?v=6cfd14cc2e">
 <!-- Test page only. Mirrors the official Astro site (handoff 2026-11-19: global.css,
      BaseLayout, map.astro host): fonts, 1280px .site, terminal command line and the
      map host height, so the module can be checked exactly as it is embedded. -->
@@ -64,9 +64,9 @@ main{flex:1}
 document.addEventListener("pointermove",e=>{const r=document.documentElement.style;r.setProperty("--cursor-x",e.clientX+"px");r.setProperty("--cursor-y",e.clientY+"px");},{passive:true});
 </script>
 <script type="module">
-import { mountWoooMap } from "./wooo-map/wooo-map.js?v=1cd9c8f3a9";
+import { mountWoooMap } from "./wooo-map/wooo-map.js?v=6cfd14cc2e";
 const host = document.getElementById("map-host");
-const opts = { architectsUrl: "../data/architects.json?v=38dee8ad4a", buildingsUrl: "../data/buildings.json?v=38dee8ad4a", initialView: "taiwan", mobileBreakpoint: 760 };
+const opts = { architectsUrl: "../data/architects.json?v=8706690b2b", buildingsUrl: "../data/buildings.json?v=8706690b2b", initialView: "taiwan", mobileBreakpoint: 760 };
 let map = await mountWoooMap(host, opts);
 // ?remount=N : mount/destroy N times to check that destroy() leaves nothing behind
 const n = +new URLSearchParams(location.search).get("remount") || 0;
