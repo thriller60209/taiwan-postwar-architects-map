@@ -1,7 +1,7 @@
 {
  "name": "wooo-map",
  "version": "6cfd14cc2e",
- "dataVersion": "8706690b2b",
+ "dataVersion": "aa5c04a38b",
  "entry": "wooo-map.js",
  "style": "wooo-map.css",
  "export": "mountWoooMap(container, { architectsUrl, buildingsUrl, data, initialView, mobileBreakpoint, L, leafletUrl }) -> { destroy(), map, element }",
