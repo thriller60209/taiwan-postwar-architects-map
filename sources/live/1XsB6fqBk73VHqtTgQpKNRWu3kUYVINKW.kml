@@ -495,7 +495,7 @@
         </Icon>
       </IconStyle>
     </Style>
-    <Style id="icon-seq2-0-58-0288D1-labelson-nodesc">
+    <Style id="icon-seq2-0-58-0288D1-labelson">
       <IconStyle>
         <color>ffd18802</color>
         <scale>1</scale>
@@ -503,11 +503,8 @@
           <href>images/icon-59.png</href>
         </Icon>
       </IconStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
     </Style>
-    <Style id="icon-seq2-0-59-0288D1-labelson">
+    <Style id="icon-seq2-0-59-0288D1-labelson-nodesc">
       <IconStyle>
         <color>ffd18802</color>
         <scale>1</scale>
@@ -515,6 +512,9 @@
           <href>images/icon-60.png</href>
         </Icon>
       </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
     </Style>
     <Style id="icon-seq2-0-6-0288D1-labelson">
       <IconStyle>
@@ -525,7 +525,7 @@
         </Icon>
       </IconStyle>
     </Style>
-    <Style id="icon-seq2-0-60-0288D1-labelson-nodesc">
+    <Style id="icon-seq2-0-60-0288D1-labelson">
       <IconStyle>
         <color>ffd18802</color>
         <scale>1</scale>
@@ -533,9 +533,6 @@
           <href>images/icon-61.png</href>
         </Icon>
       </IconStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
     </Style>
     <Style id="icon-seq2-0-61-0288D1-labelson">
       <IconStyle>
@@ -573,7 +570,7 @@
         </Icon>
       </IconStyle>
     </Style>
-    <Style id="icon-seq2-0-65-0288D1-labelson">
+    <Style id="icon-seq2-0-65-0288D1-labelson-nodesc">
       <IconStyle>
         <color>ffd18802</color>
         <scale>1</scale>
@@ -581,8 +578,11 @@
           <href>images/icon-66.png</href>
         </Icon>
       </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
     </Style>
-    <Style id="icon-seq2-0-66-0288D1-labelson-nodesc">
+    <Style id="icon-seq2-0-66-0288D1-labelson">
       <IconStyle>
         <color>ffd18802</color>
         <scale>1</scale>
@@ -590,9 +590,6 @@
           <href>images/icon-67.png</href>
         </Icon>
       </IconStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
     </Style>
     <Style id="icon-seq2-0-67-0288D1-labelson">
       <IconStyle>
@@ -663,15 +660,6 @@
         <scale>1</scale>
         <Icon>
           <href>images/icon-74.png</href>
-        </Icon>
-      </IconStyle>
-    </Style>
-    <Style id="icon-seq2-0-74-0288D1-labelson">
-      <IconStyle>
-        <color>ffd18802</color>
-        <scale>1</scale>
-        <Icon>
-          <href>images/icon-75.png</href>
         </Icon>
       </IconStyle>
     </Style>
@@ -816,18 +804,6 @@
         <scale>1</scale>
         <Icon>
           <href>images/icon-108.png</href>
-        </Icon>
-      </IconStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
-    </Style>
-    <Style id="icon-seq2-1-108-0288D1-labelson-nodesc">
-      <IconStyle>
-        <color>ffd18802</color>
-        <scale>1</scale>
-        <Icon>
-          <href>images/icon-109.png</href>
         </Icon>
       </IconStyle>
       <BalloonStyle>
@@ -4806,6 +4782,18 @@
         <text><![CDATA[<h3>$[name]</h3>]]></text>
       </BalloonStyle>
     </Style>
+    <Style id="icon-seq2-3-72-0288D1-labelson-nodesc">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>images/icon-73.png</href>
+        </Icon>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
     <Style id="icon-seq2-3-8-0288D1-labelson-nodesc">
       <IconStyle>
         <color>ffd18802</color>
@@ -5637,18 +5625,9 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>中央研究院民族學研究所標本陳列室新建工程1982</name>
-        <styleUrl>#icon-seq2-0-58-0288D1-labelson-nodesc</styleUrl>
-        <Point>
-          <coordinates>
-            121.6169163,25.0393591,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>國立成功大學文學院1984</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-59-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-58-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             120.217502,23.000666,0
@@ -5657,7 +5636,7 @@
       </Placemark>
       <Placemark>
         <name>高雄師範學院學生活動中心新建工程1984</name>
-        <styleUrl>#icon-seq2-0-60-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-0-59-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.320666,22.624488,0
@@ -5667,7 +5646,7 @@
       <Placemark>
         <name>歷史文物陳列館 1985</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-61-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-60-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.616161,25.039555,0
@@ -5677,7 +5656,7 @@
       <Placemark>
         <name>德隆纖維工業股份有限公司1985</name>
         <description><![CDATA[拆<br>王大閎]]></description>
-        <styleUrl>#icon-seq2-0-62-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-61-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.42044,25.030043,0
@@ -5687,7 +5666,7 @@
       <Placemark>
         <name>中央研究院植物暨微生物學研究所1985</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-63-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-62-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.615251,25.042546,0
@@ -5697,7 +5676,7 @@
       <Placemark>
         <name>中央研究院分子生物研究所1985</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-64-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-63-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.613913,25.043213,0
@@ -5707,7 +5686,7 @@
       <Placemark>
         <name>中研院宿舍1989</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-65-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-64-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.617964,25.043451,0
@@ -5716,7 +5695,7 @@
       </Placemark>
       <Placemark>
         <name>工業技術研究院實驗室第78館新建工程1990</name>
-        <styleUrl>#icon-seq2-0-66-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-0-65-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.047377,24.772302,0
@@ -5726,7 +5705,7 @@
       <Placemark>
         <name>儒林居1991</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-67-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-66-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.47134,25.030759,0
@@ -5736,7 +5715,7 @@
       <Placemark>
         <name>永盛建設李雄慶宅1991</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-68-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-67-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             120.35961,22.662349,0
@@ -5746,7 +5725,7 @@
       <Placemark>
         <name>陳夏雨宅1992</name>
         <description>王大閎退休作</description>
-        <styleUrl>#icon-seq2-0-69-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-68-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             120.670116,24.14226,0
@@ -5756,7 +5735,7 @@
       <Placemark>
         <name>王大閎建國南路重建2014</name>
         <description>宗邁重建</description>
-        <styleUrl>#icon-seq2-0-70-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-69-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.524106,25.071264,0
@@ -5766,7 +5745,7 @@
       <Placemark>
         <name>亞東技術學院</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-71-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-70-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.452591,24.995422,0
@@ -5776,7 +5755,7 @@
       <Placemark>
         <name>徐有庠宅</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-72-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-71-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.45293,25.0003,0
@@ -5786,7 +5765,7 @@
       <Placemark>
         <name>亞東女籃體育館</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-73-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-72-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.453121,25.000822,0
@@ -5796,7 +5775,7 @@
       <Placemark>
         <name>北投節能實驗地下住宅(未建)</name>
         <description>王大閎</description>
-        <styleUrl>#icon-seq2-0-74-0288D1-labelson</styleUrl>
+        <styleUrl>#icon-seq2-0-73-0288D1-labelson</styleUrl>
         <Point>
           <coordinates>
             121.50497,25.14799,0
@@ -6579,17 +6558,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>國立政治大學文學館新建工程</name>
-        <styleUrl>#icon-seq2-1-83-0288D1-labelson-nodesc</styleUrl>
-        <Point>
-          <coordinates>
-            121.5736705,24.981676,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>台北魚市場 </name>
-        <styleUrl>#icon-seq2-1-84-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-83-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.489488,25.050196,0
@@ -6598,7 +6568,7 @@
       </Placemark>
       <Placemark>
         <name>國立交通大學建校九十週年紀念亭園新建工程</name>
-        <styleUrl>#icon-seq2-1-85-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-84-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.9991053,24.7866755,0
@@ -6607,7 +6577,7 @@
       </Placemark>
       <Placemark>
         <name>高雄前鎮魚市場地磅室及停車場及倉庫新建工程</name>
-        <styleUrl>#icon-seq2-1-86-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-85-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.315913,22.571462,0
@@ -6616,7 +6586,7 @@
       </Placemark>
       <Placemark>
         <name>台灣土地開發公司內壢工業區服務中心</name>
-        <styleUrl>#icon-seq2-1-87-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-86-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.239267,24.978657,0
@@ -6625,7 +6595,7 @@
       </Placemark>
       <Placemark>
         <name>基隆市安樂社區國民住宅新建工程</name>
-        <styleUrl>#icon-seq2-1-88-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-87-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.7190334,25.124914,0
@@ -6634,7 +6604,7 @@
       </Placemark>
       <Placemark>
         <name>土地銀行豐原分行辦公大樓新建工程</name>
-        <styleUrl>#icon-seq2-1-89-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-88-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.7146159,24.2509505,0
@@ -6643,7 +6613,7 @@
       </Placemark>
       <Placemark>
         <name>季秀虹住宅新建工程</name>
-        <styleUrl>#icon-seq2-1-90-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-89-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.55322,25.11186,0
@@ -6652,7 +6622,7 @@
       </Placemark>
       <Placemark>
         <name>成理成女士住宅改建工程</name>
-        <styleUrl>#icon-seq2-1-91-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-90-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.5419626,25.0048711,0
@@ -6661,7 +6631,7 @@
       </Placemark>
       <Placemark>
         <name>國立政治大學研討室及出版部工程</name>
-        <styleUrl>#icon-seq2-1-92-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-91-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.5738804,24.986727,0
@@ -6670,7 +6640,7 @@
       </Placemark>
       <Placemark>
         <name>華夏海灣塑膠公司頭份總廠軟質加工廠膠布工場新建工程</name>
-        <styleUrl>#icon-seq2-1-93-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-92-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.8895629,24.6851949,0
@@ -6679,7 +6649,7 @@
       </Placemark>
       <Placemark>
         <name>台南衛理公會新建教室工程</name>
-        <styleUrl>#icon-seq2-1-94-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-93-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.1994207,22.9815997,0
@@ -6688,7 +6658,7 @@
       </Placemark>
       <Placemark>
         <name>台灣銀行基隆倉庫新建工程</name>
-        <styleUrl>#icon-seq2-1-95-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-94-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.7448685,25.1314083,0
@@ -6697,7 +6667,7 @@
       </Placemark>
       <Placemark>
         <name>勝宏實業公司鐵工廠新建工程1971</name>
-        <styleUrl>#icon-seq2-1-96-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-95-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.228568,25.007757,0
@@ -6706,7 +6676,7 @@
       </Placemark>
       <Placemark>
         <name>趙廷箴住宅新建工程</name>
-        <styleUrl>#icon-seq2-1-97-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-96-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.54643,25.10932,0
@@ -6715,7 +6685,7 @@
       </Placemark>
       <Placemark>
         <name>雙連市場整建計劃</name>
-        <styleUrl>#icon-seq2-1-98-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-97-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.516559,25.056887,0
@@ -6724,7 +6694,7 @@
       </Placemark>
       <Placemark>
         <name>杭州南路公寓新建工程(仁安公寓)</name>
-        <styleUrl>#icon-seq2-1-99-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-98-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.527759,25.038834,0
@@ -6733,7 +6703,7 @@
       </Placemark>
       <Placemark>
         <name>南投中學大禮堂圖書館綜合建築工程</name>
-        <styleUrl>#icon-seq2-1-100-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-99-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.679831,23.909314,0
@@ -6742,7 +6712,7 @@
       </Placemark>
       <Placemark>
         <name>CCCK450陳其寬-台中縣柯比意廣場</name>
-        <styleUrl>#icon-seq2-1-101-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-100-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.5937403,24.1880343,0
@@ -6751,7 +6721,7 @@
       </Placemark>
       <Placemark>
         <name>彰化海頓公園二期別墅住宅新建工程</name>
-        <styleUrl>#icon-seq2-1-102-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-101-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.5527,24.050736,0
@@ -6760,7 +6730,7 @@
       </Placemark>
       <Placemark>
         <name>彭武英等十二名集合住宅新建工程</name>
-        <styleUrl>#icon-seq2-1-103-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-102-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.2185225,24.9493838,0
@@ -6769,7 +6739,7 @@
       </Placemark>
       <Placemark>
         <name>台灣省農工企業公司基隆粉料廠散裝倉庫新建工程</name>
-        <styleUrl>#icon-seq2-1-104-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-103-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.7347,25.129439,0
@@ -6778,7 +6748,7 @@
       </Placemark>
       <Placemark>
         <name>東海大學藝術中心1962</name>
-        <styleUrl>#icon-seq2-1-105-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-104-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             120.6001058,24.178013,0
@@ -6787,7 +6757,7 @@
       </Placemark>
       <Placemark>
         <name>中央公務人員第一新村1970</name>
-        <styleUrl>#icon-seq2-1-106-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-105-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.54044,24.97345,0
@@ -6796,7 +6766,7 @@
       </Placemark>
       <Placemark>
         <name>十二張住宅(拆) 1973</name>
-        <styleUrl>#icon-seq2-1-107-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-106-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.54129,24.9784,0
@@ -6805,7 +6775,7 @@
       </Placemark>
       <Placemark>
         <name>利行工業股份有限公司1976</name>
-        <styleUrl>#icon-seq2-1-108-0288D1-labelson-nodesc</styleUrl>
+        <styleUrl>#icon-seq2-1-107-0288D1-labelson-nodesc</styleUrl>
         <Point>
           <coordinates>
             121.4159644,24.9596627,0
@@ -9202,6 +9172,15 @@
         <Point>
           <coordinates>
             120.4328957,24.0559063,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>央研究院民族學研究所博物館1983</name>
+        <styleUrl>#icon-seq2-3-72-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            121.6171305,25.0393498,0
           </coordinates>
         </Point>
       </Placemark>
