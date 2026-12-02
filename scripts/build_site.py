@@ -54,7 +54,12 @@ def fkey(n):
     return re.sub(r'[\s\d?？\-–～~]+$', '', n.strip())
 
 
-FOREIGN = {fkey(k): v for k, v in CFG.get('foreign', {}).items() if not k.startswith('_')}
+FOREIGN = {(k if k.startswith('=') else fkey(k)): v
+           for k, v in CFG.get('foreign', {}).items() if not k.startswith('_')}
+
+
+def foreign_of(name):
+    return FOREIGN.get('=' + name.strip()) or FOREIGN.get(fkey(name))
 PREWAR_FOLDERS = {'戰前建築', '1900～1920', '1921～1930', '1931～1945'}
 
 # Source maps, by My Maps title, in the order the original merge used.
@@ -153,7 +158,7 @@ def assign(p):
     A = set()
     if p['folder'] in PREWAR_FOLDERS:      # never pre-war / Japanese-era works
         return A
-    if fkey(p['name']) in FOREIGN:
+    if foreign_of(p['name']):
         A.add('異邦人')
     t = text(p)
     if s == BASE['title'] and p['folder'] not in BASE['folders']:
@@ -173,13 +178,8 @@ def assign(p):
             A.add('高而潘')
         if '並非高而潘' in t:
             A.discard('高而潘')
-    elif s.startswith('傅義'):
-        if '費宥諒' in t or '費有諒' in t:
-            A.add('費宥諒')
-            if p['name'] in FUYI_BOTH:
-                A.add('傅義')
-        else:
-            A.add('傅義')
+    elif s.startswith('傅義'):           # 傅義(Julius Felder)與費宥諒(Karl Freuler)：同屬白冷會
+        A.add('白冷會')
     elif s in UPDATE_MAPS:
         if p['folder'].strip() in ARCH:
             A.add(p['folder'].strip())
@@ -395,7 +395,7 @@ def build():
         for q in [prim] + secs:
             if q['src'].startswith('蓮之') and q['folder'].strip() and q['folder'].strip() not in types:
                 types.append(q['folder'].strip())
-        fa = [FOREIGN[fkey(q['name'])] for q in [prim] + secs if fkey(q['name']) in FOREIGN]
+        fa = [foreign_of(q['name']) for q in [prim] + secs if foreign_of(q['name'])]
         if fa:
             d = '異邦人：' + fa[0] + ('<br><br>' + d if d else '')
         if types:

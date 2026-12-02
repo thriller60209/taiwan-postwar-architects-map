@@ -1,7 +1,7 @@
 {
  "name": "wooo-map",
  "version": "6cfd14cc2e",
- "dataVersion": "7c36dc94b6",
+ "dataVersion": "bb02a9ed98",
  "entry": "wooo-map.js",
  "style": "wooo-map.css",
  "export": "mountWoooMap(container, { architectsUrl, buildingsUrl, data, initialView, mobileBreakpoint, L, leafletUrl }) -> { destroy(), map, element }",
@@ -9,7 +9,7 @@
  "data": {
   "architects": "data/architects.json",
   "buildings": "data/buildings.json",
-  "architectsCount": 81,
-  "buildingsCount": 2152
+  "architectsCount": 80,
+  "buildingsCount": 2155
  }
 }
