@@ -60,6 +60,17 @@ FOREIGN = {(k if k.startswith('=') else fkey(k)): v
 
 def foreign_of(name):
     return FOREIGN.get('=' + name.strip()) or FOREIGN.get(fkey(name))
+
+
+def foreign_label(p):
+    hit = foreign_of(p['name'])
+    if hit:
+        return hit
+    t = text(p)
+    for k, v in CFG.get('foreign_keywords', {}).items():
+        if k != '_' and k in t:
+            return v
+    return None
 PREWAR_FOLDERS = {'戰前建築', '1900～1920', '1921～1930', '1931～1945'}
 
 # Source maps, by My Maps title, in the order the original merge used.
@@ -158,7 +169,7 @@ def assign(p):
     A = set()
     if p['folder'] in PREWAR_FOLDERS:      # never pre-war / Japanese-era works
         return A
-    if foreign_of(p['name']):
+    if foreign_label(p):
         A.add('異邦人')
     t = text(p)
     if s == BASE['title'] and p['folder'] not in BASE['folders']:
@@ -395,7 +406,7 @@ def build():
         for q in [prim] + secs:
             if q['src'].startswith('蓮之') and q['folder'].strip() and q['folder'].strip() not in types:
                 types.append(q['folder'].strip())
-        fa = [foreign_of(q['name']) for q in [prim] + secs if foreign_of(q['name'])]
+        fa = list(dict.fromkeys(foreign_label(q) for q in [prim] + secs if foreign_label(q)))
         if fa:
             d = '異邦人：' + fa[0] + ('<br><br>' + d if d else '')
         if types:
