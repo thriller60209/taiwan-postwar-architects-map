@@ -67,279 +67,279 @@
  },
  {
   "id": 11,
-  "name": "朱祖明",
+  "name": "白冷會",
   "color": "#d3b498",
-  "count": 21
+  "count": 148
  },
  {
   "id": 12,
-  "name": "吳明修",
+  "name": "朱祖明",
   "color": "#be9e7c",
-  "count": 59
+  "count": 21
  },
  {
   "id": 13,
-  "name": "吳增榮",
+  "name": "吳明修",
   "color": "#a88962",
-  "count": 51
+  "count": 59
  },
  {
   "id": 14,
-  "name": "呂石鑄",
+  "name": "吳增榮",
   "color": "#937548",
-  "count": 7
+  "count": 51
  },
  {
   "id": 15,
-  "name": "呂阿玉",
+  "name": "呂石鑄",
   "color": "#e0cfb0",
-  "count": 27
+  "count": 7
  },
  {
   "id": 16,
-  "name": "李松蒲",
+  "name": "呂阿玉",
   "color": "#cab995",
-  "count": 4
+  "count": 27
  },
  {
   "id": 17,
-  "name": "李承寬",
+  "name": "李松蒲",
   "color": "#b4a379",
-  "count": 2
+  "count": 4
  },
  {
   "id": 18,
-  "name": "李風",
+  "name": "李承寬",
   "color": "#9d8f60",
-  "count": 5
+  "count": 2
  },
  {
   "id": 19,
-  "name": "李重耀",
+  "name": "李風",
   "color": "#867b47",
   "count": 5
  },
  {
   "id": 20,
-  "name": "李祖原",
+  "name": "李重耀",
   "color": "#d7d2b1",
-  "count": 27
- },
- {
-  "id": 21,
-  "name": "李謀華",
-  "color": "#bfbd97",
   "count": 5
  },
  {
+  "id": 21,
+  "name": "李祖原",
+  "color": "#bfbd97",
+  "count": 27
+ },
+ {
   "id": 22,
-  "name": "沈祖海",
+  "name": "李謀華",
   "color": "#a7a87d",
-  "count": 50
+  "count": 5
  },
  {
   "id": 23,
-  "name": "宗邁",
+  "name": "沈祖海",
   "color": "#8f9465",
-  "count": 14
+  "count": 50
  },
  {
   "id": 24,
-  "name": "林東憲",
+  "name": "宗邁",
   "color": "#77804e",
-  "count": 3
- },
- {
-  "id": 25,
-  "name": "林柏年",
-  "color": "#ccd6b6",
-  "count": 19
- },
- {
-  "id": 26,
-  "name": "林論下",
-  "color": "#b3c19d",
-  "count": 7
- },
- {
-  "id": 27,
-  "name": "林澍民",
-  "color": "#99ac85",
-  "count": 11
- },
- {
-  "id": 28,
-  "name": "林慶豐",
-  "color": "#7f986f",
-  "count": 25
- },
- {
-  "id": 29,
-  "name": "姚元中",
-  "color": "#66855a",
-  "count": 26
- },
- {
-  "id": 30,
-  "name": "姚仁喜",
-  "color": "#c1d9be",
   "count": 14
  },
  {
-  "id": 31,
-  "name": "柯傅",
-  "color": "#a6c4a7",
-  "count": 4
- },
- {
-  "id": 32,
-  "name": "修澤蘭",
-  "color": "#8bb091",
-  "count": 54
- },
- {
-  "id": 33,
-  "name": "徐雨壽",
-  "color": "#709b7d",
+  "id": 25,
+  "name": "林東憲",
+  "color": "#ccd6b6",
   "count": 3
  },
  {
-  "id": 34,
-  "name": "徐迺欣",
-  "color": "#54876a",
-  "count": 6
- },
- {
-  "id": 35,
-  "name": "浩群",
-  "color": "#b8dbc8",
-  "count": 4
- },
- {
-  "id": 36,
-  "name": "高而潘",
-  "color": "#9cc6b3",
-  "count": 171
- },
- {
-  "id": 37,
-  "name": "高煥庚",
-  "color": "#7fb19f",
-  "count": 3
- },
- {
-  "id": 38,
-  "name": "基泰工程司",
-  "color": "#639d8c",
-  "count": 51
- },
- {
-  "id": 39,
-  "name": "張亦煌",
-  "color": "#46887a",
-  "count": 15
- },
- {
-  "id": 40,
-  "name": "張昌華",
-  "color": "#b2dbd3",
-  "count": 22
- },
- {
-  "id": 41,
-  "name": "張紹載",
-  "color": "#95c6bf",
-  "count": 13
- },
- {
-  "id": 42,
-  "name": "張敬德",
-  "color": "#78b1ad",
-  "count": 2
- },
- {
-  "id": 43,
-  "name": "張肇康",
-  "color": "#5c9c9b",
-  "count": 11
- },
- {
-  "id": 44,
-  "name": "張德霖",
-  "color": "#3f878a",
-  "count": 8
- },
- {
-  "id": 45,
-  "name": "許仲川",
-  "color": "#afdade",
-  "count": 2
- },
- {
-  "id": 46,
-  "name": "許英魁",
-  "color": "#94c5cb",
-  "count": 4
- },
- {
-  "id": 47,
-  "name": "郭文豐",
-  "color": "#78afba",
-  "count": 2
- },
- {
-  "id": 48,
-  "name": "陳仁和",
-  "color": "#5e9aa8",
-  "count": 195
- },
- {
-  "id": 49,
-  "name": "陳其寬",
-  "color": "#448597",
-  "count": 136
- },
- {
-  "id": 50,
-  "name": "陳昭武",
-  "color": "#b2d8e7",
-  "count": 59
- },
- {
-  "id": 51,
-  "name": "陳萬榮",
-  "color": "#98c2d5",
-  "count": 7
- },
- {
-  "id": 52,
-  "name": "陳錫照",
-  "color": "#7eacc4",
+  "id": 26,
+  "name": "林柏年",
+  "color": "#b3c19d",
   "count": 19
  },
  {
+  "id": 27,
+  "name": "林論下",
+  "color": "#99ac85",
+  "count": 7
+ },
+ {
+  "id": 28,
+  "name": "林澍民",
+  "color": "#7f986f",
+  "count": 11
+ },
+ {
+  "id": 29,
+  "name": "林慶豐",
+  "color": "#66855a",
+  "count": 25
+ },
+ {
+  "id": 30,
+  "name": "姚元中",
+  "color": "#c1d9be",
+  "count": 26
+ },
+ {
+  "id": 31,
+  "name": "姚仁喜",
+  "color": "#a6c4a7",
+  "count": 14
+ },
+ {
+  "id": 32,
+  "name": "柯傅",
+  "color": "#8bb091",
+  "count": 4
+ },
+ {
+  "id": 33,
+  "name": "修澤蘭",
+  "color": "#709b7d",
+  "count": 54
+ },
+ {
+  "id": 34,
+  "name": "徐雨壽",
+  "color": "#54876a",
+  "count": 3
+ },
+ {
+  "id": 35,
+  "name": "徐迺欣",
+  "color": "#b8dbc8",
+  "count": 6
+ },
+ {
+  "id": 36,
+  "name": "浩群",
+  "color": "#9cc6b3",
+  "count": 4
+ },
+ {
+  "id": 37,
+  "name": "高而潘",
+  "color": "#7fb19f",
+  "count": 171
+ },
+ {
+  "id": 38,
+  "name": "高煥庚",
+  "color": "#639d8c",
+  "count": 3
+ },
+ {
+  "id": 39,
+  "name": "基泰工程司",
+  "color": "#46887a",
+  "count": 51
+ },
+ {
+  "id": 40,
+  "name": "張亦煌",
+  "color": "#b2dbd3",
+  "count": 15
+ },
+ {
+  "id": 41,
+  "name": "張昌華",
+  "color": "#95c6bf",
+  "count": 22
+ },
+ {
+  "id": 42,
+  "name": "張紹載",
+  "color": "#78b1ad",
+  "count": 13
+ },
+ {
+  "id": 43,
+  "name": "張敬德",
+  "color": "#5c9c9b",
+  "count": 2
+ },
+ {
+  "id": 44,
+  "name": "張肇康",
+  "color": "#3f878a",
+  "count": 11
+ },
+ {
+  "id": 45,
+  "name": "張德霖",
+  "color": "#afdade",
+  "count": 8
+ },
+ {
+  "id": 46,
+  "name": "許仲川",
+  "color": "#94c5cb",
+  "count": 2
+ },
+ {
+  "id": 47,
+  "name": "許英魁",
+  "color": "#78afba",
+  "count": 4
+ },
+ {
+  "id": 48,
+  "name": "郭文豐",
+  "color": "#5e9aa8",
+  "count": 2
+ },
+ {
+  "id": 49,
+  "name": "陳仁和",
+  "color": "#448597",
+  "count": 195
+ },
+ {
+  "id": 50,
+  "name": "陳其寬",
+  "color": "#b2d8e7",
+  "count": 136
+ },
+ {
+  "id": 51,
+  "name": "陳昭武",
+  "color": "#98c2d5",
+  "count": 59
+ },
+ {
+  "id": 52,
+  "name": "陳萬榮",
+  "color": "#7eacc4",
+  "count": 7
+ },
+ {
   "id": 53,
-  "name": "陳濯",
+  "name": "陳錫照",
   "color": "#6696b2",
-  "count": 16
+  "count": 19
  },
  {
   "id": 54,
-  "name": "陳鍊鋒",
+  "name": "陳濯",
   "color": "#5080a0",
-  "count": 9
+  "count": 16
  },
  {
   "id": 55,
-  "name": "異邦人",
+  "name": "陳鍊鋒",
   "color": "#b8d5ed",
-  "count": 24
+  "count": 9
  },
  {
   "id": 56,
-  "name": "白冷會",
+  "name": "異邦人",
   "color": "#a0bedb",
-  "count": 148
+  "count": 24
  },
  {
   "id": 57,
