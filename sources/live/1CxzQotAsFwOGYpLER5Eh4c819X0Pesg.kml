@@ -1532,6 +1532,16 @@
           </coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>永麒企業股份有限公司1986
+</name>
+        <styleUrl>#icon-1565-795548-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            120.4733123,22.8678277,0
+          </coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>寺廟</name>

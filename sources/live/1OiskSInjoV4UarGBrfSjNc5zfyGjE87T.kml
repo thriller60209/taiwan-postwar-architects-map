@@ -374,6 +374,15 @@
           </coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>台灣飛利浦電子工業股份有限公司1978</name>
+        <styleUrl>#icon-1605-0097A7-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            121.00851318016,24.8455986270222,0
+          </coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>高而潘基泰時期（1957～1966）</name>
@@ -407,11 +416,11 @@
       </Placemark>
       <Placemark>
         <name>郭上錦小兒科診所、順天外科醫院1959</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZguALSqIlvHZRK0qbt__i2vAxEoBzh9kJ0G6PD10pkCMEMsrVNxqJF7lcvHn6uviIJSbLkr4r1yoqfgix64FbUaPJKayKDhX1J9JYydiSO7Taq3pRnBwJDQrd1n6az6Z8j5t7DTq7Y1-SuZUwRUu0Lzm_X9Smw2miabtZCS29ptXih7MlyvW65vQtvczqJsp4XSKovgjvYjrXM?fife=s16383" height="200" width="auto" /><br><br>保安街84.80號]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjRtUML1ErdJMY_vUpYUdIydfuKpA_LnLqFjabhmjs9XqBN91fEavwkL1BgMceXFHm-Ph9JqiPB_Q2KYceE66BV74JJf5Ml7bEbmP0Ae-McxcASY6mDA02CA9OrQ-nbCJREkAOHCSsSdnXkVkDeyNPxl7J3MEQaOGetcOX4WzTug_WQcbXM162UseEgtgutHCPSrW-mNhwmyko?fife=s16383" height="200" width="auto" /><br><br>保安街84.80號]]></description>
         <styleUrl>#icon-1766-C2185B-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZguALSqIlvHZRK0qbt__i2vAxEoBzh9kJ0G6PD10pkCMEMsrVNxqJF7lcvHn6uviIJSbLkr4r1yoqfgix64FbUaPJKayKDhX1J9JYydiSO7Taq3pRnBwJDQrd1n6az6Z8j5t7DTq7Y1-SuZUwRUu0Lzm_X9Smw2miabtZCS29ptXih7MlyvW65vQtvczqJsp4XSKovgjvYjrXM?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjRtUML1ErdJMY_vUpYUdIydfuKpA_LnLqFjabhmjs9XqBN91fEavwkL1BgMceXFHm-Ph9JqiPB_Q2KYceE66BV74JJf5Ml7bEbmP0Ae-McxcASY6mDA02CA9OrQ-nbCJREkAOHCSsSdnXkVkDeyNPxl7J3MEQaOGetcOX4WzTug_WQcbXM162UseEgtgutHCPSrW-mNhwmyko?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -431,11 +440,11 @@
       </Placemark>
       <Placemark>
         <name>中華基督教會公理堂1962</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhXpgsU67BYNKdSjC2gjXoqSU44rybwvEdCoSgKAheYM0RxJ_qeAWKN77X1Bt_LDpEwWnBgtCYGcccomImkF-i6ijdChTirmi9AnXqQ4Xr6DdyAMpIbhuAbmpcyArZqdXNv_gFxT--q9pTgjgLmbEkplD3UHMmHXvB8TmKBD-JMtXxrZzrarHCagld8vyW-dVXkh-3ja8t36EQ?fife=s16383" height="200" width="auto" /><br><br>中山北路二段45巷39號]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgqf4Qf0dOjj7Um1BROKmVYYrn0q4Kwd5MBGEM5wzV5F1URXUB5cUTJjaMRVUhfuHLj78GY865iQYuyjp55RT5sh5twGFA69uld3he378DTwamhV3E6uyOa6gQvC4ffk1ZWxA9CNHBbTfhhtl5Wfn-QF6UU4OyAOwndwBBtTKdhARWlarjSU7fMwaz6v3PjOK1BKO-1G342YK4?fife=s16383" height="200" width="auto" /><br><br>中山北路二段45巷39號]]></description>
         <styleUrl>#icon-1766-C2185B-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhXpgsU67BYNKdSjC2gjXoqSU44rybwvEdCoSgKAheYM0RxJ_qeAWKN77X1Bt_LDpEwWnBgtCYGcccomImkF-i6ijdChTirmi9AnXqQ4Xr6DdyAMpIbhuAbmpcyArZqdXNv_gFxT--q9pTgjgLmbEkplD3UHMmHXvB8TmKBD-JMtXxrZzrarHCagld8vyW-dVXkh-3ja8t36EQ?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgqf4Qf0dOjj7Um1BROKmVYYrn0q4Kwd5MBGEM5wzV5F1URXUB5cUTJjaMRVUhfuHLj78GY865iQYuyjp55RT5sh5twGFA69uld3he378DTwamhV3E6uyOa6gQvC4ffk1ZWxA9CNHBbTfhhtl5Wfn-QF6UU4OyAOwndwBBtTKdhARWlarjSU7fMwaz6v3PjOK1BKO-1G342YK4?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -556,11 +565,11 @@
       </Placemark>
       <Placemark>
         <name>台北市議會1966</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTuLEYM46mDcoeJ6fdGjIvpwBydyr-n3kLLN_DpjNTZqm17JV1ZaC82qac5uQyulPg1OAy5Tv60eKp_a4Gqwe4eRToFWZD5mMJutRjtub-ZTY_HfXF0X4rpFGEJ8zn3zGb7sg8Kkvnzla8bF_r7XeqRUAfeNWnbqdWSJFq6gZAufn235CbRM5g5I1YS7faen6GJ-bT6KhatSI?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTsRzPVVrMm0-NsL3U30KMRzPdo0jKxadf7jfogI0OsQDXNeTe8KzpZ-UX4TdrQ0-cRJUq1KKmGmT1xNIaOJq_0CySGSsCrR323g0AYjJ13bhaJrwtanIygCc_A6WnDYJpasYdYzEx-FWgxu2Oj-L-D7Gcr9pJ3tqDB1BUTdv39rVgYS2QV_UL6TIjefAr8LUjrO-LiyBm5Fc?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTuLEYM46mDcoeJ6fdGjIvpwBydyr-n3kLLN_DpjNTZqm17JV1ZaC82qac5uQyulPg1OAy5Tv60eKp_a4Gqwe4eRToFWZD5mMJutRjtub-ZTY_HfXF0X4rpFGEJ8zn3zGb7sg8Kkvnzla8bF_r7XeqRUAfeNWnbqdWSJFq6gZAufn235CbRM5g5I1YS7faen6GJ-bT6KhatSI?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTsRzPVVrMm0-NsL3U30KMRzPdo0jKxadf7jfogI0OsQDXNeTe8KzpZ-UX4TdrQ0-cRJUq1KKmGmT1xNIaOJq_0CySGSsCrR323g0AYjJ13bhaJrwtanIygCc_A6WnDYJpasYdYzEx-FWgxu2Oj-L-D7Gcr9pJ3tqDB1BUTdv39rVgYS2QV_UL6TIjefAr8LUjrO-LiyBm5Fc?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -571,11 +580,11 @@
       </Placemark>
       <Placemark>
         <name>福OO衣行股份有限公司 叢潛伍1967</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjApDj2J_k82lNrs8SBWAcKo3WPNYZwYK1B9k86VjzH5-ezGPGxJDJXW7kIumLIXnPo2d1Klc13Ih2RZa-4Kg0bedfydU8yTXn-8rK3id6OVv0tOKh_ikhfljTn7NTCYNlpaQPgJpLU-LvLgzdguM6nMS93cV0NQa-jLQ99foFaHUa90QGUypqyyh1mEx2uawDL1abSh-lWaw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi3Wa5LLLA_QSokyV2uUXoYt2-W78mrC5xpsqkOfe6YH8XR0_v3gZILSI03OOEzdHbybBTTTb1zDai8yllLjHVtlaKGM3778HRp-C2-ZUmo5_wZ8uJzNaw4-Tynpbz1tG1s_GZ6cC3i18MMWo4l5bD9m6BB1xsdCV1_UR3L_2Kob4FKGf2HdpDwNnlXD4L7HWBAy_J0sIrOJQ?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjApDj2J_k82lNrs8SBWAcKo3WPNYZwYK1B9k86VjzH5-ezGPGxJDJXW7kIumLIXnPo2d1Klc13Ih2RZa-4Kg0bedfydU8yTXn-8rK3id6OVv0tOKh_ikhfljTn7NTCYNlpaQPgJpLU-LvLgzdguM6nMS93cV0NQa-jLQ99foFaHUa90QGUypqyyh1mEx2uawDL1abSh-lWaw?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi3Wa5LLLA_QSokyV2uUXoYt2-W78mrC5xpsqkOfe6YH8XR0_v3gZILSI03OOEzdHbybBTTTb1zDai8yllLjHVtlaKGM3778HRp-C2-ZUmo5_wZ8uJzNaw4-Tynpbz1tG1s_GZ6cC3i18MMWo4l5bD9m6BB1xsdCV1_UR3L_2Kob4FKGf2HdpDwNnlXD4L7HWBAy_J0sIrOJQ?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -586,11 +595,11 @@
       </Placemark>
       <Placemark>
         <name>實踐大學音樂廳1967</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh23NbvSVxut23YCae0B6XZZ8FpcfgphyMNM5nc78J5-tsceavs7H-QWjjUx5IqmnUZtdDbEPC6kKZ0t9cBfZ6Z7nJMrxS-0vAhweL5kkd-q6sIsUIkf4imlyBm0TsMpp23SJBqFFWCFgAMdjJcVLfoIQZrcvcqn7pdfaTq556XZDyyI_FQNJiW4dnfilC3jaoT4X7iWzt-61k?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZir10a-97kg2l4a_o4QxZ_cfnWQPfQuG4yas2Vi2tjfZfV-3eDWFSYfpUaLCYFYf5n9GyWjP5CQxdbRPRHR83DyYJmNVmm30UdGtm3Ht9PIixu8JrihSZCjPUnB-uWbPQhtxSCWgOE_vS8vibFQB_xCkqhJYlDQXTlZfRiGEPjlu05Itt-Yrb1nQtmPvJo3YRbjbLWYLNiDf2I?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh23NbvSVxut23YCae0B6XZZ8FpcfgphyMNM5nc78J5-tsceavs7H-QWjjUx5IqmnUZtdDbEPC6kKZ0t9cBfZ6Z7nJMrxS-0vAhweL5kkd-q6sIsUIkf4imlyBm0TsMpp23SJBqFFWCFgAMdjJcVLfoIQZrcvcqn7pdfaTq556XZDyyI_FQNJiW4dnfilC3jaoT4X7iWzt-61k?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZir10a-97kg2l4a_o4QxZ_cfnWQPfQuG4yas2Vi2tjfZfV-3eDWFSYfpUaLCYFYf5n9GyWjP5CQxdbRPRHR83DyYJmNVmm30UdGtm3Ht9PIixu8JrihSZCjPUnB-uWbPQhtxSCWgOE_vS8vibFQB_xCkqhJYlDQXTlZfRiGEPjlu05Itt-Yrb1nQtmPvJo3YRbjbLWYLNiDf2I?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -712,11 +721,11 @@
       </Placemark>
       <Placemark>
         <name>北醫第一醫療大樓1975</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhx08TnFBubCwTGM2F7zuFjjEOHJj1wFXLfL0WKP1GjQLP-heOXOTYAjfJACZ4iMWWopG0YDuKVX03P9xTyGqa81FPgZAaplyjEjEnrFERxYhjv8LsgE9sW25x_ssLftEYU9GUol3WLspp8X2SR6ecdyIZ5gUx8VQOxzhWNgG9u7SweL6W8rVp-WGCnK1VsNZ26b2E3RHtk4Hw?fife=s16383" height="200" width="auto" /><br><br>活動中心1968(應該已拆)]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgsQ97fvB4OfTM43CTV-r8548FzSSkoIeJ9RaqtVmJfjXlzzfJAkZn5E7AWpRshuhNDfT_F_R4hfW0k8Z5EGOYBHZzVIPi4PH9hgN8vB7yv-jDQL3ZS0mDJ-GaJhj7jq-MyeDTrI-Wj9cgCiQ7dHyspaBJISNlGK5U-QB4U9PlG0l--gMg0_-5g7EkZ7WqMTmAmKFnR37cmwPs?fife=s16383" height="200" width="auto" /><br><br>活動中心1968(應該已拆)]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhx08TnFBubCwTGM2F7zuFjjEOHJj1wFXLfL0WKP1GjQLP-heOXOTYAjfJACZ4iMWWopG0YDuKVX03P9xTyGqa81FPgZAaplyjEjEnrFERxYhjv8LsgE9sW25x_ssLftEYU9GUol3WLspp8X2SR6ecdyIZ5gUx8VQOxzhWNgG9u7SweL6W8rVp-WGCnK1VsNZ26b2E3RHtk4Hw?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgsQ97fvB4OfTM43CTV-r8548FzSSkoIeJ9RaqtVmJfjXlzzfJAkZn5E7AWpRshuhNDfT_F_R4hfW0k8Z5EGOYBHZzVIPi4PH9hgN8vB7yv-jDQL3ZS0mDJ-GaJhj7jq-MyeDTrI-Wj9cgCiQ7dHyspaBJISNlGK5U-QB4U9PlG0l--gMg0_-5g7EkZ7WqMTmAmKFnR37cmwPs?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -727,11 +736,11 @@
       </Placemark>
       <Placemark>
         <name>朱福震集合住宅(和平公寓)1969</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjvKfU__WKSBohj9aRyb2l6VaEJyNS7gif2xc1cujF_r8YLESxbfRg4-Mo3O6FzMzae28HF13J9oDq3t4LIar7Lx48Clw8rU6rvMFoRhwBBaA9GlRWRT0LTKC5RwLMNtk0fPnFjhzGOFsvpIriUIUZ3wVz_X06xcamH4kwtP3hhGarWBZWvXFUWikUQGVHkVXqG5dC-A21lnLE?fife=s16383" height="200" width="auto" /><br><br>競潮營造廠]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhbsj6VfvGEdJD3z1W8VAZHsoSXHm_MOcgw9kvBJ_XginPHD70o8cbieIOlf8h3oJJ_2_gB9Z3CUFsCegKutSvGAucCSuhaqtKBybjVcEnIqZcoZ5Q47f5ntXcBkLBUH-V6h2ltqteYYBbMAzsQIgpdhcQrmMWx7z1gx3IjGcw5Ukf4IaaJ-HWbr70EuGvsDNX6wwYbNqs-3FQ?fife=s16383" height="200" width="auto" /><br><br>競潮營造廠]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjvKfU__WKSBohj9aRyb2l6VaEJyNS7gif2xc1cujF_r8YLESxbfRg4-Mo3O6FzMzae28HF13J9oDq3t4LIar7Lx48Clw8rU6rvMFoRhwBBaA9GlRWRT0LTKC5RwLMNtk0fPnFjhzGOFsvpIriUIUZ3wVz_X06xcamH4kwtP3hhGarWBZWvXFUWikUQGVHkVXqG5dC-A21lnLE?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhbsj6VfvGEdJD3z1W8VAZHsoSXHm_MOcgw9kvBJ_XginPHD70o8cbieIOlf8h3oJJ_2_gB9Z3CUFsCegKutSvGAucCSuhaqtKBybjVcEnIqZcoZ5Q47f5ntXcBkLBUH-V6h2ltqteYYBbMAzsQIgpdhcQrmMWx7z1gx3IjGcw5Ukf4IaaJ-HWbr70EuGvsDNX6wwYbNqs-3FQ?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -787,11 +796,11 @@
       </Placemark>
       <Placemark>
         <name>華江整宅1971</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjAsJI5XazMlHlTEJqVwfuaO6On2pZFrp4MbFs_OHgSkfqpf0tE0uYOEa6EADl2vHV54ERblR18HnQdcOijvtRWa1ON-pKtP_dM0pqduN4S0scYvQ4MVsIx8CxebDa_fo1AePxWQA3lxpDkDCHNtTufzyepIsBhmxFGb58QXUEv-c7UVQ40zRHOW4TBkJCBvTQYvOStaqM-bsU?fife=s16383" height="200" width="auto" /><br><br>沈祖海、陳其寬、虞日鎮、高爾潘、郭炳才]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhGLqDrrr4DSMRR3pI4u4-y0SXJHis-ZqT3nwMLzo9E1GjB3_Zqvi3nzfQFIUUm-O4cqUDeWeN7cck6V1tBB2XFOIzITb15cut1nPEJgBlEMe1wYDhKveQLz7vmwkjwjlJ5nGb7IzCq8husHiF_Igq7rE1ub7xierttq3qyAG9C8dNwiMd9rgapRJZYgRFRV1O2-0RmE7GgMwk?fife=s16383" height="200" width="auto" /><br><br>沈祖海、陳其寬、虞日鎮、高爾潘、郭炳才]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjAsJI5XazMlHlTEJqVwfuaO6On2pZFrp4MbFs_OHgSkfqpf0tE0uYOEa6EADl2vHV54ERblR18HnQdcOijvtRWa1ON-pKtP_dM0pqduN4S0scYvQ4MVsIx8CxebDa_fo1AePxWQA3lxpDkDCHNtTufzyepIsBhmxFGb58QXUEv-c7UVQ40zRHOW4TBkJCBvTQYvOStaqM-bsU?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhGLqDrrr4DSMRR3pI4u4-y0SXJHis-ZqT3nwMLzo9E1GjB3_Zqvi3nzfQFIUUm-O4cqUDeWeN7cck6V1tBB2XFOIzITb15cut1nPEJgBlEMe1wYDhKveQLz7vmwkjwjlJ5nGb7IzCq8husHiF_Igq7rE1ub7xierttq3qyAG9C8dNwiMd9rgapRJZYgRFRV1O2-0RmE7GgMwk?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -802,11 +811,11 @@
       </Placemark>
       <Placemark>
         <name>吳紹東住宅1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhi1YcQng8aw2adFOAmaRJ0fgKi-Ylb0anpkboraGxMbnzvVU0KAg-Lmr1iRMKCIo98U6DGZEBy68xC5eeb0oKHfWLspRfnasoeYPTo-Y912KMZBU5ZC8_At5qLKNJl8r4MWnY2DrKeWNr3-JCUV9G-MhefcB-3fGKISeceLh3gGJ75A-6t_6m2hofgudX9_o31vxn3w9kDDt0?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhWQRMwJd0q0qbzFubTPMiEXS56GrdreO1Ne1Z7VPFLbCE2RQljkBxCtJUQP9R2v7X3z_J_F6K6nq8TY6VVwFRkTQbxGRzP6K8CDpNypSVPX1sRRayAT-RxkDuV7ruyvxN3VQAZkTfs9uzEygqSELpSOYJYieiqPa-bs_-N4ZeB-pJHMXvepqADaijEmX0ScKgDynAVidvfMO0?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhi1YcQng8aw2adFOAmaRJ0fgKi-Ylb0anpkboraGxMbnzvVU0KAg-Lmr1iRMKCIo98U6DGZEBy68xC5eeb0oKHfWLspRfnasoeYPTo-Y912KMZBU5ZC8_At5qLKNJl8r4MWnY2DrKeWNr3-JCUV9G-MhefcB-3fGKISeceLh3gGJ75A-6t_6m2hofgudX9_o31vxn3w9kDDt0?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhWQRMwJd0q0qbzFubTPMiEXS56GrdreO1Ne1Z7VPFLbCE2RQljkBxCtJUQP9R2v7X3z_J_F6K6nq8TY6VVwFRkTQbxGRzP6K8CDpNypSVPX1sRRayAT-RxkDuV7ruyvxN3VQAZkTfs9uzEygqSELpSOYJYieiqPa-bs_-N4ZeB-pJHMXvepqADaijEmX0ScKgDynAVidvfMO0?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -817,11 +826,11 @@
       </Placemark>
       <Placemark>
         <name>郭昭雄住宅1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi76vPY1qSrz98e9OQH4S7vjTDgmpCZfLP-piXYbRj1zWtviIkNc_zJFCXBNDyFr1zbMOl3u5oZ6rEXw-hrwJuxMgiOAruOA6A6Q0ktrZ1VKnE4N7CDT6F2yLmYnpuXjCIXSG_NTatA7NIvaq8UNK1EiGGLivLMqnXfnKXM3xhW4V46NV_iIxxFXLoIDQZcVt70vIPqwj3j-bw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHpFcxlpZeSko4CKlql_sYxz5pRV0rwK1B-W8FNOJW3t57sXmc9-6T5lfTvqmqifh6WHhU9QblyUOHYaPLc4vPU9qxs3SE1gVSyH9hMshPDvnSOsp7ppgMdxJI75zzB_lHL6dqcdncMnFa0I_0YPyKsABeD200gROPmZlzekj-X29xF-znU9KEKWlXT0AS42wu89EMirsmxGU?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi76vPY1qSrz98e9OQH4S7vjTDgmpCZfLP-piXYbRj1zWtviIkNc_zJFCXBNDyFr1zbMOl3u5oZ6rEXw-hrwJuxMgiOAruOA6A6Q0ktrZ1VKnE4N7CDT6F2yLmYnpuXjCIXSG_NTatA7NIvaq8UNK1EiGGLivLMqnXfnKXM3xhW4V46NV_iIxxFXLoIDQZcVt70vIPqwj3j-bw?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHpFcxlpZeSko4CKlql_sYxz5pRV0rwK1B-W8FNOJW3t57sXmc9-6T5lfTvqmqifh6WHhU9QblyUOHYaPLc4vPU9qxs3SE1gVSyH9hMshPDvnSOsp7ppgMdxJI75zzB_lHL6dqcdncMnFa0I_0YPyKsABeD200gROPmZlzekj-X29xF-znU9KEKWlXT0AS42wu89EMirsmxGU?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -832,11 +841,11 @@
       </Placemark>
       <Placemark>
         <name>三協大樓1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhEJpmrlfc3bMPMlad0vBP8iYwJaMLvcKr7gNwa2e4nNBTpBjEktdPp4mIkhDNvylzKA1AoITJOX2QVGlsr7NikMXZK4y99QutRiM-gS_a3d9NHPA-lOoqPSIMwGh-fHrKkAh8jZPVrMuydT5KA2-zGwTvKvXxB6UneA-KGeUKqd9yUM86kyVRGZbprUqirzhl0KU50ofqbQ10?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjdZSJv6vpfsbijJNLRlayDeTPoKUKZYoblMdEOHGd62GE6_GWhxOaubC4sbQghulv4AfyjUrTzwJWuGN14fJKxrgVW8GxEelCIA3YJ71iX2Jc983aoB9iM6sjdUGxlhSkMutEEnksXfoXnZIxEhgXnG4s5Co1jX-17EJn3ITutqcJI7Zbhu3LctjTfcfoeDjPzHL-paixl6jU?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhEJpmrlfc3bMPMlad0vBP8iYwJaMLvcKr7gNwa2e4nNBTpBjEktdPp4mIkhDNvylzKA1AoITJOX2QVGlsr7NikMXZK4y99QutRiM-gS_a3d9NHPA-lOoqPSIMwGh-fHrKkAh8jZPVrMuydT5KA2-zGwTvKvXxB6UneA-KGeUKqd9yUM86kyVRGZbprUqirzhl0KU50ofqbQ10?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjdZSJv6vpfsbijJNLRlayDeTPoKUKZYoblMdEOHGd62GE6_GWhxOaubC4sbQghulv4AfyjUrTzwJWuGN14fJKxrgVW8GxEelCIA3YJ71iX2Jc983aoB9iM6sjdUGxlhSkMutEEnksXfoXnZIxEhgXnG4s5Co1jX-17EJn3ITutqcJI7Zbhu3LctjTfcfoeDjPzHL-paixl6jU?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -847,11 +856,11 @@
       </Placemark>
       <Placemark>
         <name>大峰大樓1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhxZjqaw3eUHjNIExqG5m2GQTxvByVbQ8PntDVDB9vYTK61FqxOQJx1i28pwHm-3uT5FH8go4mqrIc7mpczdOa1S6uYEuStgCjoTpKq295aipAnnoyH_iEiBwMLwv4TC3i7COLlTh3YQ2uzOZCDbiwbbVa6H_EAzOdWvmcPZVxFjR4S8unI0xl60Q5BSUzfrOp2VKysELPqWEM?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQhmkjEPHAi9ugCjtbLgxU1iVwpJgUgrylW9sOyg5IF7Yi1CcU2HeQImr5N-wZ0hlLIM0AakdsgOyRN0jCe6t45D7sQKA2gmYA1pSuONuFLu0smOMONRoF3EJNaxoBcoAvB4pBnek6aK46NEYylSw8y5_Hqz29fmbs7h5oi1PKceBugmGfT3SAxYQoPZD9ccQoEZ3BBvPr1A8?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhxZjqaw3eUHjNIExqG5m2GQTxvByVbQ8PntDVDB9vYTK61FqxOQJx1i28pwHm-3uT5FH8go4mqrIc7mpczdOa1S6uYEuStgCjoTpKq295aipAnnoyH_iEiBwMLwv4TC3i7COLlTh3YQ2uzOZCDbiwbbVa6H_EAzOdWvmcPZVxFjR4S8unI0xl60Q5BSUzfrOp2VKysELPqWEM?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQhmkjEPHAi9ugCjtbLgxU1iVwpJgUgrylW9sOyg5IF7Yi1CcU2HeQImr5N-wZ0hlLIM0AakdsgOyRN0jCe6t45D7sQKA2gmYA1pSuONuFLu0smOMONRoF3EJNaxoBcoAvB4pBnek6aK46NEYylSw8y5_Hqz29fmbs7h5oi1PKceBugmGfT3SAxYQoPZD9ccQoEZ3BBvPr1A8?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -862,11 +871,11 @@
       </Placemark>
       <Placemark>
         <name>新光松江大樓1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjBIdLjNrdbINZvjT-5IpzcToLtYatzVt5Gpd4nn3Pb-WZXVLjuBmWeWXka9RT8Jgf43Tg1uiUhTKAV7e9Pb1QMGOIf2b0quDRqrH3_bA0k6C9gUQ79jmlpwGac_8ONGLfbNw_68JT4ZdI914caWVU5LBk2OAp3jWgUd1YesWVI--ntwht0yXNb6SZn0QFisvqG33GlxsVy9zc?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhPtSllpUsP06Mg8qALHR2PSw_y91YCSqIDDUskjIJa8N85CvILlREf7F7L5NPO-Vd1TzVMW2S1T3a14h23PhVc_rI8KjzflmFawIZzLXiHSuEE1vE_fYt1BCN_6lcJCocMUk4z0n0qCQiQYQ_e_XRkTrYusmLQTKGhTymV_oBgEayLpVoBbI-lkKgUCuMZ_yAOOoqPvMUGE0g?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjBIdLjNrdbINZvjT-5IpzcToLtYatzVt5Gpd4nn3Pb-WZXVLjuBmWeWXka9RT8Jgf43Tg1uiUhTKAV7e9Pb1QMGOIf2b0quDRqrH3_bA0k6C9gUQ79jmlpwGac_8ONGLfbNw_68JT4ZdI914caWVU5LBk2OAp3jWgUd1YesWVI--ntwht0yXNb6SZn0QFisvqG33GlxsVy9zc?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhPtSllpUsP06Mg8qALHR2PSw_y91YCSqIDDUskjIJa8N85CvILlREf7F7L5NPO-Vd1TzVMW2S1T3a14h23PhVc_rI8KjzflmFawIZzLXiHSuEE1vE_fYt1BCN_6lcJCocMUk4z0n0qCQiQYQ_e_XRkTrYusmLQTKGhTymV_oBgEayLpVoBbI-lkKgUCuMZ_yAOOoqPvMUGE0g?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -877,11 +886,11 @@
       </Placemark>
       <Placemark>
         <name>市府公教住宅1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhU-cP2ih14NaB0V_imtHra37Q_gjZTYvyeT6yPnXNmNz48RN_W0Vo0CF-pNOagRLD96wRVtPACi74JcWBSz7KXKY-FXwUsYfBEILUcHIrcJZOuh9fPdluuOj5dLqR9fB5RpoNe5yK1JsZaz-cqOeLcR2MevP_gL9cb3_gVi5otoSUVlYAqLqDmJKSPv8iQ1lcp73VrlQXQK5E?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj17-ODlfngLAdgc5v4Rn0fvmg9u0ABhssDgSAX8Wq5AmuOdWdZCABk_qUmvjGqe8vYGPkCvNzaMyBE2LoIERc_FH3l8gu0kOtcNQMxozUMFX3QNoJ3Z6nX6ryMTWZG03nnLkpnp76n63ndV3oE6cR_q17RizltY_MSxlFEBognUb5_9XGCN3EuQkY9Pyudnil8LbEVjoCdeFk?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhU-cP2ih14NaB0V_imtHra37Q_gjZTYvyeT6yPnXNmNz48RN_W0Vo0CF-pNOagRLD96wRVtPACi74JcWBSz7KXKY-FXwUsYfBEILUcHIrcJZOuh9fPdluuOj5dLqR9fB5RpoNe5yK1JsZaz-cqOeLcR2MevP_gL9cb3_gVi5otoSUVlYAqLqDmJKSPv8iQ1lcp73VrlQXQK5E?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj17-ODlfngLAdgc5v4Rn0fvmg9u0ABhssDgSAX8Wq5AmuOdWdZCABk_qUmvjGqe8vYGPkCvNzaMyBE2LoIERc_FH3l8gu0kOtcNQMxozUMFX3QNoJ3Z6nX6ryMTWZG03nnLkpnp76n63ndV3oE6cR_q17RizltY_MSxlFEBognUb5_9XGCN3EuQkY9Pyudnil8LbEVjoCdeFk?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -892,11 +901,11 @@
       </Placemark>
       <Placemark>
         <name>成功大樓住宅1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjCQiS0ILzSbFbtgjth5NNJbnqAlkesP4aRpV7VTCZkxkYhma-rZotffk19Gw1Mp5AoiCADaM9t6DlzsILo7OXeMNaE5FgIvJM9X7d-ObqKjrKXBC3bpiod4qcpX4ZbliO2NJ2j-KncXGwBHJIHfyhF4l98IpDjXJugUup_yeRVWZ6G7G7btGZjrSDGeBAAdoNsqSAXwIew15c?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjMYOu7S8oOAgikuu8Rl-8ksBfXOwv78MwpAJpIxFuNx0zz4_o6r64YWzFIWQ9BlFQGptjk7B8AblW7LmJkdJf57NrDIgXQC2hdWCebS7qqihC4ZosP97Qc-R_3VnhDYizUc7dg5CSxCr10eY42MIWWBt6aP4RL5yt-cVUUYV7OjHhKaJJUURB63di3s6lfrbXgsxDpDSLHDts?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjCQiS0ILzSbFbtgjth5NNJbnqAlkesP4aRpV7VTCZkxkYhma-rZotffk19Gw1Mp5AoiCADaM9t6DlzsILo7OXeMNaE5FgIvJM9X7d-ObqKjrKXBC3bpiod4qcpX4ZbliO2NJ2j-KncXGwBHJIHfyhF4l98IpDjXJugUup_yeRVWZ6G7G7btGZjrSDGeBAAdoNsqSAXwIew15c?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjMYOu7S8oOAgikuu8Rl-8ksBfXOwv78MwpAJpIxFuNx0zz4_o6r64YWzFIWQ9BlFQGptjk7B8AblW7LmJkdJf57NrDIgXQC2hdWCebS7qqihC4ZosP97Qc-R_3VnhDYizUc7dg5CSxCr10eY42MIWWBt6aP4RL5yt-cVUUYV7OjHhKaJJUURB63di3s6lfrbXgsxDpDSLHDts?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -907,11 +916,11 @@
       </Placemark>
       <Placemark>
         <name>青林大廈1974</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi69QN7K6vJaUiNhMFSAeUmgukzZq9CMYL_pzVdb9ppUvNwD9H_418hmia9g8_gvdojwDI29tiX0fBLBxMdOOh0QNeNR891fO_lFP8lZdb5Jkhsba_3ZLHKwU5BJstBBnc6_6RLWfax2mqGzjJXspqN4FerQhoW71kTT4JnRdzVqgZBeELbnMRHokS4oVeApub6qAPSvKAxCpM?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhq8_vBbUzzFsQr1oEuZI8lWQx1wLz2PBUgNO3vo9u4KhuzKaDrs7DUQe4nIRKQsBvYHLpaMg5Z4hF1yyuLPuVnaiZVe1T1uAs1nhupxJHqzjejG7uuTzIDM1B9_6YguWTFZX37xWs8CplhnchVq9CH-rbqa2NMnNpUVn_6Jr15GW5IeZfzov6YfEsZVzdRRR0QlbpS1tYT7E4?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi69QN7K6vJaUiNhMFSAeUmgukzZq9CMYL_pzVdb9ppUvNwD9H_418hmia9g8_gvdojwDI29tiX0fBLBxMdOOh0QNeNR891fO_lFP8lZdb5Jkhsba_3ZLHKwU5BJstBBnc6_6RLWfax2mqGzjJXspqN4FerQhoW71kTT4JnRdzVqgZBeELbnMRHokS4oVeApub6qAPSvKAxCpM?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhq8_vBbUzzFsQr1oEuZI8lWQx1wLz2PBUgNO3vo9u4KhuzKaDrs7DUQe4nIRKQsBvYHLpaMg5Z4hF1yyuLPuVnaiZVe1T1uAs1nhupxJHqzjejG7uuTzIDM1B9_6YguWTFZX37xWs8CplhnchVq9CH-rbqa2NMnNpUVn_6Jr15GW5IeZfzov6YfEsZVzdRRR0QlbpS1tYT7E4?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -932,11 +941,11 @@
       </Placemark>
       <Placemark>
         <name>裕民大廈1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhgr-oJgfirDyoTnQdHf5nNN_mRu6ZrSMv0muZaImL6DpKHtL5RNe_BuqRBJyO55sAJot8s2WWdacQkKN0DqvvD7xL087O_sOtVulkqrrDxfgpWZEfLY3NOSGI9cu_t-N_9-xxdQWnnpZ3JpuaJ_8nlRpeMHNeuttspMJrMzUm1idj2vM4FVJpQ-92ztSqS5Gs7qZSDIVUMgiU?fife=s16383" height="200" width="auto" /><br><br>沈祖海+宗邁？]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZju9Xj7L2p7u_jQRB9fdZaO3dGxEHZMlGLVMJNdOj-McDiElOPMrzzZEQQt4nDvZXWjIgr4W3AX4HIvZv7ppVjkERbavywJJE6u9VDUXsfe2trzeWpzo6cz3bFYoMbBHWitSRpIsUhKr7AHXwPIJzH6n6bwNjAcUZ6_BJiOdI8TqdkKyjCGYXR95fWKmGlsJEAKnZF_VeKfwis?fife=s16383" height="200" width="auto" /><br><br>沈祖海+宗邁？]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhgr-oJgfirDyoTnQdHf5nNN_mRu6ZrSMv0muZaImL6DpKHtL5RNe_BuqRBJyO55sAJot8s2WWdacQkKN0DqvvD7xL087O_sOtVulkqrrDxfgpWZEfLY3NOSGI9cu_t-N_9-xxdQWnnpZ3JpuaJ_8nlRpeMHNeuttspMJrMzUm1idj2vM4FVJpQ-92ztSqS5Gs7qZSDIVUMgiU?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZju9Xj7L2p7u_jQRB9fdZaO3dGxEHZMlGLVMJNdOj-McDiElOPMrzzZEQQt4nDvZXWjIgr4W3AX4HIvZv7ppVjkERbavywJJE6u9VDUXsfe2trzeWpzo6cz3bFYoMbBHWitSRpIsUhKr7AHXwPIJzH6n6bwNjAcUZ6_BJiOdI8TqdkKyjCGYXR95fWKmGlsJEAKnZF_VeKfwis?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -947,11 +956,11 @@
       </Placemark>
       <Placemark>
         <name>欣欣大眾超級市場1972</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgaxKbKBsKBsWm70rJeBu4VurmJi5p0jy8O-0LxFToREgpd3RO3wgd6T-4y_EIlkuvfJI59sMEHdon9m7yAfmlz6D36soEEG6deAp5YfB4zVVgMG26WVkoxjhEfHKxsMYzVMwvVFhKdclgdTF5adavZBoWvMWHmd30g4gTCxp-U3Oq3QeOwqm_yB8z0C1KMBmU9DmOCbgfilKE?fife=s16383" height="200" width="auto" /><br><br>蔡伯峰+高而潘+阮發(泰平)<br>競潮營造廠]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgY1A7sj7fSYJYxlzbB8u7Z2s8sY_ryulhqec8hm0y2zewbB5OOyKQzY9icvSX1xbj_KrwTnnnL7TFQBm65GMrVLT51OG2Z4HjlUlANNBkyAMy4XDJjIDr2qP3aHpYPBO6mBLq7UMTWOc5FoILY4bjLklX9j_qKK69yhzkrnmKFUsYodBBYB--VLJRqedvHITgPFf_n7aplLok?fife=s16383" height="200" width="auto" /><br><br>蔡伯峰+高而潘+阮發(泰平)<br>競潮營造廠]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgaxKbKBsKBsWm70rJeBu4VurmJi5p0jy8O-0LxFToREgpd3RO3wgd6T-4y_EIlkuvfJI59sMEHdon9m7yAfmlz6D36soEEG6deAp5YfB4zVVgMG26WVkoxjhEfHKxsMYzVMwvVFhKdclgdTF5adavZBoWvMWHmd30g4gTCxp-U3Oq3QeOwqm_yB8z0C1KMBmU9DmOCbgfilKE?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgY1A7sj7fSYJYxlzbB8u7Z2s8sY_ryulhqec8hm0y2zewbB5OOyKQzY9icvSX1xbj_KrwTnnnL7TFQBm65GMrVLT51OG2Z4HjlUlANNBkyAMy4XDJjIDr2qP3aHpYPBO6mBLq7UMTWOc5FoILY4bjLklX9j_qKK69yhzkrnmKFUsYodBBYB--VLJRqedvHITgPFf_n7aplLok?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -962,11 +971,11 @@
       </Placemark>
       <Placemark>
         <name>景園大廈1973</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgbnH4tIaFuZwI2g9oD8732TrBLTxiDjcf7eHZfLVAsMDnR8WD60iKkAPtMeC0rIdYqXiJ0kfbTM3swEsPJZO55iH4QwbbUN71inw4eo9lLX6GF-GJ69MZKncaG5d_gwCbxGfMtssQz6Co25nRXVgpmGVjF8FLlFThArL0tVr8EqrXGcqwLLDBC5Y9v6zTb72W87FO2cBnCgag?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiLO4k8htBnzqMMAvCzvocNYGbyt4FkkRDURh3G15hB0G6PLxLpNTsDZpT9oOl2CXuWKsvZp98dEanlBvvJwBt_-dKagGABYljt5vjNTc6RZBQu0hiVCZM1DQq6PTdekc-X_TQe4r0lyNffq0qeCSICiPAhwqVPjDDGNepSd1aIRP2ynh3GoPdv9XRbWE5lkB07QgJO5UXRYf4?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgbnH4tIaFuZwI2g9oD8732TrBLTxiDjcf7eHZfLVAsMDnR8WD60iKkAPtMeC0rIdYqXiJ0kfbTM3swEsPJZO55iH4QwbbUN71inw4eo9lLX6GF-GJ69MZKncaG5d_gwCbxGfMtssQz6Co25nRXVgpmGVjF8FLlFThArL0tVr8EqrXGcqwLLDBC5Y9v6zTb72W87FO2cBnCgag?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiLO4k8htBnzqMMAvCzvocNYGbyt4FkkRDURh3G15hB0G6PLxLpNTsDZpT9oOl2CXuWKsvZp98dEanlBvvJwBt_-dKagGABYljt5vjNTc6RZBQu0hiVCZM1DQq6PTdekc-X_TQe4r0lyNffq0qeCSICiPAhwqVPjDDGNepSd1aIRP2ynh3GoPdv9XRbWE5lkB07QgJO5UXRYf4?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -977,11 +986,11 @@
       </Placemark>
       <Placemark>
         <name>中央保齡球館1973</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh9v4HBW0n12AjvnBpZhRDe1GrhV5RtrOyImyMyBaZ7KBMlqB8Zsy3NGe-MVxIU0lz-qF4V9UnflAC-VnJQ1abVK1Ucq7Xb8vT1DEOIoiBDmp0mA4ya1fKL-N2kvYi3asiJ_Z7qvjkNBuPOxPTAnnZpiAHhZXx3L_O_eZAjeXdIwCr7QnAL85Oa_iygTSXWi6hanGwOmqtpHmQ?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhdlVv1uGCouRjvczi4zOtaIk35x5yVhkcqqxHDV4bLfnj-f2e6QopqghUCEKIiMiGhHVCc-_bGvaVi9co2ZnRD9SS9C4ja-WDYkQQU4_91ib4INIhV0FYcfrK-vcXvThX0xcQtRrDn9nYinMwIV8SVBitmIhbaqjhG9_hwWKzFGG_K_Ng83bIEQ2pZODnVKucyNTlkbcrR_yM?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh9v4HBW0n12AjvnBpZhRDe1GrhV5RtrOyImyMyBaZ7KBMlqB8Zsy3NGe-MVxIU0lz-qF4V9UnflAC-VnJQ1abVK1Ucq7Xb8vT1DEOIoiBDmp0mA4ya1fKL-N2kvYi3asiJ_Z7qvjkNBuPOxPTAnnZpiAHhZXx3L_O_eZAjeXdIwCr7QnAL85Oa_iygTSXWi6hanGwOmqtpHmQ?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhdlVv1uGCouRjvczi4zOtaIk35x5yVhkcqqxHDV4bLfnj-f2e6QopqghUCEKIiMiGhHVCc-_bGvaVi9co2ZnRD9SS9C4ja-WDYkQQU4_91ib4INIhV0FYcfrK-vcXvThX0xcQtRrDn9nYinMwIV8SVBitmIhbaqjhG9_hwWKzFGG_K_Ng83bIEQ2pZODnVKucyNTlkbcrR_yM?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1002,11 +1011,11 @@
       </Placemark>
       <Placemark>
         <name>大豐二莊集合住宅1973</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiBP2M8Z1cxnuwUe9uzGGZfousv38O1K_8uCYJk9oL5dZrfC4reQPd9SmGSHNxadjtuLRXcalhJAWWsJch5wiqTfBCrr-cVUS5EmlPo11z7k3BI2qPe4xq9M7dueIRWxVLHCxMn8TH7imwRNgA0_MJMDrr_GELXCXkkGQ6cyog1PXNr_Xh_Cy95qm87p7O6T4I3siAAJpjJ-MU?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjcs7w00kHby2iklpoXKjkKPwsGcKhKIAU-jsVAdXFsI0Bxd6pC5kDlqtxwhLlf6pmXD3kAVSf2_Z-uNScwB135aBUH2wtQOVzaV6WysV3hyf1HaRt7omwa8T2IdwXjdWo1e7oz9H7TKC0jInu_pEixYLO2w3DEhwmuP42dQA-Hb9S6KUIB9o59Ki85AJk9us5y6R1ZK1F7lF0?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiBP2M8Z1cxnuwUe9uzGGZfousv38O1K_8uCYJk9oL5dZrfC4reQPd9SmGSHNxadjtuLRXcalhJAWWsJch5wiqTfBCrr-cVUS5EmlPo11z7k3BI2qPe4xq9M7dueIRWxVLHCxMn8TH7imwRNgA0_MJMDrr_GELXCXkkGQ6cyog1PXNr_Xh_Cy95qm87p7O6T4I3siAAJpjJ-MU?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjcs7w00kHby2iklpoXKjkKPwsGcKhKIAU-jsVAdXFsI0Bxd6pC5kDlqtxwhLlf6pmXD3kAVSf2_Z-uNScwB135aBUH2wtQOVzaV6WysV3hyf1HaRt7omwa8T2IdwXjdWo1e7oz9H7TKC0jInu_pEixYLO2w3DEhwmuP42dQA-Hb9S6KUIB9o59Ki85AJk9us5y6R1ZK1F7lF0?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1027,11 +1036,11 @@
       </Placemark>
       <Placemark>
         <name>晴光大廈1975</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhw_I1T7QpRkFn3eiMCeb3r8N_ZiA5w0fPrcPY4iLmWSbDPnNGz-5Raefwwzdqpd7Pkw63TlRt0EKEBPW04kIrHcdTtbxUMKtYB3BD6H6aI3jsE4kOJTpnlYRwnbofWztrHYEccCkcNcImCs1Ev7NtX-LMiuG5Rkkqh11H6eJ02AKkk97FawvkkO-CPf7VaUIW_Zk9tBCBLmZI?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiAtXynOGPgsPfSnUOv9CBDOFdk8IO6oG7G9xAojM0oGbq_at7n2YRj6LNSEsYe034SJM7R-eEm4SZqgdkMoGl56EJzFhdcJlyrPS4Kz2szKO8QlKprkbyazUnHUyjeSALts37R6pKlbbBlrXLyu75-zaS5G1Ia_sWfVtVZxvd3lluvnb_OX9Be6ZVZjyUMsbl7jsNV05CYO14?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhw_I1T7QpRkFn3eiMCeb3r8N_ZiA5w0fPrcPY4iLmWSbDPnNGz-5Raefwwzdqpd7Pkw63TlRt0EKEBPW04kIrHcdTtbxUMKtYB3BD6H6aI3jsE4kOJTpnlYRwnbofWztrHYEccCkcNcImCs1Ev7NtX-LMiuG5Rkkqh11H6eJ02AKkk97FawvkkO-CPf7VaUIW_Zk9tBCBLmZI?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiAtXynOGPgsPfSnUOv9CBDOFdk8IO6oG7G9xAojM0oGbq_at7n2YRj6LNSEsYe034SJM7R-eEm4SZqgdkMoGl56EJzFhdcJlyrPS4Kz2szKO8QlKprkbyazUnHUyjeSALts37R6pKlbbBlrXLyu75-zaS5G1Ia_sWfVtVZxvd3lluvnb_OX9Be6ZVZjyUMsbl7jsNV05CYO14?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1134,11 +1143,11 @@
       </Placemark>
       <Placemark>
         <name>芝麻酒店1977</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgP8S3uVVSmhNKLOdJ3aoO-RuxVBN9vRT8i_6q9C2858UhheM-ReftkqTFnwTJGyj5axQPQG4gqEY3sptHQ9IeZBPaa49TkNTJ7FX_DM0MQboc_cOmJvs0Xf_AnHVOCH3l6eSyEgcD7YwVJZQHk_khi-dxbkJLsRKlmMowZnHDCClj6GK8AaQKOdHYlwW4sddSpNxBop6LMFp8?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZim_dwdKaG8dqgy4S0hPPWv71lBFF-ovvRPXjw1Ld7qqxAoIBv9aPH0vtyKAhRD5s3tv0r7TPpfYa-4OFDwYI2qoTf9K64BBGkUN_5POqSuOmk6cSNaNSoH8if6KEVz_tQikOZAV2NZeLSwFsFlgPB7akPQ1DK1QOIP0YMde1lEa-C-Z5YKu7t6bLg4EiUK2zcsWWL-_OQDKkg?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgP8S3uVVSmhNKLOdJ3aoO-RuxVBN9vRT8i_6q9C2858UhheM-ReftkqTFnwTJGyj5axQPQG4gqEY3sptHQ9IeZBPaa49TkNTJ7FX_DM0MQboc_cOmJvs0Xf_AnHVOCH3l6eSyEgcD7YwVJZQHk_khi-dxbkJLsRKlmMowZnHDCClj6GK8AaQKOdHYlwW4sddSpNxBop6LMFp8?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZim_dwdKaG8dqgy4S0hPPWv71lBFF-ovvRPXjw1Ld7qqxAoIBv9aPH0vtyKAhRD5s3tv0r7TPpfYa-4OFDwYI2qoTf9K64BBGkUN_5POqSuOmk6cSNaNSoH8if6KEVz_tQikOZAV2NZeLSwFsFlgPB7akPQ1DK1QOIP0YMde1lEa-C-Z5YKu7t6bLg4EiUK2zcsWWL-_OQDKkg?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1203,11 +1212,11 @@
       </Placemark>
       <Placemark>
         <name>新店客運1977</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZji7o_CInwDBrV12WWDDRFH5O5-6eAXxvD8Lp_l9ZlEoSCWyCWDXuGF4W9q8aNkGD1cSG1H4BY_gNbfFS404kDHxaEvn9KBmemy_ozCnqI_FEB_APX61nrG43GwZSHBC3Mnyf0ywimHL4wjiklcnaMzBatwUIhHf4dyx0pLH-wXhmU4msvpJ5COowbqS4pV8dC7LlmJ7S0fRg?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiJDOKqd7HARkAZ2L3feKf0MpyMr77Wtn94k08L89SJSVyBpmI2x6gMR1798fRiulhJTV6UQLLGDXVlfupXVsDvpwVVnnZjEaSlWaWPE-CcYOQIJoIYIb1qbmFMPQu0xX_BDu2QRg3z62G2EX2LXpg3bLpDGs_3cRjwcIW_QREgYG-1bfeLQWo1rGEjYb3BsdiORLZvKYSQag?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZji7o_CInwDBrV12WWDDRFH5O5-6eAXxvD8Lp_l9ZlEoSCWyCWDXuGF4W9q8aNkGD1cSG1H4BY_gNbfFS404kDHxaEvn9KBmemy_ozCnqI_FEB_APX61nrG43GwZSHBC3Mnyf0ywimHL4wjiklcnaMzBatwUIhHf4dyx0pLH-wXhmU4msvpJ5COowbqS4pV8dC7LlmJ7S0fRg?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiJDOKqd7HARkAZ2L3feKf0MpyMr77Wtn94k08L89SJSVyBpmI2x6gMR1798fRiulhJTV6UQLLGDXVlfupXVsDvpwVVnnZjEaSlWaWPE-CcYOQIJoIYIb1qbmFMPQu0xX_BDu2QRg3z62G2EX2LXpg3bLpDGs_3cRjwcIW_QREgYG-1bfeLQWo1rGEjYb3BsdiORLZvKYSQag?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1329,11 +1338,11 @@
       </Placemark>
       <Placemark>
         <name>新北市藝文中心1980</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg21dMMpx-nYtjCnrLMWpnilZRARM18PFcBM_sXrx-ijifv70sKLeQU_4SeZDin2CMogF9pDaMBUOGCHItwUXMlTjh6FUEcIPGTVeN8NLdahY-ZDipCvB5XWUD9YOmuzKX-TSmObF045rB422v81ANnsk_Ppy0DYYja6zAz9MNcPAS2V7rWuRIyNITIP_6x4G8LwwmSJMcsDA?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZggk_yOpcZe3ZEDGsVuAdB_8dbGcYTT6HE7LcFslUHj_3FPVhojdIPpKDHBW58kA4AowLxekti0Z_cXNIiINbERWWudTwS0LW3Ijroy6VTNGFNTJCcbAmVcxhm9GY30S9dhUPyYZsUCHflCbe61EVoTLahiJUT9ow9reF8auKxU5wf0kJOBsXyQDCdjlFMKPleF_gYkTMIWFA?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg21dMMpx-nYtjCnrLMWpnilZRARM18PFcBM_sXrx-ijifv70sKLeQU_4SeZDin2CMogF9pDaMBUOGCHItwUXMlTjh6FUEcIPGTVeN8NLdahY-ZDipCvB5XWUD9YOmuzKX-TSmObF045rB422v81ANnsk_Ppy0DYYja6zAz9MNcPAS2V7rWuRIyNITIP_6x4G8LwwmSJMcsDA?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZggk_yOpcZe3ZEDGsVuAdB_8dbGcYTT6HE7LcFslUHj_3FPVhojdIPpKDHBW58kA4AowLxekti0Z_cXNIiINbERWWudTwS0LW3Ijroy6VTNGFNTJCcbAmVcxhm9GY30S9dhUPyYZsUCHflCbe61EVoTLahiJUT9ow9reF8auKxU5wf0kJOBsXyQDCdjlFMKPleF_gYkTMIWFA?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1344,11 +1353,11 @@
       </Placemark>
       <Placemark>
         <name>台灣土地銀行員工訓練中心1980</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZia7GsDXdpmoah1SEMv16xkIlqlYNyqosSSEtqdeX7fphLNfdKzzngWoKn9YEiszW6MbWuCLny3jTfszonKhn5BKLg5IOzsZONtcrPSeaZojGwqd-8kBBzE2CRrh_EICEG20v1jb3_x8fI_Xl6ekmhFEE5RPeKaOfCzUlGD2XmV0FPKU-LABzbuH45YezQFY5R8-4iiSrEKzQ?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh-Ypftz_MWjkkleWPTIBqtasGczml9UkXAltmz2GvP9oTbqMw5g95TvVnEmBBDYPWdVWCnXW0iPWQ93DaNuyW1Q-yEucOuXLe2DhMnLQEBIsNrw3u2eCb0-962fVRHS1bltOXP4YYlpPpd0r65rX8FJU1IYqrAEjL7QMR7a2ilZBjg1V1VdK4mKAbAsZDVKGNFleik-t-fig?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZia7GsDXdpmoah1SEMv16xkIlqlYNyqosSSEtqdeX7fphLNfdKzzngWoKn9YEiszW6MbWuCLny3jTfszonKhn5BKLg5IOzsZONtcrPSeaZojGwqd-8kBBzE2CRrh_EICEG20v1jb3_x8fI_Xl6ekmhFEE5RPeKaOfCzUlGD2XmV0FPKU-LABzbuH45YezQFY5R8-4iiSrEKzQ?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh-Ypftz_MWjkkleWPTIBqtasGczml9UkXAltmz2GvP9oTbqMw5g95TvVnEmBBDYPWdVWCnXW0iPWQ93DaNuyW1Q-yEucOuXLe2DhMnLQEBIsNrw3u2eCb0-962fVRHS1bltOXP4YYlpPpd0r65rX8FJU1IYqrAEjL7QMR7a2ilZBjg1V1VdK4mKAbAsZDVKGNFleik-t-fig?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1368,11 +1377,11 @@
       </Placemark>
       <Placemark>
         <name>HNCB 華南銀行 資訊中心1979</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgjvcAEWVpQdbsFIYm3OYSipxHDOZ-mfqKJdAmvF6G0bv-VoLLoTf7ZWJxLlE-CNmrFbtpViotjP1uQ2lVgqrQcdnWwruJOQWZ9_bdFXekh8zkbeEHZn-s2zK9BNkb4snZ2s5wm879-yplgXcSxTxmVHobzVPhdLOi3rv8L6s30V0IVZdONGgZRG9kAqX3_c9pb30LBUr0djSU?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj-uDBV1uWWQrjaS8wrfVQ28rfPnBQnqJeGXJZ-Y9Hbzr89Eq-gdcXmG9irN2T5k6vZpLTlFT1UOXh8PijAZMQGb8Eh5NGY0eJjZ5qY8gwTsinNYZXkkpnnmleSsjqYhXguMxhbCbgS58S8L8Fmk9dmDl0v-jP5i0Gexkv7GTB1UdG-EqAY4-VO404Nl1rTMhsU4bahEtS4Usw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgjvcAEWVpQdbsFIYm3OYSipxHDOZ-mfqKJdAmvF6G0bv-VoLLoTf7ZWJxLlE-CNmrFbtpViotjP1uQ2lVgqrQcdnWwruJOQWZ9_bdFXekh8zkbeEHZn-s2zK9BNkb4snZ2s5wm879-yplgXcSxTxmVHobzVPhdLOi3rv8L6s30V0IVZdONGgZRG9kAqX3_c9pb30LBUr0djSU?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj-uDBV1uWWQrjaS8wrfVQ28rfPnBQnqJeGXJZ-Y9Hbzr89Eq-gdcXmG9irN2T5k6vZpLTlFT1UOXh8PijAZMQGb8Eh5NGY0eJjZ5qY8gwTsinNYZXkkpnnmleSsjqYhXguMxhbCbgS58S8L8Fmk9dmDl0v-jP5i0Gexkv7GTB1UdG-EqAY4-VO404Nl1rTMhsU4bahEtS4Usw?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1383,11 +1392,11 @@
       </Placemark>
       <Placemark>
         <name>月裡山莊1981</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZika6j2Ib1GIAYNEHAVCWdWRpMWeYSsLrXH0ab-84HAHpoY7YdzwDmH33uAN05_C1v0ZKZsDHvW6l88UfbT-u8BRkQLrcuycqg9jwIJzb7LOSil_Fge1x3t_-X7WsOPuOh3q3t7sN94LE6eWiBreoLeCmaRhSxvNqYBvQisvtbToHK7zUvczhnJ8q5wxVc4RtFszr-bC5Dl6RY?fife=s16383" height="200" width="auto" /><br><br>順益汽車董事長林清富]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZii9YdDh5Jkyzr2RFl2bI-6RvSVBnvxsSftZh3sWBrz5q5a0m7C_wAaRK2dhVEHjtaqDGIvlVd1QHPP5i7GpVT0DPei88JoJC0LYCAtNJmnPnGBXPPquF6hkE05BRvZdIZfFA0fnFXdq6Q6hDRB4TXqbogQ19r62Pyc6oMawlcjKc2HKRACGRXCbCj-XG8H_eaedyIYW8qKH54?fife=s16383" height="200" width="auto" /><br><br>順益汽車董事長林清富]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZika6j2Ib1GIAYNEHAVCWdWRpMWeYSsLrXH0ab-84HAHpoY7YdzwDmH33uAN05_C1v0ZKZsDHvW6l88UfbT-u8BRkQLrcuycqg9jwIJzb7LOSil_Fge1x3t_-X7WsOPuOh3q3t7sN94LE6eWiBreoLeCmaRhSxvNqYBvQisvtbToHK7zUvczhnJ8q5wxVc4RtFszr-bC5Dl6RY?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZii9YdDh5Jkyzr2RFl2bI-6RvSVBnvxsSftZh3sWBrz5q5a0m7C_wAaRK2dhVEHjtaqDGIvlVd1QHPP5i7GpVT0DPei88JoJC0LYCAtNJmnPnGBXPPquF6hkE05BRvZdIZfFA0fnFXdq6Q6hDRB4TXqbogQ19r62Pyc6oMawlcjKc2HKRACGRXCbCj-XG8H_eaedyIYW8qKH54?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1407,11 +1416,11 @@
       </Placemark>
       <Placemark>
         <name>首利大廈1981</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjp_s_nYYr4xQIJ4w9AEkHeisUliYyxguATh_054-YBtq9Gb0ZpgqkytHtFzDBoniWje9EJ0dqbplo7AEnWHPUbaTODL7k2CbKmnPPusa9Bsh0kRD16fxyZizn-XCwIO4ohoH7G9CEMeRbCco2pwmLUotG2tzv84S_gda0nk8pQIplOpifLjHEpmHhYd2HEe0NLbXpro60EaYc?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjzZR-Vr5vpwWac0FgXiC1jNoUIU7Xhe6j8tY0dmjfB52fU1ekRHgrQ-XLrY5djKmO7XW9mYPr1cUTJSSnbmNcG5U8rGwLrU5reEqjQpk2PqNPjF7iw8QNqezf8oOW7eFEOpP88GVXs8i7sPj21LtfA_GnQqcU-MNlYx4aCb4oyC0O9WU6jo-lat1Jsfq4oaHf0_J0hdLH4RDA?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjp_s_nYYr4xQIJ4w9AEkHeisUliYyxguATh_054-YBtq9Gb0ZpgqkytHtFzDBoniWje9EJ0dqbplo7AEnWHPUbaTODL7k2CbKmnPPusa9Bsh0kRD16fxyZizn-XCwIO4ohoH7G9CEMeRbCco2pwmLUotG2tzv84S_gda0nk8pQIplOpifLjHEpmHhYd2HEe0NLbXpro60EaYc?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjzZR-Vr5vpwWac0FgXiC1jNoUIU7Xhe6j8tY0dmjfB52fU1ekRHgrQ-XLrY5djKmO7XW9mYPr1cUTJSSnbmNcG5U8rGwLrU5reEqjQpk2PqNPjF7iw8QNqezf8oOW7eFEOpP88GVXs8i7sPj21LtfA_GnQqcU-MNlYx4aCb4oyC0O9WU6jo-lat1Jsfq4oaHf0_J0hdLH4RDA?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1422,11 +1431,11 @@
       </Placemark>
       <Placemark>
         <name>台北市立銀行松山大樓1982</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjZua5KugGtmZSXHFay-JJMUDdG_0ZvX-0Z3q1vyBpZWm4HRq65P5XVWHcf9bi5OSSEeB_97bh0EaBl9ixBip1vEY92vdNMitD7jKzS5j_TY1ndwpXBOnknIBa4L0M3tUsq3j4U4vW3Lcjp1YzPdqq2MOFf6A_7tXu7k93JORu9gwskMpkDtSlOCMTNgm8En9_-Wb__HjrXEO8?fife=s16383" height="200" width="auto" /><br><br>福住營造]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhOG4lTvHCTJ0zGNXYJ6jKGfM3zOp6wCPZ_LkTyWaK09v1rhm_uxcSIsw0izbTqwAkW9ZXRpieNueh5wgzpiXYaQrUiBUjx6mANUMsjIS1QkDfRYF_Mv1pFDbUBAkZp9kdM9N2njGb1ZhDs0GcDXgWL-6UuV-dTcf78gKtNdpF6zd8Bvu_CH0x8VFJcX0uvFDoaAVwCB3AlrSo?fife=s16383" height="200" width="auto" /><br><br>福住營造]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjZua5KugGtmZSXHFay-JJMUDdG_0ZvX-0Z3q1vyBpZWm4HRq65P5XVWHcf9bi5OSSEeB_97bh0EaBl9ixBip1vEY92vdNMitD7jKzS5j_TY1ndwpXBOnknIBa4L0M3tUsq3j4U4vW3Lcjp1YzPdqq2MOFf6A_7tXu7k93JORu9gwskMpkDtSlOCMTNgm8En9_-Wb__HjrXEO8?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhOG4lTvHCTJ0zGNXYJ6jKGfM3zOp6wCPZ_LkTyWaK09v1rhm_uxcSIsw0izbTqwAkW9ZXRpieNueh5wgzpiXYaQrUiBUjx6mANUMsjIS1QkDfRYF_Mv1pFDbUBAkZp9kdM9N2njGb1ZhDs0GcDXgWL-6UuV-dTcf78gKtNdpF6zd8Bvu_CH0x8VFJcX0uvFDoaAVwCB3AlrSo?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1464,11 +1473,11 @@
       </Placemark>
       <Placemark>
         <name>華視大樓1983</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTvaqyzqOLpYkGv_LmMscmBjaRB6yi9nwFMMK3ErGDCqBzeyqTw-4iej38FznBz95btGeuCf0WsyJKdJc4iaKUaSaWgBOUaM22bXhOpueqoCm5RtdUvnOGFiVH9C8aGXEh30oRwOuuoaMtHVy5em-DSHKDhp7eJ8n9dLF8idX33zhtGQxVw9-l76qZM1WcKQ8OqZqEmRz_cZ4?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZimMDJ49NcP8jkoHE7-e8Ji700dREYnr1RtmBN7HfUCAzzlRn-XYckz0AmS_oNoaEAsG8PTzOk_tVb2lCt_AUekcsHCPZrKRe4010a9L8pYSUqb2X3QiIrRYnRMquV7jvMK7rGqYXrFyimSnhekd-dEh3_eUOJsy1xBlWyr5rvU3zVZU7Gc9IM0_HlwgjUp3j5Ucl4s5GWKX4w?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTvaqyzqOLpYkGv_LmMscmBjaRB6yi9nwFMMK3ErGDCqBzeyqTw-4iej38FznBz95btGeuCf0WsyJKdJc4iaKUaSaWgBOUaM22bXhOpueqoCm5RtdUvnOGFiVH9C8aGXEh30oRwOuuoaMtHVy5em-DSHKDhp7eJ8n9dLF8idX33zhtGQxVw9-l76qZM1WcKQ8OqZqEmRz_cZ4?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZimMDJ49NcP8jkoHE7-e8Ji700dREYnr1RtmBN7HfUCAzzlRn-XYckz0AmS_oNoaEAsG8PTzOk_tVb2lCt_AUekcsHCPZrKRe4010a9L8pYSUqb2X3QiIrRYnRMquV7jvMK7rGqYXrFyimSnhekd-dEh3_eUOJsy1xBlWyr5rvU3zVZU7Gc9IM0_HlwgjUp3j5Ucl4s5GWKX4w?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1488,11 +1497,11 @@
       </Placemark>
       <Placemark>
         <name>司法官訓練所1983</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZimvNPq4CdmAsrrKEBiyqbD0e90N_h__xzCuDm5AN5k4Neg75xdFXeBvGiYHv9HkMWgefR-MhBkcbFP_sqPAf7nrOHT3O6LxkKP_8Eul1WS5nL3uGLV-hLsQQ_ANE1zzFZZfONpC_4NeTj9aoeuFvFflsm9YmqwG6_7oAQNiG7SU1YC2nqN2jf9tb4xp4eCBZBCVJHkKuw69pc?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgyssSeu0e0GKgsXD1-UD-cxPhnTghhkHt-DHBfkJDJ4q9ubb2sMlp3N5uxtc5VGr8u6c3WJgdirVSk5rZlicz-bf_cnw8Mv5EjGpL--1GgmP3nKUrrJ8qUOqYhSvX2tClGpy3sxIIg_Hayl65nVFAJz0R3lZrzLyqJJVTlN15t_HDd8tGTjs9ZHdAm-Cc-PxYydKm906RTbEM?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZimvNPq4CdmAsrrKEBiyqbD0e90N_h__xzCuDm5AN5k4Neg75xdFXeBvGiYHv9HkMWgefR-MhBkcbFP_sqPAf7nrOHT3O6LxkKP_8Eul1WS5nL3uGLV-hLsQQ_ANE1zzFZZfONpC_4NeTj9aoeuFvFflsm9YmqwG6_7oAQNiG7SU1YC2nqN2jf9tb4xp4eCBZBCVJHkKuw69pc?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgyssSeu0e0GKgsXD1-UD-cxPhnTghhkHt-DHBfkJDJ4q9ubb2sMlp3N5uxtc5VGr8u6c3WJgdirVSk5rZlicz-bf_cnw8Mv5EjGpL--1GgmP3nKUrrJ8qUOqYhSvX2tClGpy3sxIIg_Hayl65nVFAJz0R3lZrzLyqJJVTlN15t_HDd8tGTjs9ZHdAm-Cc-PxYydKm906RTbEM?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1503,11 +1512,11 @@
       </Placemark>
       <Placemark>
         <name>富邦產物大樓1984</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgQolZD9VvsVch0_X5EsSwEUXH_XjvS8BmQjKey6N-64LXeqxH2hYOrPupTebzS-kSmJPpFMbkXDWOUfpXJA-8BnuhmxShXHYKIGwM5VpvoJzJJpV4V_DZevQ0JJuFipD3gXHsds9gu4kDIYDU1pDvm9DtMIqzF5iKuakWgOhN5yjzMwEwft9qx8jhDEMymU0sRERcbIU8AqQo?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjMsQyyF-IdkPWOLAHh6sUzMh0dMR2yvgfSS2l59cyJw7xiDOLaaHyiDSu1bhSPz6u_GNvmnuoaxNqVqoFIgp7iDJbOqGW0LFK0KjCKwrf615SpO2ANBod1ZJixZf2SrWOeJ4CkUCBkpupXd_ZcHY78hTOJx95OqgLDXNGlY2lg4D32g48FkZ-Vd1Jbcq77hho8h4PDf8BDxdY?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgQolZD9VvsVch0_X5EsSwEUXH_XjvS8BmQjKey6N-64LXeqxH2hYOrPupTebzS-kSmJPpFMbkXDWOUfpXJA-8BnuhmxShXHYKIGwM5VpvoJzJJpV4V_DZevQ0JJuFipD3gXHsds9gu4kDIYDU1pDvm9DtMIqzF5iKuakWgOhN5yjzMwEwft9qx8jhDEMymU0sRERcbIU8AqQo?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjMsQyyF-IdkPWOLAHh6sUzMh0dMR2yvgfSS2l59cyJw7xiDOLaaHyiDSu1bhSPz6u_GNvmnuoaxNqVqoFIgp7iDJbOqGW0LFK0KjCKwrf615SpO2ANBod1ZJixZf2SrWOeJ4CkUCBkpupXd_ZcHY78hTOJx95OqgLDXNGlY2lg4D32g48FkZ-Vd1Jbcq77hho8h4PDf8BDxdY?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1590,11 +1599,11 @@
       </Placemark>
       <Placemark>
         <name>振興醫院1987</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgtby_aXkOxAynyv7NUgUbipS3M6RtFtE5mWM7YV4gZ3yEaol1CJo22ESthxyjMQPbEKn8wjm89qBTv2xVG-iKLlvRha4yKhBbAVTFKN8R1ZKXJ84eRcBTFE8qLlheWcmzBObc4lnQQuSHYpkqTeNVMXTn_I_z1n6HnBRCwFHvtcygTixni_MfBQvZQ4IKXDq75YFGhbHihHo8?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj5oxUKJ3O7q25q_tm_g7G12Uo6bv5Wfbpa1Vf-ImQImvQUcJ-eck7aWLdoS3bFNd3eQbReUiBCX-_4h4gZqtL40Wa7jmQkwDwYHPEx0rihCY5LKhO0AZxsUcV4ploya6E_j3-rE__C7KDekr-igIVOSpKWHd-UlF4cOEECkP4Pzc65QOljMbJ4dorHJHJaF8zU71Rrndam8bw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgtby_aXkOxAynyv7NUgUbipS3M6RtFtE5mWM7YV4gZ3yEaol1CJo22ESthxyjMQPbEKn8wjm89qBTv2xVG-iKLlvRha4yKhBbAVTFKN8R1ZKXJ84eRcBTFE8qLlheWcmzBObc4lnQQuSHYpkqTeNVMXTn_I_z1n6HnBRCwFHvtcygTixni_MfBQvZQ4IKXDq75YFGhbHihHo8?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj5oxUKJ3O7q25q_tm_g7G12Uo6bv5Wfbpa1Vf-ImQImvQUcJ-eck7aWLdoS3bFNd3eQbReUiBCX-_4h4gZqtL40Wa7jmQkwDwYHPEx0rihCY5LKhO0AZxsUcV4ploya6E_j3-rE__C7KDekr-igIVOSpKWHd-UlF4cOEECkP4Pzc65QOljMbJ4dorHJHJaF8zU71Rrndam8bw?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1677,11 +1686,11 @@
       </Placemark>
       <Placemark>
         <name>台灣YKK股份有限公司1996</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiHKPFPeYiG0PKq6J1pqRHinhSkpYNvLxuT4KvPXk4eYo7BAp2391wKHMQ5aWn5bRkXy24IBUWaLMGtbnBCktTVdR3p8cVvdlK4jQfuQj4jwhjysaJeTUeUK88MQwn4uJxado93Wf-K0XHqGRSlUWmVyYhZxIASr7-2kB4GoDNwDHuD0qz5t0i1le6jUc4GKrIhP-syOr3dJ3A?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj5hEi2qgYAxLGSJAiL57dIQeWqPSfNfhTTZzgbmpoR6aOCWqmN_yK6MXHjAqDo8j15g5FOa1C_H57vvMY9_Cb4V-Ht6WqoBtm-gIIq6LUGoWKcvys6e7zudN7_XY_9BCfkq7rrrqZmPTpZFiQM3JE1dXNsAg2xAuwPOba5IOYCfpyVrUgQQMTSvqK6guk7lU3wEoZZMRxhJ7o?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiHKPFPeYiG0PKq6J1pqRHinhSkpYNvLxuT4KvPXk4eYo7BAp2391wKHMQ5aWn5bRkXy24IBUWaLMGtbnBCktTVdR3p8cVvdlK4jQfuQj4jwhjysaJeTUeUK88MQwn4uJxado93Wf-K0XHqGRSlUWmVyYhZxIASr7-2kB4GoDNwDHuD0qz5t0i1le6jUc4GKrIhP-syOr3dJ3A?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj5hEi2qgYAxLGSJAiL57dIQeWqPSfNfhTTZzgbmpoR6aOCWqmN_yK6MXHjAqDo8j15g5FOa1C_H57vvMY9_Cb4V-Ht6WqoBtm-gIIq6LUGoWKcvys6e7zudN7_XY_9BCfkq7rrrqZmPTpZFiQM3JE1dXNsAg2xAuwPOba5IOYCfpyVrUgQQMTSvqK6guk7lU3wEoZZMRxhJ7o?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -1803,11 +1812,11 @@
       </Placemark>
       <Placemark>
         <name>日月潭觀光飯店(已拆除)1974</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiPMyroYa5VHGTJdBUwdQrlMFOqxkwO7ruOslN25VCLsA8pH-1O5J7DSfvAtYkVQ4IH6pYORR44vpEsFBQF3GnrxCmPNbKVPEpe0NZO7fGbWkAi6HMHslgbt5mGr3xrxygruqmvXPhYZUXzfpaH7_X-hbPJ5pBaV86se90lMoBOnk6IbOcsErmoErurMoTvYTCm7RGsVv_sqg?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhDcfiKFQ07QLkt_YCFsccHnO1cANElPOUx8ZLGH4Ta120G2X-DDj88f2rpfzK7kVYwFp7FpBUgck1khdONdxYA0baMv2ilzXpB4zXPWQ-8QNXxSHvRkJSrU_wYlizULVdOwlIDbVtpPJsHf32mFQRStFE7MotTHhXwPD6l9ED0R_8Yw4yHtaNIHf3GC2nMmZEpg-vsmfX_uw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
         <styleUrl>#icon-1778-E65100-labelson</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiPMyroYa5VHGTJdBUwdQrlMFOqxkwO7ruOslN25VCLsA8pH-1O5J7DSfvAtYkVQ4IH6pYORR44vpEsFBQF3GnrxCmPNbKVPEpe0NZO7fGbWkAi6HMHslgbt5mGr3xrxygruqmvXPhYZUXzfpaH7_X-hbPJ5pBaV86se90lMoBOnk6IbOcsErmoErurMoTvYTCm7RGsVv_sqg?fife=s16383</value>
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhDcfiKFQ07QLkt_YCFsccHnO1cANElPOUx8ZLGH4Ta120G2X-DDj88f2rpfzK7kVYwFp7FpBUgck1khdONdxYA0baMv2ilzXpB4zXPWQ-8QNXxSHvRkJSrU_wYlizULVdOwlIDbVtpPJsHf32mFQRStFE7MotTHhXwPD6l9ED0R_8Yw4yHtaNIHf3GC2nMmZEpg-vsmfX_uw?fife=s16383</value>
           </Data>
         </ExtendedData>
         <Point>
